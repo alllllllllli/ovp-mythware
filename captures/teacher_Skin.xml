@@ -1,0 +1,58 @@
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<skins version="1.0" width="1024" height="560">
+
+  <skininfo>
+    <files normal="Skin\Normal.png" hot="Skin\Hot.png" down="Skin\Down.png" disabled="Skin\Disabled.png" />
+    <dragregion height="30" />
+    <colors backcolor="#ffffff" event_normal="#202020" event_high="#ef7814" message_normal="#202020" message_high="#1e6496" />
+  </skininfo>
+
+  <skinlayout>
+    <!-- Main UI -->
+    <slice split="yes" split_line="30" layout="v" size_rate="0:1">
+
+      <!-- Caption -->
+      <slice split="no">
+        <region resize="h" left="790" right="800"/>
+      </slice>
+
+      <!-- below the caption -->
+      <slice split="yes" split_line="106" layout="v" size_rate="0:1">
+        <!-- function buttons region -->
+        <slice split="no">
+          <region resize="h" left="1000" right="1010" />
+        </slice>
+
+        <slice split="no" background="#ffffff">
+          <region resize="hv" left="300" right="310" top="300" bottom="310" />
+        </slice>
+
+      </slice>
+    </slice>
+  </skinlayout>
+
+  <controls>
+    <!-- Buttons -->
+    <!-- function buttons -->
+	
+<control class="button" id="BUTTON_MAIN_MENU" rect="809,8,36,21" tip="菜单"/>
+	<control class="button" id="BUTTON_OPTIONS" rect="845,8,29,21" tip="选项"/>
+    <control class="button" id="BUTTON_HELP" rect="874,8,36,21" tip="帮助"/>
+    <control class="button" id="BUTTON_MINIMIZE" rect="917,8,36,21" tip="最小化"/>
+    <control class="button" id="BUTTON_MAXIMIZE" rect="953,8,29,21" tip="最大化/还原"/>
+    <control class="button" id="BUTTON_EXIT" rect="982,8,36,21" tip="关闭"/>
+
+    <!-- child windows -->
+    <!--control class="child" id="CHILD_FUNCTION_BAR_TOP" rect="5,30,1013,78" background="#ffffff"/>
+    <control class="child" id="CLASS_VIEW_TOP" rect="5,112,1014,443" background="#ffffff"/-->
+	
+	<!-- child windows -->
+    <control class="child" id="CHILD_FUNCTION_BAR_BOTTOM" rect="5,477,1013,78" background="#ffffff"/>
+    <control class="child" id="CLASS_VIEW_BOTTOM" rect="5,30,1014,443" background="#ffffff"/>
+
+  <control class="child" id="CHILD_FUNCTION_BAR" rect="5,30,1013,78" background="#ffffff"/>
+    <control class="child" id="CLASS_VIEW" rect="5,112,1014,443" background="#ffffff"/>
+
+</controls>
+
+</skins>

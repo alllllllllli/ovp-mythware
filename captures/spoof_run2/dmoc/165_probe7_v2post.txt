@@ -1,0 +1,15 @@
+﻿T_CHECK=2026-12-06T07:12:36.7024468+08:00
+pid=7720 session=1 mainWndTitle=[] mainWndHandle=0
+threads=17 handles=778
+gdi_objects=0 user_objects=0
+children=
+virtualscreen=1024x768@0,0
+shot=FAIL 使用“5”个参数调用“CopyFromScreen”时发生异常:“句柄无效。”
+station=
+etl2_size=44389
+pcapng2_size=137268
+--- temp files ---
+dmoc_v1.etl:34354 | dmoc_v2.etl:44389 | dmoc_v1.pcapng:79004 | dmoc_v2.pcapng:137268 | probe1.txt:1513 | probe2.txt:87 | probe3.txt:950 | probe4.txt:627 | probe5.txt:138 | probe6.txt:242 | win_before.txt:123
+--- dshtest ---
+C:\Users\admin\dshtest\dshv1.txt:9
+T_END=2026-12-06T07:12:39.5267436+08:00

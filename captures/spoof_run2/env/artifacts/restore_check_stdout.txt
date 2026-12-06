@@ -1,0 +1,44 @@
+﻿=== 1. current powershell block rules (before restore) ===
+  proto=UDP profile=[Public] enabled=True
+  name={C4A637E7-BC26-4A25-8839-C08F1493AC29}
+  proto=TCP profile=[Public] enabled=True
+  name={7B62FD78-24A8-4A86-A4AD-15DB0D44A48F}
+
+=== 2. restore Profile to 'Private, Public' (state observed at session start) ===
+  setting profile on UDP : [Public] -> [Private, Public]
+  setting profile on TCP : [Public] -> [Private, Public]
+
+=== 3. verify after restore ===
+  proto=UDP profile=[Private, Public] enabled=True
+  proto=TCP profile=[Private, Public] enabled=True
+
+=== 4. rule-name diff vs the 07:12:45 verbose dump ===
+  names in 07:12:45 dump = 229
+  rules now = 654
+  display names present now but absent from dump = 168
+    NEW: 仅 WFD 驱动程序(TCP-Out) (x1)
+    NEW: 仅 WFD 驱动程序(UDP-Out) (x1)
+    NEW: Windows 协作计算机名注册服务(PNRP-Out) (x1)
+    NEW: Windows 协作计算机名注册服务(SSDP-Out) (x1)
+    NEW: 连接设备平台(UDP-Out) (x1)
+    NEW: 连接设备平台(TCP-Out) (x1)
+    NEW: 连接设备平台 - Wi-Fi Direct 传输(TCP-Out) (x1)
+    NEW: 核心网络 - 数据包太大(ICMPv6-Out) (x1)
+    NEW: 核心网络 - 超时(ICMPv6-Out) (x1)
+    NEW: 核心网络 - 参数问题(ICMPv6-Out) (x1)
+    NEW: 核心网络 - 邻居发现请求(ICMPv6-Out) (x1)
+    NEW: 核心网络 - 邻居发现播发(ICMPv6-Out) (x1)
+    NEW: 核心网络 - 路由器播发(ICMPv6-Out) (x1)
+    NEW: 核心网络 - 路由器请求(ICMPv6-Out) (x1)
+    NEW: 核心网络 - 多播侦听程序查询(ICMPv6-Out) (x1)
+    NEW: 核心网络 - 多播侦听程序报告(ICMPv6-Out) (x1)
+    NEW: 核心网络 - 多播侦听程序报告 v2 (ICMPv6-Out) (x1)
+    NEW: 核心程序 - 多播侦听程序完成(ICMPv6-Out) (x1)
+    NEW: 核心网络 - Internet 组管理协议(IGMP-Out) (x1)
+    NEW: 核心网络 - 动态主机配置协议(DHCP-Out) (x1)
+
+=== 5. final state ===
+profiles: Domain=True Private=True Public=True
+ENVPROBE leftover = 0
+total rules = 654
+COMPLETE

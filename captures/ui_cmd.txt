@@ -1,0 +1,2 @@
+click 1110 368
+shot f0

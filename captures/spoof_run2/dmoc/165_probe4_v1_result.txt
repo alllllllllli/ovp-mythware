@@ -1,0 +1,14 @@
+﻿T_CHECK=2026-12-06T07:08:48.8091170+08:00
+exists=True
+length=9
+CreationTime=2026-12-06T07:08:32.7227665+08:00
+LastWriteTime=2026-12-06T07:08:32.7472072+08:00
+CreationTimeUtc=2026-12-05T23:08:32.7227665Z
+content_hex=44-53-48-2D-56-31-20-0D-0A
+content_raw=DSH-V1 <CRLF>
+dir_listing=dshv1.txt:9
+etl_size=34354
+etl2pcap=姝ｅ湪澶勭悊... ;  ; 鏁版嵁鍖呮€绘暟:       312 ; 鏁版嵁鍖呬涪寮冭鏁?   0 ; 鏍煎紡鍖栨暟鎹寘鏁?   312 ; 宸茶缃牸寮忕殑鏂囦欢:      C:\Users\admin\dmoc_v1.pcapng
+pcapng_exists=True
+pcapng_size=79004
+T_DONE=2026-12-06T07:08:51.1002330+08:00

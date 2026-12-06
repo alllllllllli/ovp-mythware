@@ -1,0 +1,15 @@
++0.0s kill StudentMain
++2.1s disable wwnet0 ms_tcpip
++11.5s wwnet0 ms_tcpip Enabled=False
++11.5s create+run SYSTEM launch task
++11.6s task: 成功: 成功创建计划任务 "DshStartStu"。
++11.6s run: 成功: 尝试运行 "DshStartStu"。
++21.7s del: 成功: 计划的任务 "DshStartStu" 被成功删除。
++21.7s enable wwnet0 ms_tcpip
++28.1s stu pid=5168 sess=1 ws=42MB responding=True
++30.1s ip 192.168.100.198 if=以太网
++30.1s ip 169.254.110.196 if=wwnet0
++30.1s ip 127.0.0.1 if=Loopback Pseudo-Interface 1
++30.2s udp 192.168.100.198:5512 pid=5168
++30.2s udp 192.168.100.198:4705 pid=5168
++30.2s done

@@ -1,0 +1,1942 @@
+﻿
+===== 10001000 (rva 001000) size 0030  ?SetClientId@CTeacherExitPacketHandler@@QAEXUtagCLIENTID@@@Z =====
+  10001000 (rva 001000)  push ecx               
+  10001001 (rva 001001)  mov eax, dword ptr [0x1003601c] 
+  10001006 (rva 001006)  xor eax, esp           
+  10001008 (rva 001008)  mov dword ptr [esp], eax 
+  1000100b (rva 00100b)  mov dx, word ptr [esp + 0xc] 
+  10001010 (rva 001010)  mov eax, ecx           
+  10001012 (rva 001012)  mov ecx, dword ptr [esp + 8] 
+  10001016 (rva 001016)  mov dword ptr [eax + 0xc], ecx 
+  10001019 (rva 001019)  mov ecx, dword ptr [esp] 
+  1000101c (rva 00101c)  xor ecx, esp           
+  1000101e (rva 00101e)  mov word ptr [eax + 0x10], dx 
+  10001022 (rva 001022)  call 0x10024716           ; -> sub_10024716
+  10001027 (rva 001027)  pop ecx                
+  10001028 (rva 001028)  ret 8                  
+  1000102b (rva 00102b)  int3                   
+  1000102c (rva 00102c)  int3                   
+  1000102d (rva 00102d)  int3                   
+  1000102e (rva 00102e)  int3                   
+  1000102f (rva 00102f)  int3                   
+
+===== 10001230 (rva 001230) size 0010  ?GetPacketMagic@CCommandPacketHandler@@UAEKXZ =====
+  10001230 (rva 001230)  mov eax, 0x434f4d44    
+  10001235 (rva 001235)  ret                    
+  10001236 (rva 001236)  int3                   
+  10001237 (rva 001237)  int3                   
+  10001238 (rva 001238)  int3                   
+  10001239 (rva 001239)  int3                   
+  1000123a (rva 00123a)  int3                   
+  1000123b (rva 00123b)  int3                   
+  1000123c (rva 00123c)  int3                   
+  1000123d (rva 00123d)  int3                   
+  1000123e (rva 00123e)  int3                   
+  1000123f (rva 00123f)  int3                   
+
+===== 100012f0 (rva 0012f0) size 0010  ?GetPacketMagic@CLiteCommandPacketHandler@@UAEKXZ =====
+  100012f0 (rva 0012f0)  mov eax, 0x4c434d44    
+  100012f5 (rva 0012f5)  ret                    
+  100012f6 (rva 0012f6)  int3                   
+  100012f7 (rva 0012f7)  int3                   
+  100012f8 (rva 0012f8)  int3                   
+  100012f9 (rva 0012f9)  int3                   
+  100012fa (rva 0012fa)  int3                   
+  100012fb (rva 0012fb)  int3                   
+  100012fc (rva 0012fc)  int3                   
+  100012fd (rva 0012fd)  int3                   
+  100012fe (rva 0012fe)  int3                   
+  100012ff (rva 0012ff)  int3                   
+
+===== 100013b0 (rva 0013b0) size 0010  ?GetPacketMagic@CQuizCommandPacketHandler@@UAEKXZ =====
+  100013b0 (rva 0013b0)  mov eax, 0x51434d44    
+  100013b5 (rva 0013b5)  ret                    
+  100013b6 (rva 0013b6)  int3                   
+  100013b7 (rva 0013b7)  int3                   
+  100013b8 (rva 0013b8)  int3                   
+  100013b9 (rva 0013b9)  int3                   
+  100013ba (rva 0013ba)  int3                   
+  100013bb (rva 0013bb)  int3                   
+  100013bc (rva 0013bc)  int3                   
+  100013bd (rva 0013bd)  int3                   
+  100013be (rva 0013be)  int3                   
+  100013bf (rva 0013bf)  int3                   
+
+===== 10001480 (rva 001480) size 0010  ?GetPacketMagic@CQuizBlockPacketHandler@@UAEKXZ =====
+  10001480 (rva 001480)  mov eax, 0x51424c4b    
+  10001485 (rva 001485)  ret                    
+  10001486 (rva 001486)  int3                   
+  10001487 (rva 001487)  int3                   
+  10001488 (rva 001488)  int3                   
+  10001489 (rva 001489)  int3                   
+  1000148a (rva 00148a)  int3                   
+  1000148b (rva 00148b)  int3                   
+  1000148c (rva 00148c)  int3                   
+  1000148d (rva 00148d)  int3                   
+  1000148e (rva 00148e)  int3                   
+  1000148f (rva 00148f)  int3                   
+
+===== 10001550 (rva 001550) size 0010  ?GetPacketMagic@CBlockPacketHandler@@UAEKXZ =====
+  10001550 (rva 001550)  mov eax, 0x424c434b    
+  10001555 (rva 001555)  ret                    
+  10001556 (rva 001556)  int3                   
+  10001557 (rva 001557)  int3                   
+  10001558 (rva 001558)  int3                   
+  10001559 (rva 001559)  int3                   
+  1000155a (rva 00155a)  int3                   
+  1000155b (rva 00155b)  int3                   
+  1000155c (rva 00155c)  int3                   
+  1000155d (rva 00155d)  int3                   
+  1000155e (rva 00155e)  int3                   
+  1000155f (rva 00155f)  int3                   
+
+===== 100062f0 (rva 0062f0) size 0090  ?IsChannelLocked@CPassiveFindTeacherTransaction@@QAEHK@Z =====
+  100062f0 (rva 0062f0)  push ebp               
+  100062f1 (rva 0062f1)  mov ebp, esp           
+  100062f3 (rva 0062f3)  and esp, 0xfffffff8    
+  100062f6 (rva 0062f6)  sub esp, 0x14          
+  100062f9 (rva 0062f9)  push ebx               
+  100062fa (rva 0062fa)  push esi               
+  100062fb (rva 0062fb)  push edi               
+  100062fc (rva 0062fc)  mov esi, ecx           
+  100062fe (rva 0062fe)  lea edi, [esi + 0x10]  
+  10006301 (rva 006301)  push edi               
+  10006302 (rva 006302)  call dword ptr [0x10026064]    ; -> KERNEL32!EnterCriticalSection
+  10006308 (rva 006308)  add esi, 0x48          
+  1000630b (rva 00630b)  lea ebx, [ebp + 8]     
+  1000630e (rva 00630e)  lea eax, [esp + 0x10]  
+  10006312 (rva 006312)  call 0x1001b410           ; -> sub_1001b410
+  10006317 (rva 006317)  mov ebx, dword ptr [esp + 0x10] 
+  1000631b (rva 00631b)  test ebx, ebx          
+  1000631d (rva 00631d)  mov eax, dword ptr [esi + 4] 
+  10006320 (rva 006320)  mov dword ptr [esp + 0x1c], eax 
+  10006324 (rva 006324)  je 0x1000632a             ; -> sub_1000632a
+  10006326 (rva 006326)  cmp ebx, esi           
+  10006328 (rva 006328)  je 0x10006330             ; -> sub_10006330
+  1000632a (rva 00632a)  call dword ptr [0x10026144]    ; -> MSVCR80!_invalid_parameter_noinfo
+  10006330 (rva 006330)  mov esi, dword ptr [esp + 0x14] 
+  10006334 (rva 006334)  cmp esi, dword ptr [esp + 0x1c] 
+  10006338 (rva 006338)  jne 0x1000634c            ; -> sub_1000634c
+  1000633a (rva 00633a)  push edi               
+  1000633b (rva 00633b)  call dword ptr [0x10026068]    ; -> KERNEL32!LeaveCriticalSection
+  10006341 (rva 006341)  xor eax, eax           
+  10006343 (rva 006343)  pop edi                
+  10006344 (rva 006344)  pop esi                
+  10006345 (rva 006345)  pop ebx                
+  10006346 (rva 006346)  mov esp, ebp           
+  10006348 (rva 006348)  pop ebp                
+  10006349 (rva 006349)  ret 4                  
+  1000634c (rva 00634c)  test ebx, ebx          
+  1000634e (rva 00634e)  jne 0x10006356            ; -> sub_10006356
+  10006350 (rva 006350)  call dword ptr [0x10026144]    ; -> MSVCR80!_invalid_parameter_noinfo
+  10006356 (rva 006356)  cmp esi, dword ptr [ebx + 4] 
+  10006359 (rva 006359)  jne 0x10006361            ; -> sub_10006361
+  1000635b (rva 00635b)  call dword ptr [0x10026144]    ; -> MSVCR80!_invalid_parameter_noinfo
+  10006361 (rva 006361)  mov ecx, dword ptr [esi + 0x10] 
+  10006364 (rva 006364)  mov esi, dword ptr [ecx + 4] 
+  10006367 (rva 006367)  push edi               
+  10006368 (rva 006368)  call dword ptr [0x10026068]    ; -> KERNEL32!LeaveCriticalSection
+  1000636e (rva 00636e)  pop edi                
+  1000636f (rva 00636f)  mov eax, esi           
+  10006371 (rva 006371)  pop esi                
+  10006372 (rva 006372)  pop ebx                
+  10006373 (rva 006373)  mov esp, ebp           
+  10006375 (rva 006375)  pop ebp                
+  10006376 (rva 006376)  ret 4                  
+  10006379 (rva 006379)  int3                   
+  1000637a (rva 00637a)  int3                   
+  1000637b (rva 00637b)  int3                   
+  1000637c (rva 00637c)  int3                   
+  1000637d (rva 00637d)  int3                   
+  1000637e (rva 00637e)  int3                   
+  1000637f (rva 00637f)  int3                   
+
+===== 100062c0 (rva 0062c0) size 0030  ?SetLogIn@CPassiveFindTeacherTransaction@@QAEXHK@Z =====
+  100062c0 (rva 0062c0)  push esi               
+  100062c1 (rva 0062c1)  push edi               
+  100062c2 (rva 0062c2)  mov esi, ecx           
+  100062c4 (rva 0062c4)  lea edi, [esi + 0x10]  
+  100062c7 (rva 0062c7)  push edi               
+  100062c8 (rva 0062c8)  call dword ptr [0x10026064]    ; -> KERNEL32!EnterCriticalSection
+  100062ce (rva 0062ce)  mov eax, dword ptr [esp + 0xc] 
+  100062d2 (rva 0062d2)  mov ecx, dword ptr [esp + 0x10] 
+  100062d6 (rva 0062d6)  push edi               
+  100062d7 (rva 0062d7)  mov dword ptr [esi + 0x30], eax 
+  100062da (rva 0062da)  mov dword ptr [esi + 0x34], ecx 
+  100062dd (rva 0062dd)  call dword ptr [0x10026068]    ; -> KERNEL32!LeaveCriticalSection
+  100062e3 (rva 0062e3)  pop edi                
+  100062e4 (rva 0062e4)  pop esi                
+  100062e5 (rva 0062e5)  ret 8                  
+  100062e8 (rva 0062e8)  int3                   
+  100062e9 (rva 0062e9)  int3                   
+  100062ea (rva 0062ea)  int3                   
+  100062eb (rva 0062eb)  int3                   
+  100062ec (rva 0062ec)  int3                   
+  100062ed (rva 0062ed)  int3                   
+  100062ee (rva 0062ee)  int3                   
+  100062ef (rva 0062ef)  int3                   
+
+===== 10006180 (rva 006180) size 0060  ?Startup@CPassiveFindTeacherTransaction@@QAEHKPAUtagCLIENTID@@HK@Z =====
+  10006180 (rva 006180)  push esi               
+  10006181 (rva 006181)  mov esi, ecx           
+  10006183 (rva 006183)  cmp dword ptr [esi + 0x2c], 0 
+  10006187 (rva 006187)  je 0x10006192             ; -> sub_10006192
+  10006189 (rva 006189)  mov eax, 1             
+  1000618e (rva 00618e)  pop esi                
+  1000618f (rva 00618f)  ret 0x10               
+  10006192 (rva 006192)  mov eax, dword ptr [esp + 8] 
+  10006196 (rva 006196)  mov dword ptr [esi + 0x28], eax 
+  10006199 (rva 006199)  mov eax, dword ptr [esp + 0xc] 
+  1000619d (rva 00619d)  mov ecx, dword ptr [eax] 
+  1000619f (rva 00619f)  mov dword ptr [esi + 0x40], ecx 
+  100061a2 (rva 0061a2)  mov dx, word ptr [eax + 4] 
+  100061a6 (rva 0061a6)  mov ecx, dword ptr [esp + 0x14] 
+  100061aa (rva 0061aa)  mov eax, dword ptr [esp + 0x10] 
+  100061ae (rva 0061ae)  mov dword ptr [esi + 0x3c], ecx 
+  100061b1 (rva 0061b1)  mov ecx, esi           
+  100061b3 (rva 0061b3)  mov word ptr [esi + 0x44], dx 
+  100061b7 (rva 0061b7)  mov dword ptr [esi + 0x38], eax 
+  100061ba (rva 0061ba)  call 0x10006980           ; -> sub_10006980
+  100061bf (rva 0061bf)  mov ecx, dword ptr [esi + 8] 
+  100061c2 (rva 0061c2)  mov edx, dword ptr [ecx] 
+  100061c4 (rva 0061c4)  mov eax, dword ptr [esi + 0xc] 
+  100061c7 (rva 0061c7)  mov edx, dword ptr [edx + 0x28] 
+  100061ca (rva 0061ca)  push 0                 
+  100061cc (rva 0061cc)  push 0x3e8             
+  100061d1 (rva 0061d1)  push eax               
+  100061d2 (rva 0061d2)  call edx               
+  100061d4 (rva 0061d4)  mov eax, 1             
+  100061d9 (rva 0061d9)  mov dword ptr [esi + 0x2c], eax 
+  100061dc (rva 0061dc)  pop esi                
+  100061dd (rva 0061dd)  ret 0x10               
+
+===== 10006db0 (rva 006db0) size 0050  ?HasChannel@CPassiveFindTeacherTransaction@@IAEHK@Z =====
+  10006db0 (rva 006db0)  push ebp               
+  10006db1 (rva 006db1)  mov ebp, esp           
+  10006db3 (rva 006db3)  and esp, 0xfffffff8    
+  10006db6 (rva 006db6)  sub esp, 0xc           
+  10006db9 (rva 006db9)  push ebx               
+  10006dba (rva 006dba)  push esi               
+  10006dbb (rva 006dbb)  push edi               
+  10006dbc (rva 006dbc)  lea esi, [ecx + 0x48]  
+  10006dbf (rva 006dbf)  lea ebx, [ebp + 8]     
+  10006dc2 (rva 006dc2)  lea eax, [esp + 0x10]  
+  10006dc6 (rva 006dc6)  call 0x1001b410           ; -> sub_1001b410
+  10006dcb (rva 006dcb)  mov eax, dword ptr [esp + 0x10] 
+  10006dcf (rva 006dcf)  test eax, eax          
+  10006dd1 (rva 006dd1)  mov edi, dword ptr [esi + 4] 
+  10006dd4 (rva 006dd4)  je 0x10006dda             ; -> sub_10006dda
+  10006dd6 (rva 006dd6)  cmp eax, esi           
+  10006dd8 (rva 006dd8)  je 0x10006de0             ; -> sub_10006de0
+  10006dda (rva 006dda)  call dword ptr [0x10026144]    ; -> MSVCR80!_invalid_parameter_noinfo
+  10006de0 (rva 006de0)  xor eax, eax           
+  10006de2 (rva 006de2)  cmp dword ptr [esp + 0x14], edi 
+  10006de6 (rva 006de6)  pop edi                
+  10006de7 (rva 006de7)  pop esi                
+  10006de8 (rva 006de8)  setne al               
+  10006deb (rva 006deb)  pop ebx                
+  10006dec (rva 006dec)  mov esp, ebp           
+  10006dee (rva 006dee)  pop ebp                
+  10006def (rva 006def)  ret 4                  
+  10006df2 (rva 006df2)  int3                   
+  10006df3 (rva 006df3)  int3                   
+  10006df4 (rva 006df4)  int3                   
+  10006df5 (rva 006df5)  int3                   
+  10006df6 (rva 006df6)  int3                   
+  10006df7 (rva 006df7)  int3                   
+  10006df8 (rva 006df8)  int3                   
+  10006df9 (rva 006df9)  int3                   
+  10006dfa (rva 006dfa)  int3                   
+  10006dfb (rva 006dfb)  int3                   
+  10006dfc (rva 006dfc)  int3                   
+  10006dfd (rva 006dfd)  int3                   
+  10006dfe (rva 006dfe)  int3                   
+  10006dff (rva 006dff)  int3                   
+
+===== 10006e00 (rva 006e00) size 00c0  ?InsertChannel@CPassiveFindTeacherTransaction@@IAEXPAUtagFINDTEACHER_ANNOUNCE_CHANNEL@@@Z =====
+  10006e00 (rva 006e00)  push ebp               
+  10006e01 (rva 006e01)  mov ebp, esp           
+  10006e03 (rva 006e03)  and esp, 0xfffffff8    
+  10006e06 (rva 006e06)  sub esp, 0x1c          
+  10006e09 (rva 006e09)  push ebx               
+  10006e0a (rva 006e0a)  push esi               
+  10006e0b (rva 006e0b)  push edi               
+  10006e0c (rva 006e0c)  mov edi, dword ptr [ebp + 8] 
+  10006e0f (rva 006e0f)  movzx eax, byte ptr [edi] 
+  10006e12 (rva 006e12)  mov dword ptr [esp + 0x10], eax 
+  10006e16 (rva 006e16)  lea esi, [ecx + 0x48]  
+  10006e19 (rva 006e19)  lea ebx, [esp + 0x10]  
+  10006e1d (rva 006e1d)  lea eax, [esp + 0x14]  
+  10006e21 (rva 006e21)  call 0x1001b410           ; -> sub_1001b410
+  10006e26 (rva 006e26)  mov eax, dword ptr [esp + 0x14] 
+  10006e2a (rva 006e2a)  test eax, eax          
+  10006e2c (rva 006e2c)  mov ebx, dword ptr [esi + 4] 
+  10006e2f (rva 006e2f)  je 0x10006e35             ; -> sub_10006e35
+  10006e31 (rva 006e31)  cmp eax, esi           
+  10006e33 (rva 006e33)  je 0x10006e3b             ; -> sub_10006e3b
+  10006e35 (rva 006e35)  call dword ptr [0x10026144]    ; -> MSVCR80!_invalid_parameter_noinfo
+  10006e3b (rva 006e3b)  cmp dword ptr [esp + 0x18], ebx 
+  10006e3f (rva 006e3f)  jne 0x10006eab            ; -> sub_10006eab
+  10006e41 (rva 006e41)  push 0x58              
+  10006e43 (rva 006e43)  call dword ptr [0x100260d8]    ; -> MSVCR80!malloc
+  10006e49 (rva 006e49)  mov ecx, dword ptr [edi + 4] 
+  10006e4c (rva 006e4c)  mov ebx, eax           
+  10006e4e (rva 006e4e)  mov dword ptr [ebx], ecx 
+  10006e50 (rva 006e50)  movzx edx, byte ptr [edi + 2] 
+  10006e54 (rva 006e54)  and edx, 1             
+  10006e57 (rva 006e57)  add esp, 4             
+  10006e5a (rva 006e5a)  mov dword ptr [ebx + 4], edx 
+  10006e5d (rva 006e5d)  call dword ptr [0x1002602c]    ; -> KERNEL32!GetTickCount
+  10006e63 (rva 006e63)  mov dword ptr [ebx + 8], eax 
+  10006e66 (rva 006e66)  xor eax, eax           
+  10006e68 (rva 006e68)  mov dword ptr [ebx + 0xc], eax 
+  10006e6b (rva 006e6b)  mov dword ptr [ebx + 0x50], eax 
+  10006e6e (rva 006e6e)  mov dword ptr [ebx + 0x54], eax 
+  10006e71 (rva 006e71)  lea eax, [edi + 8]     
+  10006e74 (rva 006e74)  lea edx, [ebx + 0x10]  
+  10006e77 (rva 006e77)  sub edx, eax           
+  10006e79 (rva 006e79)  lea esp, [esp]         
+  10006e80 (rva 006e80)  movzx ecx, word ptr [eax] 
+  10006e83 (rva 006e83)  mov word ptr [edx + eax], cx 
+  10006e87 (rva 006e87)  add eax, 2             
+  10006e8a (rva 006e8a)  test cx, cx            
+  10006e8d (rva 006e8d)  jne 0x10006e80            ; -> sub_10006e80
+  10006e8f (rva 006e8f)  movzx eax, byte ptr [edi] 
+  10006e92 (rva 006e92)  lea ecx, [esp + 0x14]  
+  10006e96 (rva 006e96)  push ecx               
+  10006e97 (rva 006e97)  lea edx, [esp + 0x20]  
+  10006e9b (rva 006e9b)  mov dword ptr [esp + 0x1c], ebx 
+  10006e9f (rva 006e9f)  push edx               
+  10006ea0 (rva 006ea0)  mov ebx, esi           
+  10006ea2 (rva 006ea2)  mov dword ptr [esp + 0x1c], eax 
+  10006ea6 (rva 006ea6)  call 0x1001b2b0           ; -> sub_1001b2b0
+  10006eab (rva 006eab)  pop edi                
+  10006eac (rva 006eac)  pop esi                
+  10006ead (rva 006ead)  pop ebx                
+  10006eae (rva 006eae)  mov esp, ebp           
+  10006eb0 (rva 006eb0)  pop ebp                
+  10006eb1 (rva 006eb1)  ret 4                  
+  10006eb4 (rva 006eb4)  int3                   
+  10006eb5 (rva 006eb5)  int3                   
+  10006eb6 (rva 006eb6)  int3                   
+  10006eb7 (rva 006eb7)  int3                   
+  10006eb8 (rva 006eb8)  int3                   
+  10006eb9 (rva 006eb9)  int3                   
+  10006eba (rva 006eba)  int3                   
+  10006ebb (rva 006ebb)  int3                   
+  10006ebc (rva 006ebc)  int3                   
+  10006ebd (rva 006ebd)  int3                   
+  10006ebe (rva 006ebe)  int3                   
+  10006ebf (rva 006ebf)  int3                   
+
+===== 10007000 (rva 007000) size 00c0  ?InsertChannel@CPassiveFindTeacherTransaction@@IAEXPAUtagFINDTEACHER_ANNOUNCE_AUTO_CONNECT@@@Z =====
+  10007000 (rva 007000)  push ebp               
+  10007001 (rva 007001)  mov ebp, esp           
+  10007003 (rva 007003)  and esp, 0xfffffff8    
+  10007006 (rva 007006)  sub esp, 0x1c          
+  10007009 (rva 007009)  push ebx               
+  1000700a (rva 00700a)  push esi               
+  1000700b (rva 00700b)  push edi               
+  1000700c (rva 00700c)  mov edi, dword ptr [ebp + 8] 
+  1000700f (rva 00700f)  movzx eax, byte ptr [edi] 
+  10007012 (rva 007012)  mov dword ptr [esp + 0x10], eax 
+  10007016 (rva 007016)  lea esi, [ecx + 0x48]  
+  10007019 (rva 007019)  lea ebx, [esp + 0x10]  
+  1000701d (rva 00701d)  lea eax, [esp + 0x14]  
+  10007021 (rva 007021)  call 0x1001b410           ; -> sub_1001b410
+  10007026 (rva 007026)  mov eax, dword ptr [esp + 0x14] 
+  1000702a (rva 00702a)  test eax, eax          
+  1000702c (rva 00702c)  mov ebx, dword ptr [esi + 4] 
+  1000702f (rva 00702f)  je 0x10007035             ; -> sub_10007035
+  10007031 (rva 007031)  cmp eax, esi           
+  10007033 (rva 007033)  je 0x1000703b             ; -> sub_1000703b
+  10007035 (rva 007035)  call dword ptr [0x10026144]    ; -> MSVCR80!_invalid_parameter_noinfo
+  1000703b (rva 00703b)  cmp dword ptr [esp + 0x18], ebx 
+  1000703f (rva 00703f)  jne 0x100070ad            ; -> sub_100070ad
+  10007041 (rva 007041)  push 0x58              
+  10007043 (rva 007043)  call dword ptr [0x100260d8]    ; -> MSVCR80!malloc
+  10007049 (rva 007049)  mov ecx, dword ptr [edi + 4] 
+  1000704c (rva 00704c)  mov ebx, eax           
+  1000704e (rva 00704e)  mov dword ptr [ebx], ecx 
+  10007050 (rva 007050)  movzx edx, byte ptr [edi + 2] 
+  10007054 (rva 007054)  and edx, 1             
+  10007057 (rva 007057)  add esp, 4             
+  1000705a (rva 00705a)  mov dword ptr [ebx + 4], edx 
+  1000705d (rva 00705d)  call dword ptr [0x1002602c]    ; -> KERNEL32!GetTickCount
+  10007063 (rva 007063)  mov dword ptr [ebx + 8], eax 
+  10007066 (rva 007066)  mov dword ptr [ebx + 0xc], 0 
+  1000706d (rva 00706d)  mov dword ptr [ebx + 0x50], 1 
+  10007074 (rva 007074)  mov eax, dword ptr [edi + 8] 
+  10007077 (rva 007077)  mov dword ptr [ebx + 0x54], eax 
+  1000707a (rva 00707a)  lea eax, [edi + 0x10]  
+  1000707d (rva 00707d)  lea edx, [ebx + 0x10]  
+  10007080 (rva 007080)  sub edx, eax           
+  10007082 (rva 007082)  movzx ecx, word ptr [eax] 
+  10007085 (rva 007085)  mov word ptr [edx + eax], cx 
+  10007089 (rva 007089)  add eax, 2             
+  1000708c (rva 00708c)  test cx, cx            
+  1000708f (rva 00708f)  jne 0x10007082            ; -> sub_10007082
+  10007091 (rva 007091)  movzx ecx, byte ptr [edi] 
+  10007094 (rva 007094)  lea edx, [esp + 0x14]  
+  10007098 (rva 007098)  push edx               
+  10007099 (rva 007099)  lea eax, [esp + 0x20]  
+  1000709d (rva 00709d)  mov dword ptr [esp + 0x1c], ebx 
+  100070a1 (rva 0070a1)  push eax               
+  100070a2 (rva 0070a2)  mov ebx, esi           
+  100070a4 (rva 0070a4)  mov dword ptr [esp + 0x1c], ecx 
+  100070a8 (rva 0070a8)  call 0x1001b2b0           ; -> sub_1001b2b0
+  100070ad (rva 0070ad)  pop edi                
+  100070ae (rva 0070ae)  pop esi                
+  100070af (rva 0070af)  pop ebx                
+  100070b0 (rva 0070b0)  mov esp, ebp           
+  100070b2 (rva 0070b2)  pop ebp                
+  100070b3 (rva 0070b3)  ret 4                  
+  100070b6 (rva 0070b6)  int3                   
+  100070b7 (rva 0070b7)  int3                   
+  100070b8 (rva 0070b8)  int3                   
+  100070b9 (rva 0070b9)  int3                   
+  100070ba (rva 0070ba)  int3                   
+  100070bb (rva 0070bb)  int3                   
+  100070bc (rva 0070bc)  int3                   
+  100070bd (rva 0070bd)  int3                   
+  100070be (rva 0070be)  int3                   
+  100070bf (rva 0070bf)  int3                   
+
+===== 10006ec0 (rva 006ec0) size 0090  ?DeleteChannel@CPassiveFindTeacherTransaction@@IAEXK@Z =====
+  10006ec0 (rva 006ec0)  push ebp               
+  10006ec1 (rva 006ec1)  mov ebp, esp           
+  10006ec3 (rva 006ec3)  and esp, 0xfffffff8    
+  10006ec6 (rva 006ec6)  sub esp, 0x14          
+  10006ec9 (rva 006ec9)  push ebx               
+  10006eca (rva 006eca)  push esi               
+  10006ecb (rva 006ecb)  push edi               
+  10006ecc (rva 006ecc)  mov edi, ecx           
+  10006ece (rva 006ece)  lea esi, [edi + 0x48]  
+  10006ed1 (rva 006ed1)  lea ebx, [ebp + 8]     
+  10006ed4 (rva 006ed4)  lea eax, [esp + 0x10]  
+  10006ed8 (rva 006ed8)  call 0x1001b410           ; -> sub_1001b410
+  10006edd (rva 006edd)  mov ebx, dword ptr [esp + 0x10] 
+  10006ee1 (rva 006ee1)  test ebx, ebx          
+  10006ee3 (rva 006ee3)  mov eax, dword ptr [esi + 4] 
+  10006ee6 (rva 006ee6)  mov dword ptr [esp + 0x1c], eax 
+  10006eea (rva 006eea)  je 0x10006ef0             ; -> sub_10006ef0
+  10006eec (rva 006eec)  cmp ebx, esi           
+  10006eee (rva 006eee)  je 0x10006ef6             ; -> sub_10006ef6
+  10006ef0 (rva 006ef0)  call dword ptr [0x10026144]    ; -> MSVCR80!_invalid_parameter_noinfo
+  10006ef6 (rva 006ef6)  mov ecx, dword ptr [esp + 0x14] 
+  10006efa (rva 006efa)  cmp ecx, dword ptr [esp + 0x1c] 
+  10006efe (rva 006efe)  je 0x10006f46             ; -> sub_10006f46
+  10006f00 (rva 006f00)  test ebx, ebx          
+  10006f02 (rva 006f02)  jne 0x10006f0a            ; -> sub_10006f0a
+  10006f04 (rva 006f04)  call dword ptr [0x10026144]    ; -> MSVCR80!_invalid_parameter_noinfo
+  10006f0a (rva 006f0a)  mov edx, dword ptr [esp + 0x14] 
+  10006f0e (rva 006f0e)  cmp edx, dword ptr [ebx + 4] 
+  10006f11 (rva 006f11)  jne 0x10006f19            ; -> sub_10006f19
+  10006f13 (rva 006f13)  call dword ptr [0x10026144]    ; -> MSVCR80!_invalid_parameter_noinfo
+  10006f19 (rva 006f19)  mov eax, dword ptr [esp + 0x14] 
+  10006f1d (rva 006f1d)  mov ecx, dword ptr [eax + 0x10] 
+  10006f20 (rva 006f20)  push ecx               
+  10006f21 (rva 006f21)  call dword ptr [0x100260bc]    ; -> MSVCR80!free
+  10006f27 (rva 006f27)  mov edx, dword ptr [esp + 0x18] 
+  10006f2b (rva 006f2b)  add esp, 4             
+  10006f2e (rva 006f2e)  push edx               
+  10006f2f (rva 006f2f)  push ebx               
+  10006f30 (rva 006f30)  lea eax, [esp + 0x20]  
+  10006f34 (rva 006f34)  push eax               
+  10006f35 (rva 006f35)  push esi               
+  10006f36 (rva 006f36)  call 0x1001e3c0           ; -> sub_1001e3c0
+  10006f3b (rva 006f3b)  mov ecx, dword ptr [ebp + 8] 
+  10006f3e (rva 006f3e)  push ecx               
+  10006f3f (rva 006f3f)  mov ecx, edi           
+  10006f41 (rva 006f41)  call 0x10006740           ; -> sub_10006740
+  10006f46 (rva 006f46)  pop edi                
+  10006f47 (rva 006f47)  pop esi                
+  10006f48 (rva 006f48)  pop ebx                
+  10006f49 (rva 006f49)  mov esp, ebp           
+  10006f4b (rva 006f4b)  pop ebp                
+  10006f4c (rva 006f4c)  ret 4                  
+  10006f4f (rva 006f4f)  int3                   
+
+===== 10006bb0 (rva 006bb0) size 0200  ?UpdateChannelLastAnnounce@CPassiveFindTeacherTransaction@@IAEXPAUtagFINDTEACHER_ANNOUNCE_CHANNEL@@@Z =====
+  10006bb0 (rva 006bb0)  push ebp               
+  10006bb1 (rva 006bb1)  mov ebp, esp           
+  10006bb3 (rva 006bb3)  and esp, 0xfffffff8    
+  10006bb6 (rva 006bb6)  sub esp, 0x1c          
+  10006bb9 (rva 006bb9)  mov eax, dword ptr [0x1003601c] 
+  10006bbe (rva 006bbe)  xor eax, esp           
+  10006bc0 (rva 006bc0)  mov dword ptr [esp + 0x18], eax 
+  10006bc4 (rva 006bc4)  push ebx               
+  10006bc5 (rva 006bc5)  push esi               
+  10006bc6 (rva 006bc6)  push edi               
+  10006bc7 (rva 006bc7)  mov edi, dword ptr [ebp + 8] 
+  10006bca (rva 006bca)  movzx eax, byte ptr [edi] 
+  10006bcd (rva 006bcd)  mov dword ptr [esp + 0x14], eax 
+  10006bd1 (rva 006bd1)  lea esi, [ecx + 0x48]  
+  10006bd4 (rva 006bd4)  lea ebx, [esp + 0x14]  
+  10006bd8 (rva 006bd8)  lea eax, [esp + 0x1c]  
+  10006bdc (rva 006bdc)  mov dword ptr [esp + 0x10], ecx 
+  10006be0 (rva 006be0)  call 0x1001b410           ; -> sub_1001b410
+  10006be5 (rva 006be5)  mov ebx, dword ptr [esp + 0x1c] 
+  10006be9 (rva 006be9)  test ebx, ebx          
+  10006beb (rva 006beb)  mov ecx, dword ptr [esi + 4] 
+  10006bee (rva 006bee)  mov dword ptr [esp + 0x18], ecx 
+  10006bf2 (rva 006bf2)  je 0x10006bf8             ; -> sub_10006bf8
+  10006bf4 (rva 006bf4)  cmp ebx, esi           
+  10006bf6 (rva 006bf6)  je 0x10006bfe             ; -> sub_10006bfe
+  10006bf8 (rva 006bf8)  call dword ptr [0x10026144]    ; -> MSVCR80!_invalid_parameter_noinfo
+  10006bfe (rva 006bfe)  mov esi, dword ptr [esp + 0x20] 
+  10006c02 (rva 006c02)  cmp esi, dword ptr [esp + 0x18] 
+  10006c06 (rva 006c06)  je 0x10006d9b             ; -> sub_10006d9b
+  10006c0c (rva 006c0c)  test ebx, ebx          
+  10006c0e (rva 006c0e)  jne 0x10006c16            ; -> sub_10006c16
+  10006c10 (rva 006c10)  call dword ptr [0x10026144]    ; -> MSVCR80!_invalid_parameter_noinfo
+  10006c16 (rva 006c16)  cmp esi, dword ptr [ebx + 4] 
+  10006c19 (rva 006c19)  jne 0x10006c21            ; -> sub_10006c21
+  10006c1b (rva 006c1b)  call dword ptr [0x10026144]    ; -> MSVCR80!_invalid_parameter_noinfo
+  10006c21 (rva 006c21)  mov ebx, dword ptr [esi + 0x10] 
+  10006c24 (rva 006c24)  call dword ptr [0x1002602c]    ; -> KERNEL32!GetTickCount
+  10006c2a (rva 006c2a)  mov esi, dword ptr [esp + 0x10] 
+  10006c2e (rva 006c2e)  mov dword ptr [ebx + 8], eax 
+  10006c31 (rva 006c31)  movzx eax, byte ptr [edi + 2] 
+  10006c35 (rva 006c35)  and eax, 1             
+  10006c38 (rva 006c38)  cmp dword ptr [ebx + 4], eax 
+  10006c3b (rva 006c3b)  je 0x10006c4c             ; -> sub_10006c4c
+  10006c3d (rva 006c3d)  mov dword ptr [ebx + 4], eax 
+  10006c40 (rva 006c40)  movzx edx, byte ptr [edi] 
+  10006c43 (rva 006c43)  push eax               
+  10006c44 (rva 006c44)  push edx               
+  10006c45 (rva 006c45)  mov ecx, esi           
+  10006c47 (rva 006c47)  call 0x100068c0           ; -> sub_100068c0
+  10006c4c (rva 006c4c)  cmp dword ptr [ebx + 0xc], 0 
+  10006c50 (rva 006c50)  jne 0x10006c70            ; -> sub_10006c70
+  10006c52 (rva 006c52)  mov eax, dword ptr [ebx] 
+  10006c54 (rva 006c54)  push eax               
+  10006c55 (rva 006c55)  mov ecx, esi           
+  10006c57 (rva 006c57)  call 0x10006b00           ; -> sub_10006b00
+  10006c5c (rva 006c5c)  pop edi                
+  10006c5d (rva 006c5d)  pop esi                
+  10006c5e (rva 006c5e)  pop ebx                
+  10006c5f (rva 006c5f)  mov ecx, dword ptr [esp + 0x18] 
+  10006c63 (rva 006c63)  xor ecx, esp           
+  10006c65 (rva 006c65)  call 0x10024716           ; -> sub_10024716
+  10006c6a (rva 006c6a)  mov esp, ebp           
+  10006c6c (rva 006c6c)  pop ebp                
+  10006c6d (rva 006c6d)  ret 4                  
+  10006c70 (rva 006c70)  cmp dword ptr [ebx + 4], 0 
+  10006c74 (rva 006c74)  je 0x10006d9b             ; -> sub_10006d9b
+  10006c7a (rva 006c7a)  cmp dword ptr [esi + 0x30], 0 
+  10006c7e (rva 006c7e)  je 0x10006d20             ; -> sub_10006d20
+  10006c84 (rva 006c84)  mov ecx, dword ptr [edi + 4] 
+  10006c87 (rva 006c87)  cmp ecx, dword ptr [esi + 0x34] 
+  10006c8a (rva 006c8a)  jne 0x10006d9b            ; -> sub_10006d9b
+  10006c90 (rva 006c90)  mov eax, dword ptr [edi] 
+  10006c92 (rva 006c92)  mov dword ptr [esp + 0x10], eax 
+  10006c96 (rva 006c96)  shr eax, 0x11          
+  10006c99 (rva 006c99)  lea ecx, [edi + eax*2 + 0xa] 
+  10006c9d (rva 006c9d)  movzx eax, byte ptr [edi + 1] 
+  10006ca1 (rva 006ca1)  xor ebx, ebx           
+  10006ca3 (rva 006ca3)  test eax, eax          
+  10006ca5 (rva 006ca5)  mov dword ptr [esp + 0x14], eax 
+  10006ca9 (rva 006ca9)  jbe 0x10006d9b            ; -> sub_10006d9b
+  10006caf (rva 006caf)  mov edi, ecx           
+  10006cb1 (rva 006cb1)  movzx ecx, word ptr [edi + 4] 
+  10006cb5 (rva 006cb5)  mov edx, dword ptr [edi] 
+  10006cb7 (rva 006cb7)  sub esp, 8             
+  10006cba (rva 006cba)  mov eax, esp           
+  10006cbc (rva 006cbc)  mov dword ptr [eax], edx 
+  10006cbe (rva 006cbe)  mov edx, dword ptr [esi + 0x40] 
+  10006cc1 (rva 006cc1)  mov word ptr [eax + 4], cx 
+  10006cc5 (rva 006cc5)  movzx ecx, word ptr [esi + 0x44] 
+  10006cc9 (rva 006cc9)  sub esp, 8             
+  10006ccc (rva 006ccc)  mov eax, esp           
+  10006cce (rva 006cce)  mov dword ptr [eax], edx 
+  10006cd0 (rva 006cd0)  mov word ptr [eax + 4], cx 
+  10006cd4 (rva 006cd4)  mov ecx, esi           
+  10006cd6 (rva 006cd6)  call 0x10007130           ; -> sub_10007130
+  10006cdb (rva 006cdb)  test eax, eax          
+  10006cdd (rva 006cdd)  je 0x10006cff             ; -> sub_10006cff
+  10006cdf (rva 006cdf)  add ebx, 1             
+  10006ce2 (rva 006ce2)  add edi, 6             
+  10006ce5 (rva 006ce5)  cmp ebx, dword ptr [esp + 0x14] 
+  10006ce9 (rva 006ce9)  jb 0x10006cb1             ; -> sub_10006cb1
+  10006ceb (rva 006ceb)  pop edi                
+  10006cec (rva 006cec)  pop esi                
+  10006ced (rva 006ced)  pop ebx                
+  10006cee (rva 006cee)  mov ecx, dword ptr [esp + 0x18] 
+  10006cf2 (rva 006cf2)  xor ecx, esp           
+  10006cf4 (rva 006cf4)  call 0x10024716           ; -> sub_10024716
+  10006cf9 (rva 006cf9)  mov esp, ebp           
+  10006cfb (rva 006cfb)  pop ebp                
+  10006cfc (rva 006cfc)  ret 4                  
+  10006cff (rva 006cff)  movzx edx, byte ptr [esp + 0x10] 
+  10006d04 (rva 006d04)  push edx               
+  10006d05 (rva 006d05)  mov ecx, esi           
+  10006d07 (rva 006d07)  call 0x10006860           ; -> sub_10006860
+  10006d0c (rva 006d0c)  pop edi                
+  10006d0d (rva 006d0d)  pop esi                
+  10006d0e (rva 006d0e)  pop ebx                
+  10006d0f (rva 006d0f)  mov ecx, dword ptr [esp + 0x18] 
+  10006d13 (rva 006d13)  xor ecx, esp           
+  10006d15 (rva 006d15)  call 0x10024716           ; -> sub_10024716
+  10006d1a (rva 006d1a)  mov esp, ebp           
+  10006d1c (rva 006d1c)  pop ebp                
+  10006d1d (rva 006d1d)  ret 4                  
+  10006d20 (rva 006d20)  mov eax, dword ptr [edi] 
+  10006d22 (rva 006d22)  mov dword ptr [esp + 0x10], eax 
+  10006d26 (rva 006d26)  shr eax, 0x11          
+  10006d29 (rva 006d29)  lea ecx, [edi + eax*2 + 0xa] 
+  10006d2d (rva 006d2d)  movzx eax, byte ptr [edi + 1] 
+  10006d31 (rva 006d31)  xor ebx, ebx           
+  10006d33 (rva 006d33)  test eax, eax          
+  10006d35 (rva 006d35)  mov dword ptr [esp + 0x14], eax 
+  10006d39 (rva 006d39)  jbe 0x10006d9b            ; -> sub_10006d9b
+  10006d3b (rva 006d3b)  mov edi, ecx           
+  10006d3d (rva 006d3d)  lea ecx, [ecx]         
+  10006d40 (rva 006d40)  movzx edx, word ptr [edi + 4] 
+  10006d44 (rva 006d44)  mov ecx, dword ptr [edi] 
+  10006d46 (rva 006d46)  sub esp, 8             
+  10006d49 (rva 006d49)  mov eax, esp           
+  10006d4b (rva 006d4b)  mov dword ptr [eax], ecx 
+  10006d4d (rva 006d4d)  mov ecx, dword ptr [esi + 0x40] 
+  10006d50 (rva 006d50)  mov word ptr [eax + 4], dx 
+  10006d54 (rva 006d54)  movzx edx, word ptr [esi + 0x44] 
+  10006d58 (rva 006d58)  sub esp, 8             
+  10006d5b (rva 006d5b)  mov eax, esp           
+  10006d5d (rva 006d5d)  mov dword ptr [eax], ecx 
+  10006d5f (rva 006d5f)  mov ecx, esi           
+  10006d61 (rva 006d61)  mov word ptr [eax + 4], dx 
+  10006d65 (rva 006d65)  call 0x10007130           ; -> sub_10007130
+  10006d6a (rva 006d6a)  test eax, eax          
+  10006d6c (rva 006d6c)  je 0x10006d8e             ; -> sub_10006d8e
+  10006d6e (rva 006d6e)  add ebx, 1             
+  10006d71 (rva 006d71)  add edi, 6             
+  10006d74 (rva 006d74)  cmp ebx, dword ptr [esp + 0x14] 
+  10006d78 (rva 006d78)  jb 0x10006d40             ; -> sub_10006d40
+  10006d7a (rva 006d7a)  pop edi                
+  10006d7b (rva 006d7b)  pop esi                
+  10006d7c (rva 006d7c)  pop ebx                
+  10006d7d (rva 006d7d)  mov ecx, dword ptr [esp + 0x18] 
+  10006d81 (rva 006d81)  xor ecx, esp           
+  10006d83 (rva 006d83)  call 0x10024716           ; -> sub_10024716
+  10006d88 (rva 006d88)  mov esp, ebp           
+  10006d8a (rva 006d8a)  pop ebp                
+  10006d8b (rva 006d8b)  ret 4                  
+  10006d8e (rva 006d8e)  movzx eax, byte ptr [esp + 0x10] 
+  10006d93 (rva 006d93)  push eax               
+  10006d94 (rva 006d94)  mov ecx, esi           
+  10006d96 (rva 006d96)  call 0x10006800           ; -> sub_10006800
+  10006d9b (rva 006d9b)  mov ecx, dword ptr [esp + 0x24] 
+  10006d9f (rva 006d9f)  pop edi                
+  10006da0 (rva 006da0)  pop esi                
+  10006da1 (rva 006da1)  pop ebx                
+  10006da2 (rva 006da2)  xor ecx, esp           
+  10006da4 (rva 006da4)  call 0x10024716           ; -> sub_10024716
+  10006da9 (rva 006da9)  mov esp, ebp           
+  10006dab (rva 006dab)  pop ebp                
+  10006dac (rva 006dac)  ret 4                  
+  10006daf (rva 006daf)  int3                   
+
+===== 10006f50 (rva 006f50) size 00b0  ?UpdateChannelLastAnnounce@CPassiveFindTeacherTransaction@@IAEXPAUtagFINDTEACHER_ANNOUNCE_AUTO_CONNECT@@@Z =====
+  10006f50 (rva 006f50)  push ebp               
+  10006f51 (rva 006f51)  mov ebp, esp           
+  10006f53 (rva 006f53)  and esp, 0xfffffff8    
+  10006f56 (rva 006f56)  sub esp, 0x14          
+  10006f59 (rva 006f59)  mov eax, dword ptr [ebp + 8] 
+  10006f5c (rva 006f5c)  push ebx               
+  10006f5d (rva 006f5d)  push esi               
+  10006f5e (rva 006f5e)  push edi               
+  10006f5f (rva 006f5f)  mov edi, ecx           
+  10006f61 (rva 006f61)  movzx ecx, byte ptr [eax] 
+  10006f64 (rva 006f64)  lea esi, [edi + 0x48]  
+  10006f67 (rva 006f67)  lea ebx, [esp + 0x10]  
+  10006f6b (rva 006f6b)  lea eax, [esp + 0x18]  
+  10006f6f (rva 006f6f)  mov dword ptr [esp + 0x10], ecx 
+  10006f73 (rva 006f73)  call 0x1001b410           ; -> sub_1001b410
+  10006f78 (rva 006f78)  mov ebx, dword ptr [esp + 0x18] 
+  10006f7c (rva 006f7c)  test ebx, ebx          
+  10006f7e (rva 006f7e)  mov edx, dword ptr [esi + 4] 
+  10006f81 (rva 006f81)  mov dword ptr [esp + 0x14], edx 
+  10006f85 (rva 006f85)  je 0x10006f8b             ; -> sub_10006f8b
+  10006f87 (rva 006f87)  cmp ebx, esi           
+  10006f89 (rva 006f89)  je 0x10006f91             ; -> sub_10006f91
+  10006f8b (rva 006f8b)  call dword ptr [0x10026144]    ; -> MSVCR80!_invalid_parameter_noinfo
+  10006f91 (rva 006f91)  mov esi, dword ptr [esp + 0x1c] 
+  10006f95 (rva 006f95)  cmp esi, dword ptr [esp + 0x14] 
+  10006f99 (rva 006f99)  je 0x10006ff7             ; -> sub_10006ff7
+  10006f9b (rva 006f9b)  test ebx, ebx          
+  10006f9d (rva 006f9d)  jne 0x10006fa5            ; -> sub_10006fa5
+  10006f9f (rva 006f9f)  call dword ptr [0x10026144]    ; -> MSVCR80!_invalid_parameter_noinfo
+  10006fa5 (rva 006fa5)  cmp esi, dword ptr [ebx + 4] 
+  10006fa8 (rva 006fa8)  jne 0x10006fb0            ; -> sub_10006fb0
+  10006faa (rva 006faa)  call dword ptr [0x10026144]    ; -> MSVCR80!_invalid_parameter_noinfo
+  10006fb0 (rva 006fb0)  mov esi, dword ptr [esi + 0x10] 
+  10006fb3 (rva 006fb3)  call dword ptr [0x1002602c]    ; -> KERNEL32!GetTickCount
+  10006fb9 (rva 006fb9)  cmp dword ptr [esi + 0xc], 0 
+  10006fbd (rva 006fbd)  mov dword ptr [esi + 8], eax 
+  10006fc0 (rva 006fc0)  jne 0x10006fd5            ; -> sub_10006fd5
+  10006fc2 (rva 006fc2)  mov eax, dword ptr [esi] 
+  10006fc4 (rva 006fc4)  push eax               
+  10006fc5 (rva 006fc5)  mov ecx, edi           
+  10006fc7 (rva 006fc7)  call 0x10006b00           ; -> sub_10006b00
+  10006fcc (rva 006fcc)  pop edi                
+  10006fcd (rva 006fcd)  pop esi                
+  10006fce (rva 006fce)  pop ebx                
+  10006fcf (rva 006fcf)  mov esp, ebp           
+  10006fd1 (rva 006fd1)  pop ebp                
+  10006fd2 (rva 006fd2)  ret 4                  
+  10006fd5 (rva 006fd5)  cmp dword ptr [edi + 0x30], 0 
+  10006fd9 (rva 006fd9)  jne 0x10006ff7            ; -> sub_10006ff7
+  10006fdb (rva 006fdb)  cmp dword ptr [esi + 0x50], 0 
+  10006fdf (rva 006fdf)  je 0x10006ff7             ; -> sub_10006ff7
+  10006fe1 (rva 006fe1)  mov ecx, dword ptr [esi + 0x54] 
+  10006fe4 (rva 006fe4)  test dword ptr [edi + 0x3c], ecx 
+  10006fe7 (rva 006fe7)  je 0x10006ff7             ; -> sub_10006ff7
+  10006fe9 (rva 006fe9)  mov edx, dword ptr [ebp + 8] 
+  10006fec (rva 006fec)  movzx eax, byte ptr [edx] 
+  10006fef (rva 006fef)  push eax               
+  10006ff0 (rva 006ff0)  mov ecx, edi           
+  10006ff2 (rva 006ff2)  call 0x10006800           ; -> sub_10006800
+  10006ff7 (rva 006ff7)  pop edi                
+  10006ff8 (rva 006ff8)  pop esi                
+  10006ff9 (rva 006ff9)  pop ebx                
+  10006ffa (rva 006ffa)  mov esp, ebp           
+  10006ffc (rva 006ffc)  pop ebp                
+  10006ffd (rva 006ffd)  ret 4                  
+
+===== 10006980 (rva 006980) size 0180  ?CheckChannelLastAnnounceTime@CPassiveFindTeacherTransaction@@IAEXXZ =====
+  10006980 (rva 006980)  push ebp               
+  10006981 (rva 006981)  mov ebp, esp           
+  10006983 (rva 006983)  and esp, 0xfffffff8    
+  10006986 (rva 006986)  mov eax, 0x2018        
+  1000698b (rva 00698b)  call 0x10025110           ; -> sub_10025110
+  10006990 (rva 006990)  push ebx               
+  10006991 (rva 006991)  push ebp               
+  10006992 (rva 006992)  push esi               
+  10006993 (rva 006993)  mov esi, ecx           
+  10006995 (rva 006995)  xor edx, edx           
+  10006997 (rva 006997)  push edi               
+  10006998 (rva 006998)  mov dword ptr [esp + 0x1c], esi 
+  1000699c (rva 00699c)  mov dword ptr [esp + 0x10], edx 
+  100069a0 (rva 0069a0)  lea eax, [esp + 0x28]  
+  100069a4 (rva 0069a4)  mov ecx, 0x3ff         
+  100069a9 (rva 0069a9)  lea esp, [esp]         
+  100069b0 (rva 0069b0)  mov dword ptr [eax], edx 
+  100069b2 (rva 0069b2)  mov dword ptr [eax + 4], edx 
+  100069b5 (rva 0069b5)  add eax, 8             
+  100069b8 (rva 0069b8)  sub ecx, 1             
+  100069bb (rva 0069bb)  jns 0x100069b0            ; -> sub_100069b0
+  100069bd (rva 0069bd)  mov eax, dword ptr [esi + 0x4c] 
+  100069c0 (rva 0069c0)  mov edi, dword ptr [eax] 
+  100069c2 (rva 0069c2)  add esi, 0x48          
+  100069c5 (rva 0069c5)  mov dword ptr [esp + 0x18], edi 
+  100069c9 (rva 0069c9)  mov dword ptr [esp + 0x14], esi 
+  100069cd (rva 0069cd)  lea ebx, [esp + 0x28]  
+  100069d1 (rva 0069d1)  mov ebp, dword ptr [esp + 0x1c] 
+  100069d5 (rva 0069d5)  mov ecx, dword ptr [ebp + 0x4c] 
+  100069d8 (rva 0069d8)  add ebp, 0x48          
+  100069db (rva 0069db)  test esi, esi          
+  100069dd (rva 0069dd)  mov dword ptr [esp + 0x24], ecx 
+  100069e1 (rva 0069e1)  je 0x100069e7             ; -> sub_100069e7
+  100069e3 (rva 0069e3)  cmp esi, ebp           
+  100069e5 (rva 0069e5)  je 0x100069ed             ; -> sub_100069ed
+  100069e7 (rva 0069e7)  call dword ptr [0x10026144]    ; -> MSVCR80!_invalid_parameter_noinfo
+  100069ed (rva 0069ed)  cmp edi, dword ptr [esp + 0x24] 
+  100069f1 (rva 0069f1)  je 0x10006a3b             ; -> sub_10006a3b
+  100069f3 (rva 0069f3)  test esi, esi          
+  100069f5 (rva 0069f5)  jne 0x100069fd            ; -> sub_100069fd
+  100069f7 (rva 0069f7)  call dword ptr [0x10026144]    ; -> MSVCR80!_invalid_parameter_noinfo
+  100069fd (rva 0069fd)  cmp edi, dword ptr [esi + 4] 
+  10006a00 (rva 006a00)  jne 0x10006a08            ; -> sub_10006a08
+  10006a02 (rva 006a02)  call dword ptr [0x10026144]    ; -> MSVCR80!_invalid_parameter_noinfo
+  10006a08 (rva 006a08)  mov ebp, dword ptr [edi + 0x10] 
+  10006a0b (rva 006a0b)  call dword ptr [0x1002602c]    ; -> KERNEL32!GetTickCount
+  10006a11 (rva 006a11)  sub eax, dword ptr [ebp + 8] 
+  10006a14 (rva 006a14)  cmp eax, 0x2710        
+  10006a19 (rva 006a19)  jbe 0x10006a28            ; -> sub_10006a28
+  10006a1b (rva 006a1b)  add dword ptr [esp + 0x10], 1 
+  10006a20 (rva 006a20)  mov dword ptr [ebx], esi 
+  10006a22 (rva 006a22)  mov dword ptr [ebx + 4], edi 
+  10006a25 (rva 006a25)  add ebx, 8             
+  10006a28 (rva 006a28)  lea esi, [esp + 0x14]  
+  10006a2c (rva 006a2c)  call 0x1001e7c0           ; -> sub_1001e7c0
+  10006a31 (rva 006a31)  mov edi, dword ptr [esp + 0x18] 
+  10006a35 (rva 006a35)  mov esi, dword ptr [esp + 0x14] 
+  10006a39 (rva 006a39)  jmp 0x100069d1            ; -> sub_100069d1
+  10006a3b (rva 006a3b)  mov eax, dword ptr [esp + 0x10] 
+  10006a3f (rva 006a3f)  test eax, eax          
+  10006a41 (rva 006a41)  jbe 0x10006af8            ; -> sub_10006af8
+  10006a47 (rva 006a47)  lea ebx, [esp + 0x28]  
+  10006a4b (rva 006a4b)  mov dword ptr [esp + 0x10], eax 
+  10006a4f (rva 006a4f)  mov edi, dword ptr [ebx] 
+  10006a51 (rva 006a51)  test edi, edi          
+  10006a53 (rva 006a53)  mov esi, dword ptr [ebx + 4] 
+  10006a56 (rva 006a56)  jne 0x10006a5e            ; -> sub_10006a5e
+  10006a58 (rva 006a58)  call dword ptr [0x10026144]    ; -> MSVCR80!_invalid_parameter_noinfo
+  10006a5e (rva 006a5e)  cmp esi, dword ptr [edi + 4] 
+  10006a61 (rva 006a61)  jne 0x10006a69            ; -> sub_10006a69
+  10006a63 (rva 006a63)  call dword ptr [0x10026144]    ; -> MSVCR80!_invalid_parameter_noinfo
+  10006a69 (rva 006a69)  cmp esi, dword ptr [edi + 4] 
+  10006a6c (rva 006a6c)  mov edx, dword ptr [esi + 0xc] 
+  10006a6f (rva 006a6f)  mov dword ptr [esp + 0x14], edx 
+  10006a73 (rva 006a73)  jne 0x10006a7b            ; -> sub_10006a7b
+  10006a75 (rva 006a75)  call dword ptr [0x10026144]    ; -> MSVCR80!_invalid_parameter_noinfo
+  10006a7b (rva 006a7b)  mov eax, dword ptr [esi + 0x10] 
+  10006a7e (rva 006a7e)  push eax               
+  10006a7f (rva 006a7f)  call dword ptr [0x100260bc]    ; -> MSVCR80!free
+  10006a85 (rva 006a85)  add esp, 4             
+  10006a88 (rva 006a88)  mov ecx, esi           
+  10006a8a (rva 006a8a)  push ecx               
+  10006a8b (rva 006a8b)  mov edx, edi           
+  10006a8d (rva 006a8d)  push edx               
+  10006a8e (rva 006a8e)  lea eax, [esp + 0x28]  
+  10006a92 (rva 006a92)  push eax               
+  10006a93 (rva 006a93)  push ebp               
+  10006a94 (rva 006a94)  call 0x1001e3c0           ; -> sub_1001e3c0
+  10006a99 (rva 006a99)  mov ecx, dword ptr [esp + 0x1c] 
+  10006a9d (rva 006a9d)  mov ecx, dword ptr [ecx + 8] 
+  10006aa0 (rva 006aa0)  mov edx, dword ptr [ecx] 
+  10006aa2 (rva 006aa2)  mov eax, dword ptr [edx] 
+  10006aa4 (rva 006aa4)  call eax               
+  10006aa6 (rva 006aa6)  mov esi, eax           
+  10006aa8 (rva 006aa8)  mov edx, dword ptr [esi] 
+  10006aaa (rva 006aaa)  mov eax, dword ptr [edx + 0xc] 
+  10006aad (rva 006aad)  push 0                 
+  10006aaf (rva 006aaf)  push 0x54              
+  10006ab1 (rva 006ab1)  mov ecx, esi           
+  10006ab3 (rva 006ab3)  call eax               
+  10006ab5 (rva 006ab5)  mov edi, eax           
+  10006ab7 (rva 006ab7)  test edi, edi          
+  10006ab9 (rva 006ab9)  je 0x10006aea             ; -> sub_10006aea
+  10006abb (rva 006abb)  mov edx, dword ptr [edi] 
+  10006abd (rva 006abd)  mov eax, dword ptr [edx] 
+  10006abf (rva 006abf)  mov ecx, edi           
+  10006ac1 (rva 006ac1)  call eax               
+  10006ac3 (rva 006ac3)  mov ecx, dword ptr [esp + 0x14] 
+  10006ac7 (rva 006ac7)  mov dword ptr [eax], 0x80000008 
+  10006acd (rva 006acd)  mov dword ptr [eax + 4], 0x4c 
+  10006ad4 (rva 006ad4)  mov dword ptr [eax + 8], ecx 
+  10006ad7 (rva 006ad7)  mov edx, dword ptr [esi] 
+  10006ad9 (rva 006ad9)  mov eax, dword ptr [edx + 0x14] 
+  10006adc (rva 006adc)  push edi               
+  10006add (rva 006add)  mov ecx, esi           
+  10006adf (rva 006adf)  call eax               
+  10006ae1 (rva 006ae1)  mov edx, dword ptr [esi] 
+  10006ae3 (rva 006ae3)  mov eax, dword ptr [edx + 8] 
+  10006ae6 (rva 006ae6)  mov ecx, esi           
+  10006ae8 (rva 006ae8)  call eax               
+  10006aea (rva 006aea)  add ebx, 8             
+  10006aed (rva 006aed)  sub dword ptr [esp + 0x10], 1 
+  10006af2 (rva 006af2)  jne 0x10006a4f            ; -> sub_10006a4f
+  10006af8 (rva 006af8)  pop edi                
+  10006af9 (rva 006af9)  pop esi                
+  10006afa (rva 006afa)  pop ebp                
+  10006afb (rva 006afb)  pop ebx                
+  10006afc (rva 006afc)  mov esp, ebp           
+  10006afe (rva 006afe)  pop ebp                
+  10006aff (rva 006aff)  ret                    
+
+===== 100070c0 (rva 0070c0) size 0070  ?GetChannelTeacherIp@CPassiveFindTeacherTransaction@@IAEKK@Z =====
+  100070c0 (rva 0070c0)  push ebp               
+  100070c1 (rva 0070c1)  mov ebp, esp           
+  100070c3 (rva 0070c3)  and esp, 0xfffffff8    
+  100070c6 (rva 0070c6)  sub esp, 0xc           
+  100070c9 (rva 0070c9)  push ebx               
+  100070ca (rva 0070ca)  push esi               
+  100070cb (rva 0070cb)  push edi               
+  100070cc (rva 0070cc)  lea esi, [ecx + 0x48]  
+  100070cf (rva 0070cf)  lea ebx, [ebp + 8]     
+  100070d2 (rva 0070d2)  lea eax, [esp + 0x10]  
+  100070d6 (rva 0070d6)  call 0x1001b410           ; -> sub_1001b410
+  100070db (rva 0070db)  mov edi, dword ptr [esp + 0x10] 
+  100070df (rva 0070df)  test edi, edi          
+  100070e1 (rva 0070e1)  mov ebx, dword ptr [esi + 4] 
+  100070e4 (rva 0070e4)  je 0x100070ea             ; -> sub_100070ea
+  100070e6 (rva 0070e6)  cmp edi, esi           
+  100070e8 (rva 0070e8)  je 0x100070f0             ; -> sub_100070f0
+  100070ea (rva 0070ea)  call dword ptr [0x10026144]    ; -> MSVCR80!_invalid_parameter_noinfo
+  100070f0 (rva 0070f0)  mov esi, dword ptr [esp + 0x14] 
+  100070f4 (rva 0070f4)  cmp esi, ebx           
+  100070f6 (rva 0070f6)  jne 0x10007103            ; -> sub_10007103
+  100070f8 (rva 0070f8)  xor eax, eax           
+  100070fa (rva 0070fa)  pop edi                
+  100070fb (rva 0070fb)  pop esi                
+  100070fc (rva 0070fc)  pop ebx                
+  100070fd (rva 0070fd)  mov esp, ebp           
+  100070ff (rva 0070ff)  pop ebp                
+  10007100 (rva 007100)  ret 4                  
+  10007103 (rva 007103)  test edi, edi          
+  10007105 (rva 007105)  jne 0x1000710d            ; -> sub_1000710d
+  10007107 (rva 007107)  call dword ptr [0x10026144]    ; -> MSVCR80!_invalid_parameter_noinfo
+  1000710d (rva 00710d)  cmp esi, dword ptr [edi + 4] 
+  10007110 (rva 007110)  jne 0x10007118            ; -> sub_10007118
+  10007112 (rva 007112)  call dword ptr [0x10026144]    ; -> MSVCR80!_invalid_parameter_noinfo
+  10007118 (rva 007118)  mov eax, dword ptr [esi + 0x10] 
+  1000711b (rva 00711b)  mov eax, dword ptr [eax] 
+  1000711d (rva 00711d)  pop edi                
+  1000711e (rva 00711e)  pop esi                
+  1000711f (rva 00711f)  pop ebx                
+  10007120 (rva 007120)  mov esp, ebp           
+  10007122 (rva 007122)  pop ebp                
+  10007123 (rva 007123)  ret 4                  
+  10007126 (rva 007126)  int3                   
+  10007127 (rva 007127)  int3                   
+  10007128 (rva 007128)  int3                   
+  10007129 (rva 007129)  int3                   
+  1000712a (rva 00712a)  int3                   
+  1000712b (rva 00712b)  int3                   
+  1000712c (rva 00712c)  int3                   
+  1000712d (rva 00712d)  int3                   
+  1000712e (rva 00712e)  int3                   
+  1000712f (rva 00712f)  int3                   
+
+===== 10007130 (rva 007130) size 00e0  ?CompareClientId@CPassiveFindTeacherTransaction@@IAEHUtagCLIENTID@@0@Z =====
+  10007130 (rva 007130)  sub esp, 0x14          
+  10007133 (rva 007133)  mov eax, dword ptr [0x1003601c] 
+  10007138 (rva 007138)  xor eax, esp           
+  1000713a (rva 00713a)  mov dword ptr [esp + 0x10], eax 
+  1000713e (rva 00713e)  mov eax, dword ptr [esp + 0x18] 
+  10007142 (rva 007142)  mov cx, word ptr [esp + 0x1c] 
+  10007147 (rva 007147)  mov edx, dword ptr [esp + 0x20] 
+  1000714b (rva 00714b)  mov dword ptr [esp + 8], eax 
+  1000714f (rva 00714f)  mov ax, word ptr [esp + 0x24] 
+  10007154 (rva 007154)  push esi               
+  10007155 (rva 007155)  mov word ptr [esp + 0x10], cx 
+  1000715a (rva 00715a)  mov word ptr [esp + 8], ax 
+  1000715f (rva 00715f)  push edi               
+  10007160 (rva 007160)  mov dword ptr [esp + 8], edx 
+  10007164 (rva 007164)  mov esi, 6             
+  10007169 (rva 007169)  lea eax, [esp + 8]     
+  1000716d (rva 00716d)  lea ecx, [esp + 0x10]  
+  10007171 (rva 007171)  mov edx, dword ptr [ecx] 
+  10007173 (rva 007173)  cmp edx, dword ptr [eax] 
+  10007175 (rva 007175)  jne 0x10007189            ; -> sub_10007189
+  10007177 (rva 007177)  sub esi, 4             
+  1000717a (rva 00717a)  add eax, 4             
+  1000717d (rva 00717d)  add ecx, 4             
+  10007180 (rva 007180)  cmp esi, 4             
+  10007183 (rva 007183)  jae 0x10007171            ; -> sub_10007171
+  10007185 (rva 007185)  test esi, esi          
+  10007187 (rva 007187)  je 0x100071f7             ; -> sub_100071f7
+  10007189 (rva 007189)  movzx edx, byte ptr [ecx] 
+  1000718c (rva 00718c)  movzx edi, byte ptr [eax] 
+  1000718f (rva 00718f)  sub edx, edi           
+  10007191 (rva 007191)  jne 0x100071d8            ; -> sub_100071d8
+  10007193 (rva 007193)  sub esi, 1             
+  10007196 (rva 007196)  add eax, 1             
+  10007199 (rva 007199)  add ecx, 1             
+  1000719c (rva 00719c)  test esi, esi          
+  1000719e (rva 00719e)  je 0x100071f7             ; -> sub_100071f7
+  100071a0 (rva 0071a0)  movzx edx, byte ptr [ecx] 
+  100071a3 (rva 0071a3)  movzx edi, byte ptr [eax] 
+  100071a6 (rva 0071a6)  sub edx, edi           
+  100071a8 (rva 0071a8)  jne 0x100071d8            ; -> sub_100071d8
+  100071aa (rva 0071aa)  sub esi, 1             
+  100071ad (rva 0071ad)  add eax, 1             
+  100071b0 (rva 0071b0)  add ecx, 1             
+  100071b3 (rva 0071b3)  test esi, esi          
+  100071b5 (rva 0071b5)  je 0x100071f7             ; -> sub_100071f7
+  100071b7 (rva 0071b7)  movzx edx, byte ptr [ecx] 
+  100071ba (rva 0071ba)  movzx edi, byte ptr [eax] 
+  100071bd (rva 0071bd)  sub edx, edi           
+  100071bf (rva 0071bf)  jne 0x100071d8            ; -> sub_100071d8
+  100071c1 (rva 0071c1)  sub esi, 1             
+  100071c4 (rva 0071c4)  add eax, 1             
+  100071c7 (rva 0071c7)  add ecx, 1             
+  100071ca (rva 0071ca)  test esi, esi          
+  100071cc (rva 0071cc)  je 0x100071f7             ; -> sub_100071f7
+  100071ce (rva 0071ce)  movzx edx, byte ptr [ecx] 
+  100071d1 (rva 0071d1)  movzx eax, byte ptr [eax] 
+  100071d4 (rva 0071d4)  sub edx, eax           
+  100071d6 (rva 0071d6)  je 0x100071f7             ; -> sub_100071f7
+  100071d8 (rva 0071d8)  test edx, edx          
+  100071da (rva 0071da)  mov eax, 1             
+  100071df (rva 0071df)  jg 0x100071f9             ; -> sub_100071f9
+  100071e1 (rva 0071e1)  pop edi                
+  100071e2 (rva 0071e2)  or eax, 0xffffffff     
+  100071e5 (rva 0071e5)  pop esi                
+  100071e6 (rva 0071e6)  mov ecx, dword ptr [esp + 0x10] 
+  100071ea (rva 0071ea)  xor ecx, esp           
+  100071ec (rva 0071ec)  call 0x10024716           ; -> sub_10024716
+  100071f1 (rva 0071f1)  add esp, 0x14          
+  100071f4 (rva 0071f4)  ret 0x10               
+  100071f7 (rva 0071f7)  xor eax, eax           
+  100071f9 (rva 0071f9)  mov ecx, dword ptr [esp + 0x18] 
+  100071fd (rva 0071fd)  pop edi                
+  100071fe (rva 0071fe)  pop esi                
+  100071ff (rva 0071ff)  xor ecx, esp           
+  10007201 (rva 007201)  call 0x10024716           ; -> sub_10024716
+  10007206 (rva 007206)  add esp, 0x14          
+  10007209 (rva 007209)  ret 0x10               
+  1000720c (rva 00720c)  int3                   
+  1000720d (rva 00720d)  int3                   
+  1000720e (rva 00720e)  int3                   
+  1000720f (rva 00720f)  int3                   
+
+===== 10006b00 (rva 006b00) size 00b0  ?SendAskAccessible@CPassiveFindTeacherTransaction@@IAEXK@Z =====
+  10006b00 (rva 006b00)  push ecx               
+  10006b01 (rva 006b01)  push esi               
+  10006b02 (rva 006b02)  push edi               
+  10006b03 (rva 006b03)  mov edi, ecx           
+  10006b05 (rva 006b05)  mov ecx, dword ptr [edi + 8] 
+  10006b08 (rva 006b08)  mov eax, dword ptr [ecx] 
+  10006b0a (rva 006b0a)  mov edx, dword ptr [eax + 0x30] 
+  10006b0d (rva 006b0d)  call edx               
+  10006b0f (rva 006b0f)  mov esi, eax           
+  10006b11 (rva 006b11)  test esi, esi          
+  10006b13 (rva 006b13)  je 0x10006ba5             ; -> sub_10006ba5
+  10006b19 (rva 006b19)  mov ecx, dword ptr [edi + 0xc] 
+  10006b1c (rva 006b1c)  mov eax, dword ptr [esi] 
+  10006b1e (rva 006b1e)  mov edx, dword ptr [eax + 0x14] 
+  10006b21 (rva 006b21)  push ecx               
+  10006b22 (rva 006b22)  mov ecx, esi           
+  10006b24 (rva 006b24)  call edx               
+  10006b26 (rva 006b26)  mov ecx, dword ptr [edi + 8] 
+  10006b29 (rva 006b29)  mov eax, dword ptr [ecx] 
+  10006b2b (rva 006b2b)  mov edx, dword ptr [eax + 0x1c] 
+  10006b2e (rva 006b2e)  call edx               
+  10006b30 (rva 006b30)  sub esp, 0x14          
+  10006b33 (rva 006b33)  mov ecx, esp           
+  10006b35 (rva 006b35)  mov dword ptr [esp + 0x1c], esp 
+  10006b39 (rva 006b39)  push eax               
+  10006b3a (rva 006b3a)  mov eax, dword ptr [esp + 0x28] 
+  10006b3e (rva 006b3e)  push eax               
+  10006b3f (rva 006b3f)  call dword ptr [0x100260a4]    ; -> LibNET30!??0CIpAddress@@QAE@KG@Z
+  10006b45 (rva 006b45)  mov edx, dword ptr [esi] 
+  10006b47 (rva 006b47)  mov eax, dword ptr [edx + 0x1c] 
+  10006b4a (rva 006b4a)  mov ecx, esi           
+  10006b4c (rva 006b4c)  call eax               
+  10006b4e (rva 006b4e)  mov edx, dword ptr [esi] 
+  10006b50 (rva 006b50)  mov eax, dword ptr [edx] 
+  10006b52 (rva 006b52)  mov ecx, esi           
+  10006b54 (rva 006b54)  call eax               
+  10006b56 (rva 006b56)  mov dword ptr [eax], 0x4143414b 
+  10006b5c (rva 006b5c)  mov dword ptr [eax + 4], 0x10000 
+  10006b63 (rva 006b63)  mov dword ptr [eax + 8], 4 
+  10006b6a (rva 006b6a)  mov ecx, dword ptr [edi + 0xc] 
+  10006b6d (rva 006b6d)  mov edx, dword ptr [ecx] 
+  10006b6f (rva 006b6f)  mov dword ptr [eax + 0xc], edx 
+  10006b72 (rva 006b72)  mov edx, dword ptr [ecx + 4] 
+  10006b75 (rva 006b75)  mov dword ptr [eax + 0x10], edx 
+  10006b78 (rva 006b78)  mov edx, dword ptr [ecx + 8] 
+  10006b7b (rva 006b7b)  mov dword ptr [eax + 0x14], edx 
+  10006b7e (rva 006b7e)  mov ecx, dword ptr [ecx + 0xc] 
+  10006b81 (rva 006b81)  mov dword ptr [eax + 0x18], ecx 
+  10006b84 (rva 006b84)  mov edx, dword ptr [edi + 0x28] 
+  10006b87 (rva 006b87)  mov dword ptr [eax + 0x1c], edx 
+  10006b8a (rva 006b8a)  mov eax, dword ptr [eax + 8] 
+  10006b8d (rva 006b8d)  mov edx, dword ptr [esi] 
+  10006b8f (rva 006b8f)  mov edx, dword ptr [edx + 8] 
+  10006b92 (rva 006b92)  add eax, 0x1c          
+  10006b95 (rva 006b95)  push eax               
+  10006b96 (rva 006b96)  mov ecx, esi           
+  10006b98 (rva 006b98)  call edx               
+  10006b9a (rva 006b9a)  mov ecx, dword ptr [edi + 8] 
+  10006b9d (rva 006b9d)  mov eax, dword ptr [ecx] 
+  10006b9f (rva 006b9f)  mov edx, dword ptr [eax + 0x34] 
+  10006ba2 (rva 006ba2)  push esi               
+  10006ba3 (rva 006ba3)  call edx               
+  10006ba5 (rva 006ba5)  pop edi                
+  10006ba6 (rva 006ba6)  pop esi                
+  10006ba7 (rva 006ba7)  pop ecx                
+  10006ba8 (rva 006ba8)  ret 4                  
+  10006bab (rva 006bab)  int3                   
+  10006bac (rva 006bac)  int3                   
+  10006bad (rva 006bad)  int3                   
+  10006bae (rva 006bae)  int3                   
+  10006baf (rva 006baf)  int3                   
+
+===== 10006380 (rva 006380) size 0120  ?SendCancelConnectToTeacher@CPassiveFindTeacherTransaction@@QAEXKPAE@Z =====
+  10006380 (rva 006380)  push -1                
+  10006382 (rva 006382)  push 0x10025298           ; -> sub_10025298
+  10006387 (rva 006387)  mov eax, dword ptr fs:[0] 
+  1000638d (rva 00638d)  push eax               
+  1000638e (rva 00638e)  sub esp, 8             
+  10006391 (rva 006391)  push ebx               
+  10006392 (rva 006392)  push ebp               
+  10006393 (rva 006393)  push esi               
+  10006394 (rva 006394)  push edi               
+  10006395 (rva 006395)  mov eax, dword ptr [0x1003601c] 
+  1000639a (rva 00639a)  xor eax, esp           
+  1000639c (rva 00639c)  push eax               
+  1000639d (rva 00639d)  lea eax, [esp + 0x1c]  
+  100063a1 (rva 0063a1)  mov dword ptr fs:[0], eax 
+  100063a7 (rva 0063a7)  mov edi, ecx           
+  100063a9 (rva 0063a9)  lea ebx, [edi + 0x10]  
+  100063ac (rva 0063ac)  push ebx               
+  100063ad (rva 0063ad)  mov dword ptr [esp + 0x18], ebx 
+  100063b1 (rva 0063b1)  call dword ptr [0x10026064]    ; -> KERNEL32!EnterCriticalSection
+  100063b7 (rva 0063b7)  mov dword ptr [esp + 0x24], 0 
+  100063bf (rva 0063bf)  mov ecx, dword ptr [edi + 8] 
+  100063c2 (rva 0063c2)  mov eax, dword ptr [ecx] 
+  100063c4 (rva 0063c4)  mov edx, dword ptr [eax + 0x30] 
+  100063c7 (rva 0063c7)  call edx               
+  100063c9 (rva 0063c9)  mov esi, eax           
+  100063cb (rva 0063cb)  test esi, esi          
+  100063cd (rva 0063cd)  je 0x1000647a             ; -> sub_1000647a
+  100063d3 (rva 0063d3)  mov ecx, dword ptr [edi + 0xc] 
+  100063d6 (rva 0063d6)  mov eax, dword ptr [esi] 
+  100063d8 (rva 0063d8)  mov edx, dword ptr [eax + 0x14] 
+  100063db (rva 0063db)  push ecx               
+  100063dc (rva 0063dc)  mov ecx, esi           
+  100063de (rva 0063de)  call edx               
+  100063e0 (rva 0063e0)  mov ecx, dword ptr [edi + 8] 
+  100063e3 (rva 0063e3)  mov eax, dword ptr [ecx] 
+  100063e5 (rva 0063e5)  mov edx, dword ptr [eax + 0x1c] 
+  100063e8 (rva 0063e8)  call edx               
+  100063ea (rva 0063ea)  sub esp, 0x14          
+  100063ed (rva 0063ed)  mov ebp, esp           
+  100063ef (rva 0063ef)  mov dword ptr [esp + 0x2c], esp 
+  100063f3 (rva 0063f3)  mov ecx, edi           
+  100063f5 (rva 0063f5)  push eax               
+  100063f6 (rva 0063f6)  mov eax, dword ptr [esp + 0x44] 
+  100063fa (rva 0063fa)  push eax               
+  100063fb (rva 0063fb)  call 0x100070c0           ; -> sub_100070c0
+  10006400 (rva 006400)  push eax               
+  10006401 (rva 006401)  mov ecx, ebp           
+  10006403 (rva 006403)  call dword ptr [0x100260a4]    ; -> LibNET30!??0CIpAddress@@QAE@KG@Z
+  10006409 (rva 006409)  mov edx, dword ptr [esi] 
+  1000640b (rva 00640b)  mov eax, dword ptr [edx + 0x1c] 
+  1000640e (rva 00640e)  mov ecx, esi           
+  10006410 (rva 006410)  call eax               
+  10006412 (rva 006412)  mov edx, dword ptr [esi] 
+  10006414 (rva 006414)  mov eax, dword ptr [edx] 
+  10006416 (rva 006416)  mov ecx, esi           
+  10006418 (rva 006418)  call eax               
+  1000641a (rva 00641a)  mov dword ptr [eax], 0x4354434e 
+  10006420 (rva 006420)  mov dword ptr [eax + 4], 0x10000 
+  10006427 (rva 006427)  mov dword ptr [eax + 8], 0xa 
+  1000642e (rva 00642e)  mov ecx, dword ptr [edi + 0xc] 
+  10006431 (rva 006431)  mov edx, dword ptr [ecx] 
+  10006433 (rva 006433)  mov dword ptr [eax + 0xc], edx 
+  10006436 (rva 006436)  mov edx, dword ptr [ecx + 4] 
+  10006439 (rva 006439)  mov dword ptr [eax + 0x10], edx 
+  1000643c (rva 00643c)  mov edx, dword ptr [ecx + 8] 
+  1000643f (rva 00643f)  mov dword ptr [eax + 0x14], edx 
+  10006442 (rva 006442)  mov ecx, dword ptr [ecx + 0xc] 
+  10006445 (rva 006445)  mov dword ptr [eax + 0x18], ecx 
+  10006448 (rva 006448)  mov ecx, dword ptr [esp + 0x30] 
+  1000644c (rva 00644c)  mov edx, dword ptr [ecx] 
+  1000644e (rva 00644e)  mov dword ptr [eax + 0x1c], edx 
+  10006451 (rva 006451)  mov cx, word ptr [ecx + 4] 
+  10006455 (rva 006455)  mov word ptr [eax + 0x20], cx 
+  10006459 (rva 006459)  mov edx, dword ptr [edi + 0x28] 
+  1000645c (rva 00645c)  mov dword ptr [eax + 0x22], edx 
+  1000645f (rva 00645f)  mov eax, dword ptr [eax + 8] 
+  10006462 (rva 006462)  mov edx, dword ptr [esi] 
+  10006464 (rva 006464)  mov edx, dword ptr [edx + 8] 
+  10006467 (rva 006467)  add eax, 0x1c          
+  1000646a (rva 00646a)  push eax               
+  1000646b (rva 00646b)  mov ecx, esi           
+  1000646d (rva 00646d)  call edx               
+  1000646f (rva 00646f)  mov ecx, dword ptr [edi + 8] 
+  10006472 (rva 006472)  mov eax, dword ptr [ecx] 
+  10006474 (rva 006474)  mov edx, dword ptr [eax + 0x34] 
+  10006477 (rva 006477)  push esi               
+  10006478 (rva 006478)  call edx               
+  1000647a (rva 00647a)  push ebx               
+  1000647b (rva 00647b)  call dword ptr [0x10026068]    ; -> KERNEL32!LeaveCriticalSection
+  10006481 (rva 006481)  mov ecx, dword ptr [esp + 0x1c] 
+  10006485 (rva 006485)  mov dword ptr fs:[0], ecx 
+  1000648c (rva 00648c)  pop ecx                
+  1000648d (rva 00648d)  pop edi                
+  1000648e (rva 00648e)  pop esi                
+  1000648f (rva 00648f)  pop ebp                
+  10006490 (rva 006490)  pop ebx                
+  10006491 (rva 006491)  add esp, 0x14          
+  10006494 (rva 006494)  ret 8                  
+  10006497 (rva 006497)  int3                   
+  10006498 (rva 006498)  int3                   
+  10006499 (rva 006499)  int3                   
+  1000649a (rva 00649a)  int3                   
+  1000649b (rva 00649b)  int3                   
+  1000649c (rva 00649c)  int3                   
+  1000649d (rva 00649d)  int3                   
+  1000649e (rva 00649e)  int3                   
+  1000649f (rva 00649f)  int3                   
+
+===== 100064a0 (rva 0064a0) size 0080  ?OnTimeout@CPassiveFindTeacherTransaction@@UAEXK@Z =====
+  100064a0 (rva 0064a0)  push -1                
+  100064a2 (rva 0064a2)  push 0x100252f8           ; -> sub_100252f8
+  100064a7 (rva 0064a7)  mov eax, dword ptr fs:[0] 
+  100064ad (rva 0064ad)  push eax               
+  100064ae (rva 0064ae)  push ecx               
+  100064af (rva 0064af)  push esi               
+  100064b0 (rva 0064b0)  push edi               
+  100064b1 (rva 0064b1)  mov eax, dword ptr [0x1003601c] 
+  100064b6 (rva 0064b6)  xor eax, esp           
+  100064b8 (rva 0064b8)  push eax               
+  100064b9 (rva 0064b9)  lea eax, [esp + 0x10]  
+  100064bd (rva 0064bd)  mov dword ptr fs:[0], eax 
+  100064c3 (rva 0064c3)  mov esi, ecx           
+  100064c5 (rva 0064c5)  lea edi, [esi + 0x10]  
+  100064c8 (rva 0064c8)  push edi               
+  100064c9 (rva 0064c9)  mov dword ptr [esp + 0x10], edi 
+  100064cd (rva 0064cd)  call dword ptr [0x10026064]    ; -> KERNEL32!EnterCriticalSection
+  100064d3 (rva 0064d3)  cmp dword ptr [esp + 0x20], 0 
+  100064d8 (rva 0064d8)  mov dword ptr [esp + 0x18], 0 
+  100064e0 (rva 0064e0)  jne 0x100064fe            ; -> sub_100064fe
+  100064e2 (rva 0064e2)  mov ecx, esi           
+  100064e4 (rva 0064e4)  call 0x10006980           ; -> sub_10006980
+  100064e9 (rva 0064e9)  mov ecx, dword ptr [esi + 8] 
+  100064ec (rva 0064ec)  mov eax, dword ptr [ecx] 
+  100064ee (rva 0064ee)  mov edx, dword ptr [esi + 0xc] 
+  100064f1 (rva 0064f1)  mov eax, dword ptr [eax + 0x28] 
+  100064f4 (rva 0064f4)  push 0                 
+  100064f6 (rva 0064f6)  push 0x3e8             
+  100064fb (rva 0064fb)  push edx               
+  100064fc (rva 0064fc)  call eax               
+  100064fe (rva 0064fe)  push edi               
+  100064ff (rva 0064ff)  call dword ptr [0x10026068]    ; -> KERNEL32!LeaveCriticalSection
+  10006505 (rva 006505)  mov ecx, dword ptr [esp + 0x10] 
+  10006509 (rva 006509)  mov dword ptr fs:[0], ecx 
+  10006510 (rva 006510)  pop ecx                
+  10006511 (rva 006511)  pop edi                
+  10006512 (rva 006512)  pop esi                
+  10006513 (rva 006513)  add esp, 0x10          
+  10006516 (rva 006516)  ret 4                  
+  10006519 (rva 006519)  int3                   
+  1000651a (rva 00651a)  int3                   
+  1000651b (rva 00651b)  int3                   
+  1000651c (rva 00651c)  int3                   
+  1000651d (rva 00651d)  int3                   
+  1000651e (rva 00651e)  int3                   
+  1000651f (rva 00651f)  int3                   
+
+===== 10005950 (rva 005950) size 00c0  ?SendApplyChannel@CFindTeacherTransaction@@IAEXXZ =====
+  10005950 (rva 005950)  push ecx               
+  10005951 (rva 005951)  push ebx               
+  10005952 (rva 005952)  push ebp               
+  10005953 (rva 005953)  push esi               
+  10005954 (rva 005954)  push edi               
+  10005955 (rva 005955)  mov edi, ecx           
+  10005957 (rva 005957)  mov ecx, dword ptr [edi + 8] 
+  1000595a (rva 00595a)  mov eax, dword ptr [ecx] 
+  1000595c (rva 00595c)  mov edx, dword ptr [eax + 0x30] 
+  1000595f (rva 00595f)  call edx               
+  10005961 (rva 005961)  mov esi, eax           
+  10005963 (rva 005963)  test esi, esi          
+  10005965 (rva 005965)  je 0x10005a06             ; -> sub_10005a06
+  1000596b (rva 00596b)  mov ecx, dword ptr [edi + 0xc] 
+  1000596e (rva 00596e)  mov eax, dword ptr [esi] 
+  10005970 (rva 005970)  mov edx, dword ptr [eax + 0x14] 
+  10005973 (rva 005973)  push ecx               
+  10005974 (rva 005974)  mov ecx, esi           
+  10005976 (rva 005976)  call edx               
+  10005978 (rva 005978)  mov ecx, dword ptr [edi + 8] 
+  1000597b (rva 00597b)  mov eax, dword ptr [ecx] 
+  1000597d (rva 00597d)  mov edx, dword ptr [eax + 0x1c] 
+  10005980 (rva 005980)  mov ebx, ecx           
+  10005982 (rva 005982)  call edx               
+  10005984 (rva 005984)  sub esp, 0x14          
+  10005987 (rva 005987)  mov ebp, esp           
+  10005989 (rva 005989)  mov dword ptr [esp + 0x24], esp 
+  1000598d (rva 00598d)  mov ecx, ebx           
+  1000598f (rva 00598f)  push eax               
+  10005990 (rva 005990)  mov eax, dword ptr [ebx] 
+  10005992 (rva 005992)  mov edx, dword ptr [eax + 0x18] 
+  10005995 (rva 005995)  call edx               
+  10005997 (rva 005997)  push eax               
+  10005998 (rva 005998)  mov ecx, ebp           
+  1000599a (rva 00599a)  call dword ptr [0x100260a4]    ; -> LibNET30!??0CIpAddress@@QAE@KG@Z
+  100059a0 (rva 0059a0)  mov eax, dword ptr [esi] 
+  100059a2 (rva 0059a2)  mov edx, dword ptr [eax + 0x1c] 
+  100059a5 (rva 0059a5)  mov ecx, esi           
+  100059a7 (rva 0059a7)  call edx               
+  100059a9 (rva 0059a9)  mov eax, dword ptr [esi] 
+  100059ab (rva 0059ab)  mov edx, dword ptr [eax] 
+  100059ad (rva 0059ad)  mov ecx, esi           
+  100059af (rva 0059af)  call edx               
+  100059b1 (rva 0059b1)  mov dword ptr [eax], 0x434e4150 
+  100059b7 (rva 0059b7)  mov dword ptr [eax + 4], 0x10000 
+  100059be (rva 0059be)  mov dword ptr [eax + 8], 8 
+  100059c5 (rva 0059c5)  mov ecx, dword ptr [edi + 0xc] 
+  100059c8 (rva 0059c8)  mov edx, dword ptr [ecx] 
+  100059ca (rva 0059ca)  mov dword ptr [eax + 0xc], edx 
+  100059cd (rva 0059cd)  mov edx, dword ptr [ecx + 4] 
+  100059d0 (rva 0059d0)  mov dword ptr [eax + 0x10], edx 
+  100059d3 (rva 0059d3)  mov edx, dword ptr [ecx + 8] 
+  100059d6 (rva 0059d6)  mov dword ptr [eax + 0x14], edx 
+  100059d9 (rva 0059d9)  mov ecx, dword ptr [ecx + 0xc] 
+  100059dc (rva 0059dc)  mov dword ptr [eax + 0x18], ecx 
+  100059df (rva 0059df)  mov edx, dword ptr [edi + 0x2c] 
+  100059e2 (rva 0059e2)  mov dword ptr [eax + 0x1c], edx 
+  100059e5 (rva 0059e5)  mov ecx, dword ptr [edi + 0x28] 
+  100059e8 (rva 0059e8)  mov dword ptr [eax + 0x20], ecx 
+  100059eb (rva 0059eb)  mov eax, dword ptr [eax + 8] 
+  100059ee (rva 0059ee)  mov edx, dword ptr [esi] 
+  100059f0 (rva 0059f0)  mov edx, dword ptr [edx + 8] 
+  100059f3 (rva 0059f3)  add eax, 0x1c          
+  100059f6 (rva 0059f6)  push eax               
+  100059f7 (rva 0059f7)  mov ecx, esi           
+  100059f9 (rva 0059f9)  call edx               
+  100059fb (rva 0059fb)  mov ecx, dword ptr [edi + 8] 
+  100059fe (rva 0059fe)  mov eax, dword ptr [ecx] 
+  10005a00 (rva 005a00)  mov edx, dword ptr [eax + 0x34] 
+  10005a03 (rva 005a03)  push esi               
+  10005a04 (rva 005a04)  call edx               
+  10005a06 (rva 005a06)  pop edi                
+  10005a07 (rva 005a07)  pop esi                
+  10005a08 (rva 005a08)  pop ebp                
+  10005a09 (rva 005a09)  pop ebx                
+  10005a0a (rva 005a0a)  pop ecx                
+  10005a0b (rva 005a0b)  ret                    
+  10005a0c (rva 005a0c)  int3                   
+  10005a0d (rva 005a0d)  int3                   
+  10005a0e (rva 005a0e)  int3                   
+  10005a0f (rva 005a0f)  int3                   
+
+===== 10005a10 (rva 005a10) size 0170  ?SendAnnounceChannel@CFindTeacherTransaction@@IAEXXZ =====
+  10005a10 (rva 005a10)  push ecx               
+  10005a11 (rva 005a11)  push ebx               
+  10005a12 (rva 005a12)  push ebp               
+  10005a13 (rva 005a13)  push esi               
+  10005a14 (rva 005a14)  push edi               
+  10005a15 (rva 005a15)  mov edi, ecx           
+  10005a17 (rva 005a17)  mov ecx, dword ptr [edi + 8] 
+  10005a1a (rva 005a1a)  mov eax, dword ptr [ecx] 
+  10005a1c (rva 005a1c)  mov edx, dword ptr [eax + 0x30] 
+  10005a1f (rva 005a1f)  call edx               
+  10005a21 (rva 005a21)  mov ebx, eax           
+  10005a23 (rva 005a23)  test ebx, ebx          
+  10005a25 (rva 005a25)  je 0x10005b6e             ; -> sub_10005b6e
+  10005a2b (rva 005a2b)  mov ecx, dword ptr [edi + 0xc] 
+  10005a2e (rva 005a2e)  mov eax, dword ptr [ebx] 
+  10005a30 (rva 005a30)  mov edx, dword ptr [eax + 0x14] 
+  10005a33 (rva 005a33)  push ecx               
+  10005a34 (rva 005a34)  mov ecx, ebx           
+  10005a36 (rva 005a36)  call edx               
+  10005a38 (rva 005a38)  mov ecx, dword ptr [edi + 8] 
+  10005a3b (rva 005a3b)  mov eax, dword ptr [ecx] 
+  10005a3d (rva 005a3d)  mov edx, dword ptr [eax + 0x1c] 
+  10005a40 (rva 005a40)  mov esi, ecx           
+  10005a42 (rva 005a42)  call edx               
+  10005a44 (rva 005a44)  sub esp, 0x14          
+  10005a47 (rva 005a47)  mov ebp, esp           
+  10005a49 (rva 005a49)  mov dword ptr [esp + 0x24], esp 
+  10005a4d (rva 005a4d)  mov ecx, esi           
+  10005a4f (rva 005a4f)  push eax               
+  10005a50 (rva 005a50)  mov eax, dword ptr [esi] 
+  10005a52 (rva 005a52)  mov edx, dword ptr [eax + 0x18] 
+  10005a55 (rva 005a55)  call edx               
+  10005a57 (rva 005a57)  push eax               
+  10005a58 (rva 005a58)  mov ecx, ebp           
+  10005a5a (rva 005a5a)  call dword ptr [0x100260a4]    ; -> LibNET30!??0CIpAddress@@QAE@KG@Z
+  10005a60 (rva 005a60)  mov eax, dword ptr [ebx] 
+  10005a62 (rva 005a62)  mov edx, dword ptr [eax + 0x1c] 
+  10005a65 (rva 005a65)  mov ecx, ebx           
+  10005a67 (rva 005a67)  call edx               
+  10005a69 (rva 005a69)  mov eax, dword ptr [ebx] 
+  10005a6b (rva 005a6b)  mov edx, dword ptr [eax] 
+  10005a6d (rva 005a6d)  mov ecx, ebx           
+  10005a6f (rva 005a6f)  call edx               
+  10005a71 (rva 005a71)  mov esi, eax           
+  10005a73 (rva 005a73)  mov dword ptr [esi], 0x434e414e 
+  10005a79 (rva 005a79)  mov dword ptr [esi + 4], 0x10000 
+  10005a80 (rva 005a80)  mov eax, dword ptr [edi + 0xc] 
+  10005a83 (rva 005a83)  mov ecx, dword ptr [eax] 
+  10005a85 (rva 005a85)  mov dword ptr [esi + 0xc], ecx 
+  10005a88 (rva 005a88)  mov edx, dword ptr [eax + 4] 
+  10005a8b (rva 005a8b)  mov dword ptr [esi + 0x10], edx 
+  10005a8e (rva 005a8e)  mov ecx, dword ptr [eax + 8] 
+  10005a91 (rva 005a91)  mov dword ptr [esi + 0x14], ecx 
+  10005a94 (rva 005a94)  mov edx, dword ptr [eax + 0xc] 
+  10005a97 (rva 005a97)  mov dword ptr [esi + 0x18], edx 
+  10005a9a (rva 005a9a)  mov eax, dword ptr [edi + 0x28] 
+  10005a9d (rva 005a9d)  mov dword ptr [esi + 0x20], eax 
+  10005aa0 (rva 005aa0)  mov cl, byte ptr [edi + 0x2c] 
+  10005aa3 (rva 005aa3)  mov byte ptr [esi + 0x1c], cl 
+  10005aa6 (rva 005aa6)  mov edx, dword ptr [edi + 0x84] 
+  10005aac (rva 005aac)  shl edx, 0x10          
+  10005aaf (rva 005aaf)  xor edx, dword ptr [esi + 0x1c] 
+  10005ab2 (rva 005ab2)  lea ebp, [esi + 0x24]  
+  10005ab5 (rva 005ab5)  and edx, 0x10000       
+  10005abb (rva 005abb)  xor dword ptr [esi + 0x1c], edx 
+  10005abe (rva 005abe)  lea eax, [edi + 0x40]  
+  10005ac1 (rva 005ac1)  mov ecx, ebp           
+  10005ac3 (rva 005ac3)  mov byte ptr [esi + 0x1d], 0 
+  10005ac7 (rva 005ac7)  sub ecx, eax           
+  10005ac9 (rva 005ac9)  lea esp, [esp]         
+  10005ad0 (rva 005ad0)  movzx edx, word ptr [eax] 
+  10005ad3 (rva 005ad3)  mov word ptr [ecx + eax], dx 
+  10005ad7 (rva 005ad7)  add eax, 2             
+  10005ada (rva 005ada)  test dx, dx            
+  10005add (rva 005add)  jne 0x10005ad0            ; -> sub_10005ad0
+  10005adf (rva 005adf)  mov eax, ebp           
+  10005ae1 (rva 005ae1)  lea edx, [eax + 2]     
+  10005ae4 (rva 005ae4)  mov cx, word ptr [eax] 
+  10005ae7 (rva 005ae7)  add eax, 2             
+  10005aea (rva 005aea)  test cx, cx            
+  10005aed (rva 005aed)  jne 0x10005ae4            ; -> sub_10005ae4
+  10005aef (rva 005aef)  mov ecx, dword ptr [esi + 0x1c] 
+  10005af2 (rva 005af2)  sub eax, edx           
+  10005af4 (rva 005af4)  sar eax, 1             
+  10005af6 (rva 005af6)  and ecx, 0x1ffff       
+  10005afc (rva 005afc)  shl eax, 0x11          
+  10005aff (rva 005aff)  or ecx, eax            
+  10005b01 (rva 005b01)  test ecx, 0x10000      
+  10005b07 (rva 005b07)  mov dword ptr [esi + 0x1c], ecx 
+  10005b0a (rva 005b0a)  je 0x10005b3c             ; -> sub_10005b3c
+  10005b0c (rva 005b0c)  mov al, byte ptr [edi + 0x88] 
+  10005b12 (rva 005b12)  test al, al            
+  10005b14 (rva 005b14)  mov byte ptr [esi + 0x1d], al 
+  10005b17 (rva 005b17)  jbe 0x10005b3c            ; -> sub_10005b3c
+  10005b19 (rva 005b19)  mov edx, dword ptr [esi + 0x1c] 
+  10005b1c (rva 005b1c)  movzx eax, al          
+  10005b1f (rva 005b1f)  lea eax, [eax + eax*2] 
+  10005b22 (rva 005b22)  add eax, eax           
+  10005b24 (rva 005b24)  push eax               
+  10005b25 (rva 005b25)  lea ecx, [edi + 0x8c]  
+  10005b2b (rva 005b2b)  shr edx, 0x11          
+  10005b2e (rva 005b2e)  push ecx               
+  10005b2f (rva 005b2f)  lea eax, [esi + edx*2 + 0x26] 
+  10005b33 (rva 005b33)  push eax               
+  10005b34 (rva 005b34)  call 0x10025042           ; -> sub_10025042
+  10005b39 (rva 005b39)  add esp, 0xc           
+  10005b3c (rva 005b3c)  mov eax, dword ptr [esi + 0x1c] 
+  10005b3f (rva 005b3f)  shr eax, 0x11          
+  10005b42 (rva 005b42)  lea eax, [eax + eax + 0xb] 
+  10005b46 (rva 005b46)  mov dword ptr [esi + 8], eax 
+  10005b49 (rva 005b49)  movzx ecx, byte ptr [esi + 0x1d] 
+  10005b4d (rva 005b4d)  lea ecx, [ecx + ecx*2] 
+  10005b50 (rva 005b50)  lea eax, [eax + ecx*2] 
+  10005b53 (rva 005b53)  mov dword ptr [esi + 8], eax 
+  10005b56 (rva 005b56)  mov edx, dword ptr [ebx] 
+  10005b58 (rva 005b58)  add eax, 0x1c          
+  10005b5b (rva 005b5b)  push eax               
+  10005b5c (rva 005b5c)  mov eax, dword ptr [edx + 8] 
+  10005b5f (rva 005b5f)  mov ecx, ebx           
+  10005b61 (rva 005b61)  call eax               
+  10005b63 (rva 005b63)  mov ecx, dword ptr [edi + 8] 
+  10005b66 (rva 005b66)  mov edx, dword ptr [ecx] 
+  10005b68 (rva 005b68)  mov eax, dword ptr [edx + 0x34] 
+  10005b6b (rva 005b6b)  push ebx               
+  10005b6c (rva 005b6c)  call eax               
+  10005b6e (rva 005b6e)  pop edi                
+  10005b6f (rva 005b6f)  pop esi                
+  10005b70 (rva 005b70)  pop ebp                
+  10005b71 (rva 005b71)  pop ebx                
+  10005b72 (rva 005b72)  pop ecx                
+  10005b73 (rva 005b73)  ret                    
+  10005b74 (rva 005b74)  int3                   
+  10005b75 (rva 005b75)  int3                   
+  10005b76 (rva 005b76)  int3                   
+  10005b77 (rva 005b77)  int3                   
+  10005b78 (rva 005b78)  int3                   
+  10005b79 (rva 005b79)  int3                   
+  10005b7a (rva 005b7a)  int3                   
+  10005b7b (rva 005b7b)  int3                   
+  10005b7c (rva 005b7c)  int3                   
+  10005b7d (rva 005b7d)  int3                   
+  10005b7e (rva 005b7e)  int3                   
+  10005b7f (rva 005b7f)  int3                   
+
+===== 10005b80 (rva 005b80) size 00e0  ?SendAnnounceOnlyOne@CFindTeacherTransaction@@IAEXXZ =====
+  10005b80 (rva 005b80)  push ecx               
+  10005b81 (rva 005b81)  push ebx               
+  10005b82 (rva 005b82)  push ebp               
+  10005b83 (rva 005b83)  push esi               
+  10005b84 (rva 005b84)  mov esi, ecx           
+  10005b86 (rva 005b86)  mov ecx, dword ptr [esi + 8] 
+  10005b89 (rva 005b89)  mov eax, dword ptr [ecx] 
+  10005b8b (rva 005b8b)  mov edx, dword ptr [eax + 0x30] 
+  10005b8e (rva 005b8e)  push edi               
+  10005b8f (rva 005b8f)  call edx               
+  10005b91 (rva 005b91)  mov edi, eax           
+  10005b93 (rva 005b93)  test edi, edi          
+  10005b95 (rva 005b95)  je 0x10005c4e             ; -> sub_10005c4e
+  10005b9b (rva 005b9b)  mov ecx, dword ptr [esi + 0xc] 
+  10005b9e (rva 005b9e)  mov eax, dword ptr [edi] 
+  10005ba0 (rva 005ba0)  mov edx, dword ptr [eax + 0x14] 
+  10005ba3 (rva 005ba3)  push ecx               
+  10005ba4 (rva 005ba4)  mov ecx, edi           
+  10005ba6 (rva 005ba6)  call edx               
+  10005ba8 (rva 005ba8)  mov eax, dword ptr [esi + 8] 
+  10005bab (rva 005bab)  mov ebx, eax           
+  10005bad (rva 005bad)  mov edx, dword ptr [ebx] 
+  10005baf (rva 005baf)  mov eax, dword ptr [edx + 0x1c] 
+  10005bb2 (rva 005bb2)  mov ecx, ebx           
+  10005bb4 (rva 005bb4)  call eax               
+  10005bb6 (rva 005bb6)  mov edx, dword ptr [ebx] 
+  10005bb8 (rva 005bb8)  sub esp, 0x14          
+  10005bbb (rva 005bbb)  mov ebp, esp           
+  10005bbd (rva 005bbd)  mov dword ptr [esp + 0x24], esp 
+  10005bc1 (rva 005bc1)  mov ecx, ebx           
+  10005bc3 (rva 005bc3)  push eax               
+  10005bc4 (rva 005bc4)  mov eax, dword ptr [edx + 0x18] 
+  10005bc7 (rva 005bc7)  call eax               
+  10005bc9 (rva 005bc9)  push eax               
+  10005bca (rva 005bca)  mov ecx, ebp           
+  10005bcc (rva 005bcc)  call dword ptr [0x100260a4]    ; -> LibNET30!??0CIpAddress@@QAE@KG@Z
+  10005bd2 (rva 005bd2)  mov edx, dword ptr [edi] 
+  10005bd4 (rva 005bd4)  mov eax, dword ptr [edx + 0x1c] 
+  10005bd7 (rva 005bd7)  mov ecx, edi           
+  10005bd9 (rva 005bd9)  call eax               
+  10005bdb (rva 005bdb)  mov edx, dword ptr [edi] 
+  10005bdd (rva 005bdd)  mov eax, dword ptr [edx] 
+  10005bdf (rva 005bdf)  mov ecx, edi           
+  10005be1 (rva 005be1)  call eax               
+  10005be3 (rva 005be3)  mov dword ptr [eax], 0x434e4f4f 
+  10005be9 (rva 005be9)  mov dword ptr [eax + 4], 0x10000 
+  10005bf0 (rva 005bf0)  mov dword ptr [eax + 8], 0x10 
+  10005bf7 (rva 005bf7)  mov ecx, dword ptr [esi + 0xc] 
+  10005bfa (rva 005bfa)  mov edx, dword ptr [ecx] 
+  10005bfc (rva 005bfc)  mov dword ptr [eax + 0xc], edx 
+  10005bff (rva 005bff)  mov edx, dword ptr [ecx + 4] 
+  10005c02 (rva 005c02)  mov dword ptr [eax + 0x10], edx 
+  10005c05 (rva 005c05)  mov edx, dword ptr [ecx + 8] 
+  10005c08 (rva 005c08)  mov dword ptr [eax + 0x14], edx 
+  10005c0b (rva 005c0b)  mov ecx, dword ptr [ecx + 0xc] 
+  10005c0e (rva 005c0e)  mov dword ptr [eax + 0x18], ecx 
+  10005c11 (rva 005c11)  mov edx, dword ptr [esi + 0x28] 
+  10005c14 (rva 005c14)  mov dword ptr [eax + 0x1c], edx 
+  10005c17 (rva 005c17)  mov ecx, dword ptr [esi + 0x2c] 
+  10005c1a (rva 005c1a)  mov dword ptr [eax + 0x20], ecx 
+  10005c1d (rva 005c1d)  mov edx, dword ptr [esi + 0x3c] 
+  10005c20 (rva 005c20)  mov dword ptr [eax + 0x24], edx 
+  10005c23 (rva 005c23)  mov ecx, dword ptr [esi + 0x1890] 
+  10005c29 (rva 005c29)  mov dword ptr [eax + 0x28], ecx 
+  10005c2c (rva 005c2c)  add dword ptr [esi + 0x1890], 1 
+  10005c33 (rva 005c33)  mov eax, dword ptr [eax + 8] 
+  10005c36 (rva 005c36)  mov edx, dword ptr [edi] 
+  10005c38 (rva 005c38)  mov edx, dword ptr [edx + 8] 
+  10005c3b (rva 005c3b)  add eax, 0x1c          
+  10005c3e (rva 005c3e)  push eax               
+  10005c3f (rva 005c3f)  mov ecx, edi           
+  10005c41 (rva 005c41)  call edx               
+  10005c43 (rva 005c43)  mov ecx, dword ptr [esi + 8] 
+  10005c46 (rva 005c46)  mov eax, dword ptr [ecx] 
+  10005c48 (rva 005c48)  mov edx, dword ptr [eax + 0x34] 
+  10005c4b (rva 005c4b)  push edi               
+  10005c4c (rva 005c4c)  call edx               
+  10005c4e (rva 005c4e)  pop edi                
+  10005c4f (rva 005c4f)  pop esi                
+  10005c50 (rva 005c50)  pop ebp                
+  10005c51 (rva 005c51)  pop ebx                
+  10005c52 (rva 005c52)  pop ecx                
+  10005c53 (rva 005c53)  ret                    
+  10005c54 (rva 005c54)  int3                   
+  10005c55 (rva 005c55)  int3                   
+  10005c56 (rva 005c56)  int3                   
+  10005c57 (rva 005c57)  int3                   
+  10005c58 (rva 005c58)  int3                   
+  10005c59 (rva 005c59)  int3                   
+  10005c5a (rva 005c5a)  int3                   
+  10005c5b (rva 005c5b)  int3                   
+  10005c5c (rva 005c5c)  int3                   
+  10005c5d (rva 005c5d)  int3                   
+  10005c5e (rva 005c5e)  int3                   
+  10005c5f (rva 005c5f)  int3                   
+
+===== 10005c60 (rva 005c60) size 0120  ?SendAnnounceAutoConnect@CFindTeacherTransaction@@IAEXXZ =====
+  10005c60 (rva 005c60)  push ecx               
+  10005c61 (rva 005c61)  push ebx               
+  10005c62 (rva 005c62)  push ebp               
+  10005c63 (rva 005c63)  push esi               
+  10005c64 (rva 005c64)  mov esi, ecx           
+  10005c66 (rva 005c66)  mov ecx, dword ptr [esi + 8] 
+  10005c69 (rva 005c69)  mov eax, dword ptr [ecx] 
+  10005c6b (rva 005c6b)  mov edx, dword ptr [eax + 0x30] 
+  10005c6e (rva 005c6e)  push edi               
+  10005c6f (rva 005c6f)  call edx               
+  10005c71 (rva 005c71)  mov edi, eax           
+  10005c73 (rva 005c73)  test edi, edi          
+  10005c75 (rva 005c75)  je 0x10005d6d             ; -> sub_10005d6d
+  10005c7b (rva 005c7b)  mov ecx, dword ptr [esi + 0xc] 
+  10005c7e (rva 005c7e)  mov eax, dword ptr [edi] 
+  10005c80 (rva 005c80)  mov edx, dword ptr [eax + 0x14] 
+  10005c83 (rva 005c83)  push ecx               
+  10005c84 (rva 005c84)  mov ecx, edi           
+  10005c86 (rva 005c86)  call edx               
+  10005c88 (rva 005c88)  mov ecx, dword ptr [esi + 8] 
+  10005c8b (rva 005c8b)  mov eax, dword ptr [ecx] 
+  10005c8d (rva 005c8d)  mov edx, dword ptr [eax + 0x1c] 
+  10005c90 (rva 005c90)  mov ebx, ecx           
+  10005c92 (rva 005c92)  call edx               
+  10005c94 (rva 005c94)  sub esp, 0x14          
+  10005c97 (rva 005c97)  mov ebp, esp           
+  10005c99 (rva 005c99)  mov dword ptr [esp + 0x24], esp 
+  10005c9d (rva 005c9d)  mov ecx, ebx           
+  10005c9f (rva 005c9f)  push eax               
+  10005ca0 (rva 005ca0)  mov eax, dword ptr [ebx] 
+  10005ca2 (rva 005ca2)  mov edx, dword ptr [eax + 0x18] 
+  10005ca5 (rva 005ca5)  call edx               
+  10005ca7 (rva 005ca7)  push eax               
+  10005ca8 (rva 005ca8)  mov ecx, ebp           
+  10005caa (rva 005caa)  call dword ptr [0x100260a4]    ; -> LibNET30!??0CIpAddress@@QAE@KG@Z
+  10005cb0 (rva 005cb0)  mov eax, dword ptr [edi] 
+  10005cb2 (rva 005cb2)  mov edx, dword ptr [eax + 0x1c] 
+  10005cb5 (rva 005cb5)  mov ecx, edi           
+  10005cb7 (rva 005cb7)  call edx               
+  10005cb9 (rva 005cb9)  mov eax, dword ptr [edi] 
+  10005cbb (rva 005cbb)  mov edx, dword ptr [eax] 
+  10005cbd (rva 005cbd)  mov ecx, edi           
+  10005cbf (rva 005cbf)  call edx               
+  10005cc1 (rva 005cc1)  mov dword ptr [eax], 0x434e4143 
+  10005cc7 (rva 005cc7)  mov dword ptr [eax + 4], 0x10000 
+  10005cce (rva 005cce)  mov ecx, dword ptr [esi + 0xc] 
+  10005cd1 (rva 005cd1)  mov edx, dword ptr [ecx] 
+  10005cd3 (rva 005cd3)  mov dword ptr [eax + 0xc], edx 
+  10005cd6 (rva 005cd6)  mov edx, dword ptr [ecx + 4] 
+  10005cd9 (rva 005cd9)  mov dword ptr [eax + 0x10], edx 
+  10005cdc (rva 005cdc)  mov edx, dword ptr [ecx + 8] 
+  10005cdf (rva 005cdf)  mov dword ptr [eax + 0x14], edx 
+  10005ce2 (rva 005ce2)  mov ecx, dword ptr [ecx + 0xc] 
+  10005ce5 (rva 005ce5)  mov dword ptr [eax + 0x18], ecx 
+  10005ce8 (rva 005ce8)  mov edx, dword ptr [esi + 0x28] 
+  10005ceb (rva 005ceb)  mov dword ptr [eax + 0x20], edx 
+  10005cee (rva 005cee)  mov cl, byte ptr [esi + 0x2c] 
+  10005cf1 (rva 005cf1)  mov byte ptr [eax + 0x1c], cl 
+  10005cf4 (rva 005cf4)  and dword ptr [eax + 0x1c], 0xfffeffff 
+  10005cfb (rva 005cfb)  mov byte ptr [eax + 0x1d], 0 
+  10005cff (rva 005cff)  mov edx, dword ptr [esi + 0x3c] 
+  10005d02 (rva 005d02)  mov dword ptr [eax + 0x24], edx 
+  10005d05 (rva 005d05)  lea ebp, [eax + 0x2c]  
+  10005d08 (rva 005d08)  lea ecx, [esi + 0x40]  
+  10005d0b (rva 005d0b)  mov edx, ebp           
+  10005d0d (rva 005d0d)  mov dword ptr [eax + 0x28], 1 
+  10005d14 (rva 005d14)  sub edx, ecx           
+  10005d16 (rva 005d16)  movzx ebx, word ptr [ecx] 
+  10005d19 (rva 005d19)  mov word ptr [edx + ecx], bx 
+  10005d1d (rva 005d1d)  add ecx, 2             
+  10005d20 (rva 005d20)  test bx, bx            
+  10005d23 (rva 005d23)  jne 0x10005d16            ; -> sub_10005d16
+  10005d25 (rva 005d25)  mov ecx, ebp           
+  10005d27 (rva 005d27)  lea ebx, [ecx + 2]     
+  10005d2a (rva 005d2a)  lea ebx, [ebx]         
+  10005d30 (rva 005d30)  mov dx, word ptr [ecx] 
+  10005d33 (rva 005d33)  add ecx, 2             
+  10005d36 (rva 005d36)  test dx, dx            
+  10005d39 (rva 005d39)  jne 0x10005d30            ; -> sub_10005d30
+  10005d3b (rva 005d3b)  mov edx, dword ptr [eax + 0x1c] 
+  10005d3e (rva 005d3e)  sub ecx, ebx           
+  10005d40 (rva 005d40)  sar ecx, 1             
+  10005d42 (rva 005d42)  and edx, 0x1ffff       
+  10005d48 (rva 005d48)  shl ecx, 0x11          
+  10005d4b (rva 005d4b)  or edx, ecx            
+  10005d4d (rva 005d4d)  mov dword ptr [eax + 0x1c], edx 
+  10005d50 (rva 005d50)  mov dword ptr [eax + 8], 0x54 
+  10005d57 (rva 005d57)  mov eax, dword ptr [edi] 
+  10005d59 (rva 005d59)  mov edx, dword ptr [eax + 8] 
+  10005d5c (rva 005d5c)  push 0x70              
+  10005d5e (rva 005d5e)  mov ecx, edi           
+  10005d60 (rva 005d60)  call edx               
+  10005d62 (rva 005d62)  mov ecx, dword ptr [esi + 8] 
+  10005d65 (rva 005d65)  mov eax, dword ptr [ecx] 
+  10005d67 (rva 005d67)  mov edx, dword ptr [eax + 0x34] 
+  10005d6a (rva 005d6a)  push edi               
+  10005d6b (rva 005d6b)  call edx               
+  10005d6d (rva 005d6d)  pop edi                
+  10005d6e (rva 005d6e)  pop esi                
+  10005d6f (rva 005d6f)  pop ebp                
+  10005d70 (rva 005d70)  pop ebx                
+  10005d71 (rva 005d71)  pop ecx                
+  10005d72 (rva 005d72)  ret                    
+  10005d73 (rva 005d73)  int3                   
+  10005d74 (rva 005d74)  int3                   
+  10005d75 (rva 005d75)  int3                   
+  10005d76 (rva 005d76)  int3                   
+  10005d77 (rva 005d77)  int3                   
+  10005d78 (rva 005d78)  int3                   
+  10005d79 (rva 005d79)  int3                   
+  10005d7a (rva 005d7a)  int3                   
+  10005d7b (rva 005d7b)  int3                   
+  10005d7c (rva 005d7c)  int3                   
+  10005d7d (rva 005d7d)  int3                   
+  10005d7e (rva 005d7e)  int3                   
+  10005d7f (rva 005d7f)  int3                   
+
+===== 10005e40 (rva 005e40) size 00b0  ?SendFightChannel@CFindTeacherTransaction@@IAEXK@Z =====
+  10005e40 (rva 005e40)  push ecx               
+  10005e41 (rva 005e41)  push esi               
+  10005e42 (rva 005e42)  push edi               
+  10005e43 (rva 005e43)  mov edi, ecx           
+  10005e45 (rva 005e45)  mov ecx, dword ptr [edi + 8] 
+  10005e48 (rva 005e48)  mov eax, dword ptr [ecx] 
+  10005e4a (rva 005e4a)  mov edx, dword ptr [eax + 0x30] 
+  10005e4d (rva 005e4d)  call edx               
+  10005e4f (rva 005e4f)  mov esi, eax           
+  10005e51 (rva 005e51)  test esi, esi          
+  10005e53 (rva 005e53)  je 0x10005ee5             ; -> sub_10005ee5
+  10005e59 (rva 005e59)  mov ecx, dword ptr [edi + 0xc] 
+  10005e5c (rva 005e5c)  mov eax, dword ptr [esi] 
+  10005e5e (rva 005e5e)  mov edx, dword ptr [eax + 0x14] 
+  10005e61 (rva 005e61)  push ecx               
+  10005e62 (rva 005e62)  mov ecx, esi           
+  10005e64 (rva 005e64)  call edx               
+  10005e66 (rva 005e66)  mov ecx, dword ptr [edi + 8] 
+  10005e69 (rva 005e69)  mov eax, dword ptr [ecx] 
+  10005e6b (rva 005e6b)  mov edx, dword ptr [eax + 0x1c] 
+  10005e6e (rva 005e6e)  call edx               
+  10005e70 (rva 005e70)  sub esp, 0x14          
+  10005e73 (rva 005e73)  mov ecx, esp           
+  10005e75 (rva 005e75)  mov dword ptr [esp + 0x1c], esp 
+  10005e79 (rva 005e79)  push eax               
+  10005e7a (rva 005e7a)  mov eax, dword ptr [esp + 0x28] 
+  10005e7e (rva 005e7e)  push eax               
+  10005e7f (rva 005e7f)  call dword ptr [0x100260a4]    ; -> LibNET30!??0CIpAddress@@QAE@KG@Z
+  10005e85 (rva 005e85)  mov edx, dword ptr [esi] 
+  10005e87 (rva 005e87)  mov eax, dword ptr [edx + 0x1c] 
+  10005e8a (rva 005e8a)  mov ecx, esi           
+  10005e8c (rva 005e8c)  call eax               
+  10005e8e (rva 005e8e)  mov edx, dword ptr [esi] 
+  10005e90 (rva 005e90)  mov eax, dword ptr [edx] 
+  10005e92 (rva 005e92)  mov ecx, esi           
+  10005e94 (rva 005e94)  call eax               
+  10005e96 (rva 005e96)  mov dword ptr [eax], 0x434e4654 
+  10005e9c (rva 005e9c)  mov dword ptr [eax + 4], 0x10000 
+  10005ea3 (rva 005ea3)  mov dword ptr [eax + 8], 4 
+  10005eaa (rva 005eaa)  mov ecx, dword ptr [edi + 0xc] 
+  10005ead (rva 005ead)  mov edx, dword ptr [ecx] 
+  10005eaf (rva 005eaf)  mov dword ptr [eax + 0xc], edx 
+  10005eb2 (rva 005eb2)  mov edx, dword ptr [ecx + 4] 
+  10005eb5 (rva 005eb5)  mov dword ptr [eax + 0x10], edx 
+  10005eb8 (rva 005eb8)  mov edx, dword ptr [ecx + 8] 
+  10005ebb (rva 005ebb)  mov dword ptr [eax + 0x14], edx 
+  10005ebe (rva 005ebe)  mov ecx, dword ptr [ecx + 0xc] 
+  10005ec1 (rva 005ec1)  mov dword ptr [eax + 0x18], ecx 
+  10005ec4 (rva 005ec4)  mov edx, dword ptr [edi + 0x28] 
+  10005ec7 (rva 005ec7)  mov dword ptr [eax + 0x1c], edx 
+  10005eca (rva 005eca)  mov eax, dword ptr [eax + 8] 
+  10005ecd (rva 005ecd)  mov edx, dword ptr [esi] 
+  10005ecf (rva 005ecf)  mov edx, dword ptr [edx + 8] 
+  10005ed2 (rva 005ed2)  add eax, 0x1c          
+  10005ed5 (rva 005ed5)  push eax               
+  10005ed6 (rva 005ed6)  mov ecx, esi           
+  10005ed8 (rva 005ed8)  call edx               
+  10005eda (rva 005eda)  mov ecx, dword ptr [edi + 8] 
+  10005edd (rva 005edd)  mov eax, dword ptr [ecx] 
+  10005edf (rva 005edf)  mov edx, dword ptr [eax + 0x34] 
+  10005ee2 (rva 005ee2)  push esi               
+  10005ee3 (rva 005ee3)  call edx               
+  10005ee5 (rva 005ee5)  pop edi                
+  10005ee6 (rva 005ee6)  pop esi                
+  10005ee7 (rva 005ee7)  pop ecx                
+  10005ee8 (rva 005ee8)  ret 4                  
+  10005eeb (rva 005eeb)  int3                   
+  10005eec (rva 005eec)  int3                   
+  10005eed (rva 005eed)  int3                   
+  10005eee (rva 005eee)  int3                   
+  10005eef (rva 005eef)  int3                   
+
+===== 10005d80 (rva 005d80) size 00c0  ?SendQuitChannel@CFindTeacherTransaction@@IAEXK@Z =====
+  10005d80 (rva 005d80)  push ecx               
+  10005d81 (rva 005d81)  push ebx               
+  10005d82 (rva 005d82)  push ebp               
+  10005d83 (rva 005d83)  push esi               
+  10005d84 (rva 005d84)  push edi               
+  10005d85 (rva 005d85)  mov edi, ecx           
+  10005d87 (rva 005d87)  mov ecx, dword ptr [edi + 8] 
+  10005d8a (rva 005d8a)  mov eax, dword ptr [ecx] 
+  10005d8c (rva 005d8c)  mov edx, dword ptr [eax + 0x30] 
+  10005d8f (rva 005d8f)  call edx               
+  10005d91 (rva 005d91)  mov esi, eax           
+  10005d93 (rva 005d93)  test esi, esi          
+  10005d95 (rva 005d95)  je 0x10005e31             ; -> sub_10005e31
+  10005d9b (rva 005d9b)  mov ecx, dword ptr [edi + 0xc] 
+  10005d9e (rva 005d9e)  mov eax, dword ptr [esi] 
+  10005da0 (rva 005da0)  mov edx, dword ptr [eax + 0x14] 
+  10005da3 (rva 005da3)  push ecx               
+  10005da4 (rva 005da4)  mov ecx, esi           
+  10005da6 (rva 005da6)  call edx               
+  10005da8 (rva 005da8)  mov ecx, dword ptr [edi + 8] 
+  10005dab (rva 005dab)  mov eax, dword ptr [ecx] 
+  10005dad (rva 005dad)  mov edx, dword ptr [eax + 0x1c] 
+  10005db0 (rva 005db0)  mov ebx, ecx           
+  10005db2 (rva 005db2)  call edx               
+  10005db4 (rva 005db4)  sub esp, 0x14          
+  10005db7 (rva 005db7)  mov ebp, esp           
+  10005db9 (rva 005db9)  mov dword ptr [esp + 0x24], esp 
+  10005dbd (rva 005dbd)  mov ecx, ebx           
+  10005dbf (rva 005dbf)  push eax               
+  10005dc0 (rva 005dc0)  mov eax, dword ptr [ebx] 
+  10005dc2 (rva 005dc2)  mov edx, dword ptr [eax + 0x18] 
+  10005dc5 (rva 005dc5)  call edx               
+  10005dc7 (rva 005dc7)  push eax               
+  10005dc8 (rva 005dc8)  mov ecx, ebp           
+  10005dca (rva 005dca)  call dword ptr [0x100260a4]    ; -> LibNET30!??0CIpAddress@@QAE@KG@Z
+  10005dd0 (rva 005dd0)  mov eax, dword ptr [esi] 
+  10005dd2 (rva 005dd2)  mov edx, dword ptr [eax + 0x1c] 
+  10005dd5 (rva 005dd5)  mov ecx, esi           
+  10005dd7 (rva 005dd7)  call edx               
+  10005dd9 (rva 005dd9)  mov eax, dword ptr [esi] 
+  10005ddb (rva 005ddb)  mov edx, dword ptr [eax] 
+  10005ddd (rva 005ddd)  mov ecx, esi           
+  10005ddf (rva 005ddf)  call edx               
+  10005de1 (rva 005de1)  mov dword ptr [eax], 0x434e5154 
+  10005de7 (rva 005de7)  mov dword ptr [eax + 4], 0x10000 
+  10005dee (rva 005dee)  mov dword ptr [eax + 8], 4 
+  10005df5 (rva 005df5)  mov ecx, dword ptr [edi + 0xc] 
+  10005df8 (rva 005df8)  mov edx, dword ptr [ecx] 
+  10005dfa (rva 005dfa)  mov dword ptr [eax + 0xc], edx 
+  10005dfd (rva 005dfd)  mov edx, dword ptr [ecx + 4] 
+  10005e00 (rva 005e00)  mov dword ptr [eax + 0x10], edx 
+  10005e03 (rva 005e03)  mov edx, dword ptr [ecx + 8] 
+  10005e06 (rva 005e06)  mov dword ptr [eax + 0x14], edx 
+  10005e09 (rva 005e09)  mov ecx, dword ptr [ecx + 0xc] 
+  10005e0c (rva 005e0c)  mov edx, dword ptr [esp + 0x18] 
+  10005e10 (rva 005e10)  mov dword ptr [eax + 0x18], ecx 
+  10005e13 (rva 005e13)  mov dword ptr [eax + 0x1c], edx 
+  10005e16 (rva 005e16)  mov eax, dword ptr [eax + 8] 
+  10005e19 (rva 005e19)  mov edx, dword ptr [esi] 
+  10005e1b (rva 005e1b)  mov edx, dword ptr [edx + 8] 
+  10005e1e (rva 005e1e)  add eax, 0x1c          
+  10005e21 (rva 005e21)  push eax               
+  10005e22 (rva 005e22)  mov ecx, esi           
+  10005e24 (rva 005e24)  call edx               
+  10005e26 (rva 005e26)  mov ecx, dword ptr [edi + 8] 
+  10005e29 (rva 005e29)  mov eax, dword ptr [ecx] 
+  10005e2b (rva 005e2b)  mov edx, dword ptr [eax + 0x34] 
+  10005e2e (rva 005e2e)  push esi               
+  10005e2f (rva 005e2f)  call edx               
+  10005e31 (rva 005e31)  pop edi                
+  10005e32 (rva 005e32)  pop esi                
+  10005e33 (rva 005e33)  pop ebp                
+  10005e34 (rva 005e34)  pop ebx                
+  10005e35 (rva 005e35)  pop ecx                
+  10005e36 (rva 005e36)  ret 4                  
+  10005e39 (rva 005e39)  int3                   
+  10005e3a (rva 005e3a)  int3                   
+  10005e3b (rva 005e3b)  int3                   
+  10005e3c (rva 005e3c)  int3                   
+  10005e3d (rva 005e3d)  int3                   
+  10005e3e (rva 005e3e)  int3                   
+  10005e3f (rva 005e3f)  int3                   
+
+===== 10005ef0 (rva 005ef0) size 00c0  ?SendAnswerAccessible@CFindTeacherTransaction@@IAEXK@Z =====
+  10005ef0 (rva 005ef0)  push ecx               
+  10005ef1 (rva 005ef1)  push esi               
+  10005ef2 (rva 005ef2)  push edi               
+  10005ef3 (rva 005ef3)  mov edi, ecx           
+  10005ef5 (rva 005ef5)  mov ecx, dword ptr [edi + 8] 
+  10005ef8 (rva 005ef8)  mov eax, dword ptr [ecx] 
+  10005efa (rva 005efa)  mov edx, dword ptr [eax + 0x30] 
+  10005efd (rva 005efd)  call edx               
+  10005eff (rva 005eff)  mov esi, eax           
+  10005f01 (rva 005f01)  test esi, esi          
+  10005f03 (rva 005f03)  je 0x10005f9b             ; -> sub_10005f9b
+  10005f09 (rva 005f09)  mov ecx, dword ptr [edi + 0xc] 
+  10005f0c (rva 005f0c)  mov eax, dword ptr [esi] 
+  10005f0e (rva 005f0e)  mov edx, dword ptr [eax + 0x14] 
+  10005f11 (rva 005f11)  push ecx               
+  10005f12 (rva 005f12)  mov ecx, esi           
+  10005f14 (rva 005f14)  call edx               
+  10005f16 (rva 005f16)  mov ecx, dword ptr [edi + 8] 
+  10005f19 (rva 005f19)  mov eax, dword ptr [ecx] 
+  10005f1b (rva 005f1b)  mov edx, dword ptr [eax + 0x1c] 
+  10005f1e (rva 005f1e)  call edx               
+  10005f20 (rva 005f20)  sub esp, 0x14          
+  10005f23 (rva 005f23)  mov ecx, esp           
+  10005f25 (rva 005f25)  mov dword ptr [esp + 0x1c], esp 
+  10005f29 (rva 005f29)  push eax               
+  10005f2a (rva 005f2a)  mov eax, dword ptr [esp + 0x28] 
+  10005f2e (rva 005f2e)  push eax               
+  10005f2f (rva 005f2f)  call dword ptr [0x100260a4]    ; -> LibNET30!??0CIpAddress@@QAE@KG@Z
+  10005f35 (rva 005f35)  mov edx, dword ptr [esi] 
+  10005f37 (rva 005f37)  mov eax, dword ptr [edx + 0x1c] 
+  10005f3a (rva 005f3a)  mov ecx, esi           
+  10005f3c (rva 005f3c)  call eax               
+  10005f3e (rva 005f3e)  mov edx, dword ptr [esi] 
+  10005f40 (rva 005f40)  mov eax, dword ptr [edx] 
+  10005f42 (rva 005f42)  mov ecx, esi           
+  10005f44 (rva 005f44)  call eax               
+  10005f46 (rva 005f46)  mov dword ptr [eax], 0x41434157 
+  10005f4c (rva 005f4c)  mov dword ptr [eax + 4], 0x10000 
+  10005f53 (rva 005f53)  mov dword ptr [eax + 8], 8 
+  10005f5a (rva 005f5a)  mov ecx, dword ptr [edi + 0xc] 
+  10005f5d (rva 005f5d)  mov edx, dword ptr [ecx] 
+  10005f5f (rva 005f5f)  mov dword ptr [eax + 0xc], edx 
+  10005f62 (rva 005f62)  mov edx, dword ptr [ecx + 4] 
+  10005f65 (rva 005f65)  mov dword ptr [eax + 0x10], edx 
+  10005f68 (rva 005f68)  mov edx, dword ptr [ecx + 8] 
+  10005f6b (rva 005f6b)  mov dword ptr [eax + 0x14], edx 
+  10005f6e (rva 005f6e)  mov ecx, dword ptr [ecx + 0xc] 
+  10005f71 (rva 005f71)  mov dword ptr [eax + 0x18], ecx 
+  10005f74 (rva 005f74)  mov edx, dword ptr [edi + 0x28] 
+  10005f77 (rva 005f77)  mov dword ptr [eax + 0x1c], edx 
+  10005f7a (rva 005f7a)  mov ecx, dword ptr [edi + 0x2c] 
+  10005f7d (rva 005f7d)  mov dword ptr [eax + 0x20], ecx 
+  10005f80 (rva 005f80)  mov eax, dword ptr [eax + 8] 
+  10005f83 (rva 005f83)  mov edx, dword ptr [esi] 
+  10005f85 (rva 005f85)  mov edx, dword ptr [edx + 8] 
+  10005f88 (rva 005f88)  add eax, 0x1c          
+  10005f8b (rva 005f8b)  push eax               
+  10005f8c (rva 005f8c)  mov ecx, esi           
+  10005f8e (rva 005f8e)  call edx               
+  10005f90 (rva 005f90)  mov ecx, dword ptr [edi + 8] 
+  10005f93 (rva 005f93)  mov eax, dword ptr [ecx] 
+  10005f95 (rva 005f95)  mov edx, dword ptr [eax + 0x34] 
+  10005f98 (rva 005f98)  push esi               
+  10005f99 (rva 005f99)  call edx               
+  10005f9b (rva 005f9b)  pop edi                
+  10005f9c (rva 005f9c)  pop esi                
+  10005f9d (rva 005f9d)  pop ecx                
+  10005f9e (rva 005f9e)  ret 4                  
+  10005fa1 (rva 005fa1)  int3                   
+  10005fa2 (rva 005fa2)  int3                   
+  10005fa3 (rva 005fa3)  int3                   
+  10005fa4 (rva 005fa4)  int3                   
+  10005fa5 (rva 005fa5)  int3                   
+  10005fa6 (rva 005fa6)  int3                   
+  10005fa7 (rva 005fa7)  int3                   
+  10005fa8 (rva 005fa8)  int3                   
+  10005fa9 (rva 005fa9)  int3                   
+  10005faa (rva 005faa)  int3                   
+  10005fab (rva 005fab)  int3                   
+  10005fac (rva 005fac)  int3                   
+  10005fad (rva 005fad)  int3                   
+  10005fae (rva 005fae)  int3                   
+  10005faf (rva 005faf)  int3                   
+
+===== 10005fb0 (rva 005fb0) size 0070  ?ReportConnectCanceledEvent@CFindTeacherTransaction@@IAEXPAEK@Z =====
+  10005fb0 (rva 005fb0)  mov ecx, dword ptr [ecx + 8] 
+  10005fb3 (rva 005fb3)  mov eax, dword ptr [ecx] 
+  10005fb5 (rva 005fb5)  mov edx, dword ptr [eax] 
+  10005fb7 (rva 005fb7)  push esi               
+  10005fb8 (rva 005fb8)  push edi               
+  10005fb9 (rva 005fb9)  call edx               
+  10005fbb (rva 005fbb)  mov esi, eax           
+  10005fbd (rva 005fbd)  mov eax, dword ptr [esi] 
+  10005fbf (rva 005fbf)  mov edx, dword ptr [eax + 0xc] 
+  10005fc2 (rva 005fc2)  push 0                 
+  10005fc4 (rva 005fc4)  push 0x12              
+  10005fc6 (rva 005fc6)  mov ecx, esi           
+  10005fc8 (rva 005fc8)  call edx               
+  10005fca (rva 005fca)  mov edi, eax           
+  10005fcc (rva 005fcc)  test edi, edi          
+  10005fce (rva 005fce)  je 0x10006010             ; -> sub_10006010
+  10005fd0 (rva 005fd0)  mov eax, dword ptr [edi] 
+  10005fd2 (rva 005fd2)  mov edx, dword ptr [eax] 
+  10005fd4 (rva 005fd4)  mov ecx, edi           
+  10005fd6 (rva 005fd6)  call edx               
+  10005fd8 (rva 005fd8)  mov ecx, dword ptr [esp + 0x10] 
+  10005fdc (rva 005fdc)  mov dword ptr [eax], 6 
+  10005fe2 (rva 005fe2)  mov dword ptr [eax + 4], 0xa 
+  10005fe9 (rva 005fe9)  mov dword ptr [eax + 8], ecx 
+  10005fec (rva 005fec)  mov ecx, dword ptr [esp + 0xc] 
+  10005ff0 (rva 005ff0)  mov edx, dword ptr [ecx] 
+  10005ff2 (rva 005ff2)  mov dword ptr [eax + 0xc], edx 
+  10005ff5 (rva 005ff5)  mov cx, word ptr [ecx + 4] 
+  10005ff9 (rva 005ff9)  mov word ptr [eax + 0x10], cx 
+  10005ffd (rva 005ffd)  mov edx, dword ptr [esi] 
+  10005fff (rva 005fff)  mov eax, dword ptr [edx + 0x14] 
+  10006002 (rva 006002)  push edi               
+  10006003 (rva 006003)  mov ecx, esi           
+  10006005 (rva 006005)  call eax               
+  10006007 (rva 006007)  mov edx, dword ptr [esi] 
+  10006009 (rva 006009)  mov eax, dword ptr [edx + 8] 
+  1000600c (rva 00600c)  mov ecx, esi           
+  1000600e (rva 00600e)  call eax               
+  10006010 (rva 006010)  pop edi                
+  10006011 (rva 006011)  pop esi                
+  10006012 (rva 006012)  ret 8                  
+  10006015 (rva 006015)  int3                   
+  10006016 (rva 006016)  int3                   
+  10006017 (rva 006017)  int3                   
+  10006018 (rva 006018)  int3                   
+  10006019 (rva 006019)  int3                   
+  1000601a (rva 00601a)  int3                   
+  1000601b (rva 00601b)  int3                   
+  1000601c (rva 00601c)  int3                   
+  1000601d (rva 00601d)  int3                   
+  1000601e (rva 00601e)  int3                   
+  1000601f (rva 00601f)  int3                   

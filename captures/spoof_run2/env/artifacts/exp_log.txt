@@ -1,0 +1,98 @@
+[   0.03s] =========== ENV INBOUND ROOT-CAUSE EXPERIMENT ===========
+[   0.08s] host=DESKTOP-QLO0LSC self=192.168.100.157 peer=192.168.100.165
+[   3.80s] PRE  profiles: Domain=True Private=True Public=True
+[   3.80s] PRE  rules:    count=652 md5=359152D179F60D8E01F207B0D396E733
+[   6.78s] PRE  leftover R1=0 R2=0 (expect 0/0)
+[   6.78s] 
+[   6.78s] --- STEP A: firewall ON, NO allow rule, python rx 4705 ---
+[   6.83s]     profiles=Domain=True Private=True Public=True
+[   7.23s]     rx[A_baseline_py_noRule] kind=py ready=True after 200ms pid=16296
+[  13.32s]     sender: timedOut=False out=SENT-UNICAST-5-FROM-165 err=#< CLIXML | <Objs Version="1.1.0.1" xmlns="http://schemas.microsoft.com/powershell/2004/04"><Obj S="progress" RefId="0"><TN RefId="0"><T>System.Management.Automation.PSCustomObject</T><T>System.Object</T></TN><MS><I64 N="SourceId">1</I64><PR N="Record"><AV>����׼���״�ʹ��ģ�顣</AV><AI>0</AI><Nil /><PI>-1</PI><PC>-1</PC><T>Completed</T><SR>-1</SR><SD> </SD></PR></MS></Obj></Objs>
+[  15.69s]     RESULT[A] received=5
+[  15.69s]         {"kind": "rx-start", "label": "py-A_baseline_py_noRule", "pid": 16296, "program": "C:\\Users\\admin\\.dsh\\dsh-runtimes\\dsh-primary-runtime\\dependencies\\python\\python.exe", "port": 4705, "t": 1796512170.331187, "iso": "2026-12-06T07:09:30.331", "bound": ["0.0.0.0", 4705], "joined": false, "rcvbuf": 4194304}
+[  15.70s]         {"kind": "rx", "n": 1, "t": 1796512175.341474, "iso": "2026-12-06T07:09:35.342", "src": "192.168.100.165:57596", "len": 40, "hex": "4d595448574152452d454e562d50524f42452d554e492d30312d5345512e2e2e2e2e2e2e2e2e2e2e", "magic_ok": true}
+[  15.70s]         {"kind": "rx", "n": 2, "t": 1796512175.551092, "iso": "2026-12-06T07:09:35.551", "src": "192.168.100.165:57596", "len": 40, "hex": "4d595448574152452d454e562d50524f42452d554e492d30322d5345512e2e2e2e2e2e2e2e2e2e2e", "magic_ok": true}
+[  15.70s]         {"kind": "rx", "n": 3, "t": 1796512175.715505, "iso": "2026-12-06T07:09:35.715", "src": "192.168.100.165:57596", "len": 40, "hex": "4d595448574152452d454e562d50524f42452d554e492d30332d5345512e2e2e2e2e2e2e2e2e2e2e", "magic_ok": true}
+[  15.71s]         {"kind": "rx", "n": 4, "t": 1796512175.905392, "iso": "2026-12-06T07:09:35.905", "src": "192.168.100.165:57596", "len": 40, "hex": "4d595448574152452d454e562d50524f42452d554e492d30342d5345512e2e2e2e2e2e2e2e2e2e2e", "magic_ok": true}
+[  15.71s]         {"kind": "rx", "n": 5, "t": 1796512176.088301, "iso": "2026-12-06T07:09:36.089", "src": "192.168.100.165:57596", "len": 40, "hex": "4d595448574152452d454e562d50524f42452d554e492d30352d5345512e2e2e2e2e2e2e2e2e2e2e", "magic_ok": true}
+[  15.72s]         {"kind": "rx-end", "label": "py-A_baseline_py_noRule", "count": 5, "t": 1796512178.552045}
+[  15.72s] 
+[  15.72s] --- STEP B1: add precise allow rule R1 (python.exe, UDP 4705+5512, remote 192.168.100.0/24) ---
+[  23.72s]     R1 created: enabled=True action=Allow profile=Any
+[  23.73s]     R1 filters: proto=UDP lport=4705 5512 raddr=192.168.100.0/255.255.255.0
+[  23.74s]     R1 program: C:\Users\admin\.dsh\dsh-runtimes\dsh-primary-runtime\dependencies\python\python.exe
+[  23.86s]     profiles=Domain=True Private=True Public=True
+[  24.13s]     rx[B1_py_withRule] kind=py ready=True after 200ms pid=6688
+[  29.85s]     sender: timedOut=False out=SENT-UNICAST-5-FROM-165 err=#< CLIXML | <Objs Version="1.1.0.1" xmlns="http://schemas.microsoft.com/powershell/2004/04"><Obj S="progress" RefId="0"><TN RefId="0"><T>System.Management.Automation.PSCustomObject</T><T>System.Object</T></TN><MS><I64 N="SourceId">1</I64><PR N="Record"><AV>����׼���״�ʹ��ģ�顣</AV><AI>0</AI><Nil /><PI>-1</PI><PC>-1</PC><T>Completed</T><SR>-1</SR><SD> </SD></PR></MS></Obj></Objs>
+[  32.60s]     RESULT[B1] received=5
+[  32.61s]         {"kind": "rx-start", "label": "py-B1_py_withRule", "pid": 6688, "program": "C:\\Users\\admin\\.dsh\\dsh-runtimes\\dsh-primary-runtime\\dependencies\\python\\python.exe", "port": 4705, "t": 1796512187.238875, "iso": "2026-12-06T07:09:47.238", "bound": ["0.0.0.0", 4705], "joined": false, "rcvbuf": 4194304}
+[  32.62s]         {"kind": "rx", "n": 1, "t": 1796512191.869418, "iso": "2026-12-06T07:09:51.869", "src": "192.168.100.165:57597", "len": 40, "hex": "4d595448574152452d454e562d50524f42452d554e492d30312d5345512e2e2e2e2e2e2e2e2e2e2e", "magic_ok": true}
+[  32.62s]         {"kind": "rx", "n": 2, "t": 1796512192.060708, "iso": "2026-12-06T07:09:52.060", "src": "192.168.100.165:57597", "len": 40, "hex": "4d595448574152452d454e562d50524f42452d554e492d30322d5345512e2e2e2e2e2e2e2e2e2e2e", "magic_ok": true}
+[  32.62s]         {"kind": "rx", "n": 3, "t": 1796512192.249795, "iso": "2026-12-06T07:09:52.249", "src": "192.168.100.165:57597", "len": 40, "hex": "4d595448574152452d454e562d50524f42452d554e492d30332d5345512e2e2e2e2e2e2e2e2e2e2e", "magic_ok": true}
+[  32.62s]         {"kind": "rx", "n": 4, "t": 1796512192.435641, "iso": "2026-12-06T07:09:52.435", "src": "192.168.100.165:57597", "len": 40, "hex": "4d595448574152452d454e562d50524f42452d554e492d30342d5345512e2e2e2e2e2e2e2e2e2e2e", "magic_ok": true}
+[  32.63s]         {"kind": "rx", "n": 5, "t": 1796512192.625646, "iso": "2026-12-06T07:09:52.625", "src": "192.168.100.165:57597", "len": 40, "hex": "4d595448574152452d454e562d50524f42452d554e492d30352d5345512e2e2e2e2e2e2e2e2e2e2e", "magic_ok": true}
+[  32.63s]         {"kind": "rx-end", "label": "py-B1_py_withRule", "count": 5, "t": 1796512195.498335}
+[  32.63s] 
+[  32.63s] --- STEP B2: same rule, python rx on 225.2.2.1:5512 (multicast) ---
+[  33.01s]     rx[B2_py_mcast] kind=py ready=True after 300ms pid=20432
+[  40.39s]     sender: timedOut=False out=SENT-MCAST-5-FROM-165-if=12 err=#< CLIXML | <Objs Version="1.1.0.1" xmlns="http://schemas.microsoft.com/powershell/2004/04"><Obj S="progress" RefId="0"><TN RefId="0"><T>System.Management.Automation.PSCustomObject</T><T>System.Object</T></TN><MS><I64 N="SourceId">1</I64><PR N="Record"><AV>����׼���״�ʹ��ģ�顣</AV><AI>0</AI><Nil /><PI>-1</PI><PC>-1</PC><T>Completed</T><SR>-1</SR><SD> </SD></PR></MS></Obj><Obj S="progress" RefId="1"><TNRef RefId="0" /><MS><I64 N="SourceId">2</I64><PR N="Record"><AV>����׼���״�ʹ��ģ�顣</AV><AI>0</AI><Nil /><PI>-1</PI><PC>-1</PC><T>Completed</T><SR>-1</SR><SD> </SD></PR></MS></Obj><Obj S="progress" RefId="2"><TNRef RefId="0" /><MS><I64 N="SourceId">3</I64><PR N="Record"><AV>Get-NetIPAddress -AddressFamily IPv4 | Where-Object { $_.IPAddress -like '192.168.100.*' }).InterfaceIndex</AV><AI>207372028</AI><Nil /><PI>-1</PI><PC>100</PC><T>Completed</T><SR>0</SR><SD>����� 1/1</SD></PR></MS></Obj><S S="Error">ʹ�á�3�����������á�SetSocketOption��ʱ�����쳣:�������������У�������ĵ�ַ��Ч����_x000D__x000A_</S><S S="Error">����λ�� ��:3 �ַ�: 1_x000D__x000A_</S><S S="Error">+ $u.Client.SetSocketOption([System.Net.Sockets.SocketOptionLevel]::IP, ..._x000D__x000A_</S><S S="Error">+ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~_x000D__x000A_</S><S S="Error">    + CategoryInfo          : NotSpecified: (:) [], MethodInvocationException_x000D__x000A_</S><S S="Error">    + FullyQualifiedErrorId : SocketException_x000D__x000A_</S><S S="Error"> _x000D__x000A_</S></Objs>
+[  41.36s]     RESULT[B2] received=9
+[  41.37s]         {"kind": "rx-start", "label": "py-B2_py_mcast", "pid": 20432, "program": "C:\\Users\\admin\\.dsh\\dsh-runtimes\\dsh-primary-runtime\\dependencies\\python\\python.exe", "port": 5512, "t": 1796512196.056615, "iso": "2026-12-06T07:09:56.056", "bound": ["0.0.0.0", 5512], "joined": true, "rcvbuf": 4194304}
+[  41.37s]         {"kind": "rx", "n": 1, "t": 1796512197.045151, "iso": "2026-12-06T07:09:57.045", "src": "192.168.100.108:57928", "len": 72, "hex": "414e4e4f01000000010000000000000000000000c0a8646c3880980c000000003880980c0100000063e0065fd86c19004880980cfc3e1900f83e19006c5f19000400000000000000", "magic_ok": false}
+[  41.38s]         {"kind": "rx", "n": 2, "t": 1796512199.309768, "iso": "2026-12-06T07:09:59.309", "src": "192.168.100.108:57928", "len": 72, "hex": "414e4e4f01000000010000000000000000000000c0a8646c3880980c000000003880980c0100000063e0065fd86c19004880980cfc3e1900f83e19006c5f19000400000000000000", "magic_ok": false}
+[  41.38s]         {"kind": "rx", "n": 3, "t": 1796512201.696579, "iso": "2026-12-06T07:10:01.696", "src": "192.168.100.108:57928", "len": 72, "hex": "414e4e4f01000000010000000000000000000000c0a8646c3880980c000000003880980c0100000063e0065fd86c19004880980cfc3e1900f83e19006c5f19000400000000000000", "magic_ok": false}
+[  41.38s]         {"kind": "rx", "n": 4, "t": 1796512202.466744, "iso": "2026-12-06T07:10:02.466", "src": "192.168.100.165:60163", "len": 40, "hex": "4d595448574152452d454e562d50524f42452d4d432d30312d5345512e2e2e2e2e2e2e2e2e2e2e2e", "magic_ok": true}
+[  41.38s]         {"kind": "rx", "n": 5, "t": 1796512202.652207, "iso": "2026-12-06T07:10:02.652", "src": "192.168.100.165:60163", "len": 40, "hex": "4d595448574152452d454e562d50524f42452d4d432d30322d5345512e2e2e2e2e2e2e2e2e2e2e2e", "magic_ok": true}
+[  41.39s]         {"kind": "rx", "n": 6, "t": 1796512202.83965, "iso": "2026-12-06T07:10:02.839", "src": "192.168.100.165:60163", "len": 40, "hex": "4d595448574152452d454e562d50524f42452d4d432d30332d5345512e2e2e2e2e2e2e2e2e2e2e2e", "magic_ok": true}
+[  41.39s]         {"kind": "rx", "n": 7, "t": 1796512203.02612, "iso": "2026-12-06T07:10:03.026", "src": "192.168.100.165:60163", "len": 40, "hex": "4d595448574152452d454e562d50524f42452d4d432d30342d5345512e2e2e2e2e2e2e2e2e2e2e2e", "magic_ok": true}
+[  41.40s]         {"kind": "rx", "n": 8, "t": 1796512203.212039, "iso": "2026-12-06T07:10:03.212", "src": "192.168.100.165:60163", "len": 40, "hex": "4d595448574152452d454e562d50524f42452d4d432d30352d5345512e2e2e2e2e2e2e2e2e2e2e2e", "magic_ok": true}
+[  41.40s]         {"kind": "rx", "n": 9, "t": 1796512203.442253, "iso": "2026-12-06T07:10:03.442", "src": "192.168.100.108:57928", "len": 72, "hex": "414e4e4f01000000010000000000000000000000c0a8646c3880980c000000003880980c0100000063e0065fd86c19004880980cfc3e1900f83e19006c5f19000400000000000000", "magic_ok": false}
+[  41.40s]         {"kind": "rx-end", "label": "py-B2_py_mcast", "count": 9, "t": 1796512204.258596}
+[  41.41s] 
+[  41.41s] --- STEP C: allow rule R2 for powershell.exe UDP, rx = powershell.exe ---
+[  46.17s]     R2 created: found=True
+[  46.98s]     rx[C_ps_withRule] kind=ps ready=True after 700ms pid=19516
+[  52.02s]     sender: timedOut=False out=SENT-UNICAST-5-FROM-165 err=#< CLIXML | <Objs Version="1.1.0.1" xmlns="http://schemas.microsoft.com/powershell/2004/04"><Obj S="progress" RefId="0"><TN RefId="0"><T>System.Management.Automation.PSCustomObject</T><T>System.Object</T></TN><MS><I64 N="SourceId">1</I64><PR N="Record"><AV>����׼���״�ʹ��ģ�顣</AV><AI>0</AI><Nil /><PI>-1</PI><PC>-1</PC><T>Completed</T><SR>-1</SR><SD> </SD></PR></MS></Obj></Objs>
+[  55.12s]     RESULT[C] received=0
+[  55.13s]         {"kind":"rx-start","label":"ps-C_ps_withRule","pid":19516,"program":"powershell.exe","port":4705,"bound":"0.0.0.0:4705","joined":false,"t":1796512209.975,"iso":"2026-12-06T07:10:09.988"}
+[  55.13s]         {"kind":"rx-end","label":"ps-C_ps_withRule","count":0}
+[  55.14s] 
+[  55.14s] --- STEP D: WINDOW - disable Public profile ONLY, rx = powershell.exe ---
+[  55.47s]     window opened: profiles=Domain=True Private=True Public=False
+[  56.25s]     rx[D_ps_window] kind=ps ready=True after 700ms pid=164
+[  61.62s]     sender: timedOut=False out=SENT-UNICAST-5-FROM-165 err=#< CLIXML | <Objs Version="1.1.0.1" xmlns="http://schemas.microsoft.com/powershell/2004/04"><Obj S="progress" RefId="0"><TN RefId="0"><T>System.Management.Automation.PSCustomObject</T><T>System.Object</T></TN><MS><I64 N="SourceId">1</I64><PR N="Record"><AV>����׼���״�ʹ��ģ�顣</AV><AI>0</AI><Nil /><PI>-1</PI><PC>-1</PC><T>Completed</T><SR>-1</SR><SD> </SD></PR></MS></Obj></Objs>
+[  64.35s]     RESULT[D] received=0
+[  64.35s]         {"kind":"rx-start","label":"ps-D_ps_window","pid":164,"program":"powershell.exe","port":4705,"bound":"0.0.0.0:4705","joined":false,"t":1796512219.207,"iso":"2026-12-06T07:10:19.231"}
+[  64.36s]         {"kind":"rx-end","label":"ps-D_ps_window","count":0}
+[  64.66s]     window CLOSED duration=9.49s (07:10:18.280 -> 07:10:27.778)
+[  64.69s]     profiles=Domain=True Private=True Public=True
+[  64.69s] 
+[  64.69s] --- STEP E: remove R1+R2, python rx again ---
+[  73.99s]     after removal R1=0 R2=0
+[  74.37s]     rx[E_py_afterCleanup] kind=py ready=True after 300ms pid=18212
+[  79.43s]     sender: timedOut=False out=SENT-UNICAST-5-FROM-165 err=#< CLIXML | <Objs Version="1.1.0.1" xmlns="http://schemas.microsoft.com/powershell/2004/04"><Obj S="progress" RefId="0"><TN RefId="0"><T>System.Management.Automation.PSCustomObject</T><T>System.Object</T></TN><MS><I64 N="SourceId">1</I64><PR N="Record"><AV>����׼���״�ʹ��ģ�顣</AV><AI>0</AI><Nil /><PI>-1</PI><PC>-1</PC><T>Completed</T><SR>-1</SR><SD> </SD></PR></MS></Obj></Objs>
+[  82.56s]     RESULT[E] received=5
+[  82.57s]         {"kind": "rx-start", "label": "py-E_py_afterCleanup", "pid": 18212, "program": "C:\\Users\\admin\\.dsh\\dsh-runtimes\\dsh-primary-runtime\\dependencies\\python\\python.exe", "port": 4705, "t": 1796512237.420794, "iso": "2026-12-06T07:10:37.420", "bound": ["0.0.0.0", 4705], "joined": false, "rcvbuf": 4194304}
+[  82.57s]         {"kind": "rx", "n": 1, "t": 1796512241.408187, "iso": "2026-12-06T07:10:41.408", "src": "192.168.100.165:52108", "len": 40, "hex": "4d595448574152452d454e562d50524f42452d554e492d30312d5345512e2e2e2e2e2e2e2e2e2e2e", "magic_ok": true}
+[  82.57s]         {"kind": "rx", "n": 2, "t": 1796512241.602609, "iso": "2026-12-06T07:10:41.602", "src": "192.168.100.165:52108", "len": 40, "hex": "4d595448574152452d454e562d50524f42452d554e492d30322d5345512e2e2e2e2e2e2e2e2e2e2e", "magic_ok": true}
+[  82.58s]         {"kind": "rx", "n": 3, "t": 1796512241.805079, "iso": "2026-12-06T07:10:41.805", "src": "192.168.100.165:52108", "len": 40, "hex": "4d595448574152452d454e562d50524f42452d554e492d30332d5345512e2e2e2e2e2e2e2e2e2e2e", "magic_ok": true}
+[  82.58s]         {"kind": "rx", "n": 4, "t": 1796512242.00745, "iso": "2026-12-06T07:10:42.007", "src": "192.168.100.165:52108", "len": 40, "hex": "4d595448574152452d454e562d50524f42452d554e492d30342d5345512e2e2e2e2e2e2e2e2e2e2e", "magic_ok": true}
+[  82.58s]         {"kind": "rx", "n": 5, "t": 1796512242.209825, "iso": "2026-12-06T07:10:42.209", "src": "192.168.100.165:52108", "len": 40, "hex": "4d595448574152452d454e562d50524f42452d554e492d30352d5345512e2e2e2e2e2e2e2e2e2e2e", "magic_ok": true}
+[  82.58s]         {"kind": "rx-end", "label": "py-E_py_afterCleanup", "count": 5, "t": 1796512245.460221}
+[  82.59s] 
+[  82.59s] --- FINALLY: unconditional restore ---
+[  86.41s] POST profiles: Domain=True Private=True Public=True
+[  88.69s] POST rules:    count=652 md5=359152D179F60D8E01F207B0D396E733
+[  88.70s] PRE  profiles: Domain=True Private=True Public=True
+[  88.70s] PRE  rules:    count=652 md5=359152D179F60D8E01F207B0D396E733
+[  92.83s] POST leftover R1=0 R2=0 (expect 0/0)
+[  92.83s] 
+[  92.84s] =========== SUMMARY ===========
+[  92.86s]   A_python_no_rule                       = 5
+[  92.86s]   B1_python_with_allow_rule              = 5
+[  92.86s]   B2_python_mcast_with_allow_rule        = 9
+[  92.87s]   C_powershell_with_allow_rule           = 0
+[  92.87s]   D_powershell_window                    = 0
+[  92.87s]   E_python_after_cleanup                 = 5
+[  92.87s]   window_seconds = 9.49
+[  92.87s]   total_elapsed = 92.9s

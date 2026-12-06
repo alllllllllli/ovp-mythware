@@ -1,0 +1,41 @@
+﻿=== bin\LibComLayer.dll size 57120 ImageBase 10000000 ===
+  .text    VA=00001000 VSize=00007a00 Raw=00000400 RSize=00007a00
+  .rdata   VA=00009000 VSize=00002800 Raw=00007e00 RSize=00002800
+  .data    VA=0000c000 VSize=00000630 Raw=0000a600 RSize=00000400
+  .rsrc    VA=0000d000 VSize=00000800 Raw=0000aa00 RSize=00000800
+  .reloc   VA=0000e000 VSize=00000a00 Raw=0000b200 RSize=00000a00
+
+=== IMPORTS ===
+ -- LibNET30.dll (34)
+ -- WS2_32.dll (1)
+    100091a4 WSAWaitForMultipleEvents
+ -- KERNEL32.dll (27)
+ -- ole32.dll (1)
+ -- MSVCP80.dll (4)
+ -- MSVCR80.dll (36)
+
+=== EXPORTS (filtered) ===
+  10003af0 ?AddRef@CPacketHandler@@QAEJXZ
+  100055b0 ?AddRef@CTransactionHandler@@QAEJXZ
+  10003a50 ?CreateCommunicationLayer@@YAPAVICommunicationLayer@@PAVIEventItemManager@@@Z
+  100039e0 ?CreateEventManager@@YAPAVIEventItemManager@@K@Z
+
+=== STRINGS: dotted IPs / tag-like ===
+
+=== IMM SWEEP (multicast addresses, optnames, ports) ===
+ -- 225.2.2.1/224.50.50.42
+    010202e1 -> -
+    2a3232e0 -> -
+    e1020201 -> -
+    2a323232 -> -
+ -- optnames 4/9/11/12
+    00000004 -> 0017d1, 0033b1, 0041da, 00434a, 0050e5, 005dca, 005e6a, 0060fa, 00613a, 006241, 009458, 009f68
+    00000009 -> 007b64, 007dbf
+    0000000b -> -
+    0000000c -> 00559c, 009cc8, 009ce4
+ -- ports
+    00001588 -> -
+    00001261 -> -
+    000012c9 -> -
+    0000e755 -> -
+    0000e756 -> -

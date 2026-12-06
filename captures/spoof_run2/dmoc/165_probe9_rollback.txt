@@ -1,0 +1,8 @@
+﻿T_ROLLBACK=2026-12-06T07:13:53.3095874+08:00
+before_delete=C:\Users\admin\dshtest\dshv1.txt:9
+dir_exists_after=False
+file_exists_after=False
+leftover_dmoc_files=
+filters_after=鏁版嵁鍖呯瓫閫夊櫒: ;     鏃?
+pktmon_status_head=鏁版嵁鍖呯洃瑙嗗櫒娌℃湁杩愯銆?
+T_END=2026-12-06T07:13:54.3973045+08:00

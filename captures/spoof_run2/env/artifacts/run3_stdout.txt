@@ -1,0 +1,96 @@
+﻿[   0.03s] =========== RUN3: CORRECTED RECEIVERS ===========
+[   1.99s] PRE profiles: Domain=True Private=True Public=True
+[   2.00s] 
+[   2.00s] --- STEP 1: python rx 4705, firewall ON, NO allow rule ---
+[   3.20s]     4705 before: FREE
+[   3.65s]     rx[R3_1_py_noRule] py ready=True after 200ms pid=19012
+[   3.94s]     4705 during: 0.0.0.0:4705 pid=19012 python
+[   9.42s]     sender: SENT-UNICAST-5-FROM-165
+[  12.19s]     RESULT[R3_1] received=5
+[  12.19s]         {"kind": "rx-start", "label": "py-R3_1_py_noRule", "pid": 19012, "program": "C:\\Users\\admin\\.dsh\
+\dsh-runtimes\\dsh-primary-runtime\\dependencies\\python\\python.exe", "port": 4705, "t": 1796512502.107059, "iso": "20
+26-12-06T07:15:02.107", "bound": ["0.0.0.0", 4705], "joined": false, "rcvbuf": 4194304}
+[  12.20s]         {"kind": "rx", "n": 1, "t": 1796512506.699148, "iso": "2026-12-06T07:15:06.700", "src": "192.168.100
+.165:59580", "len": 40, "hex": "4d595448574152452d454e562d50524f42452d554e492d30312d5345512e2e2e2e2e2e2e2e2e2e2e", "mag
+ic_ok": true}
+[  12.20s]         {"kind": "rx", "n": 2, "t": 1796512506.898147, "iso": "2026-12-06T07:15:06.898", "src": "192.168.100
+.165:59580", "len": 40, "hex": "4d595448574152452d454e562d50524f42452d554e492d30322d5345512e2e2e2e2e2e2e2e2e2e2e", "mag
+ic_ok": true}
+[  12.20s]         {"kind": "rx", "n": 3, "t": 1796512507.102062, "iso": "2026-12-06T07:15:07.102", "src": "192.168.100
+.165:59580", "len": 40, "hex": "4d595448574152452d454e562d50524f42452d554e492d30332d5345512e2e2e2e2e2e2e2e2e2e2e", "mag
+ic_ok": true}
+[  12.21s]         {"kind": "rx", "n": 4, "t": 1796512507.289018, "iso": "2026-12-06T07:15:07.289", "src": "192.168.100
+.165:59580", "len": 40, "hex": "4d595448574152452d454e562d50524f42452d554e492d30342d5345512e2e2e2e2e2e2e2e2e2e2e", "mag
+ic_ok": true}
+[  12.21s]         {"kind": "rx", "n": 5, "t": 1796512507.470623, "iso": "2026-12-06T07:15:07.470", "src": "192.168.100
+.165:59580", "len": 40, "hex": "4d595448574152452d454e562d50524f42452d554e492d30352d5345512e2e2e2e2e2e2e2e2e2e2e", "mag
+ic_ok": true}
+[  12.21s]         {"kind": "rx-end", "label": "py-R3_1_py_noRule", "count": 5, "t": 1796512510.347697}
+[  12.21s] 
+[  12.22s] --- STEP 2: powershell rx 4705 (FIXED), firewall ON, NO allow rule ---
+[  12.40s]     4705 before: FREE
+[  13.22s]     rx[R3_2_ps_noRule] ps ready=True after 700ms pid=7580
+[  13.43s]     4705 during: 0.0.0.0:4705 pid=7580 powershell
+[  18.58s]     sender: SENT-UNICAST-5-FROM-165
+[  21.24s]     RESULT[R3_2] received=0
+[  21.25s]         {"kind":"rx-start","label":"ps-R3_2_ps_noRule","pid":7580,"program":"powershell.exe","port":4705,"bo
+und":"0.0.0.0:4705","joined":false,"exclusive":true,"recvTimeoutMs":400,"t":1796512511.498,"iso":"2026-12-06T07:15:11.5
+11"}
+[  21.25s]         {"kind":"rx-end","label":"ps-R3_2_ps_noRule","count":0}
+[  21.25s] 
+[  21.25s] --- STEP 3: powershell rx 5512 + join 225.2.2.1, firewall ON, NO allow rule ---
+[  21.48s]     5512 before: FREE
+[  22.29s]     rx[R3_3_ps_mcast] ps ready=True after 700ms pid=16388
+[  22.55s]     5512 during: 0.0.0.0:5512 pid=16388 powershell
+[  30.18s]     sender: SENT-MCAST-5-FROM-165-if=12
+[  31.55s]     RESULT[R3_3] received=0
+[  31.55s]         {"kind":"rx-start","label":"ps-R3_3_ps_mcast","pid":16388,"program":"powershell.exe","port":5512,"bo
+und":"0.0.0.0:5512","joined":true,"exclusive":true,"recvTimeoutMs":400,"t":1796512520.557,"iso":"2026-12-06T07:15:20.56
+6"}
+[  31.55s]         {"kind":"rx-end","label":"ps-R3_3_ps_mcast","count":0}
+[  31.56s] 
+[  31.56s] --- STEP 4: WINDOW - all profiles disabled 10s, powershell rx 4705 ---
+[  32.00s]     window open  profiles=Domain=False Private=False Public=False  at=07:15:30.035
+[  32.69s]     rx[R3_4_ps_window] ps ready=True after 600ms pid=7460
+[  39.22s]     sender: SENT-UNICAST-5-FROM-165
+[  40.73s]     RESULT[R3_4] received=5
+[  40.85s]         {"kind":"rx-start","label":"ps-R3_4_ps_window","pid":7460,"program":"powershell.exe","port":4705,"bo
+und":"0.0.0.0:4705","joined":false,"exclusive":true,"recvTimeoutMs":400,"t":1796512530.982,"iso":"2026-12-06T07:15:31.0
+00"}
+[  40.85s]         {"kind":"rx","n":1,"t":1796512536.538,"iso":"2026-12-06T07:15:36.538","src":"192.168.100.165:59585",
+"len":40,"hex":"4d595448574152452d454e562d50524f42452d554e492d30312d5345512e2e2e2e2e2e2e2e2e2e2e"}
+[  40.85s]         {"kind":"rx","n":2,"t":1796512536.719,"iso":"2026-12-06T07:15:36.720","src":"192.168.100.165:59585",
+"len":40,"hex":"4d595448574152452d454e562d50524f42452d554e492d30322d5345512e2e2e2e2e2e2e2e2e2e2e"}
+[  40.85s]         {"kind":"rx","n":3,"t":1796512536.904,"iso":"2026-12-06T07:15:36.905","src":"192.168.100.165:59585",
+"len":40,"hex":"4d595448574152452d454e562d50524f42452d554e492d30332d5345512e2e2e2e2e2e2e2e2e2e2e"}
+[  40.85s]         {"kind":"rx","n":4,"t":1796512537.091,"iso":"2026-12-06T07:15:37.091","src":"192.168.100.165:59585",
+"len":40,"hex":"4d595448574152452d454e562d50524f42452d554e492d30342d5345512e2e2e2e2e2e2e2e2e2e2e"}
+[  40.86s]         {"kind":"rx","n":5,"t":1796512537.286,"iso":"2026-12-06T07:15:37.286","src":"192.168.100.165:59585",
+"len":40,"hex":"4d595448574152452d454e562d50524f42452d554e492d30352d5345512e2e2e2e2e2e2e2e2e2e2e"}
+[  40.86s]         {"kind":"rx-end","label":"ps-R3_4_ps_window","count":5}
+[  41.29s]     window CLOSED duration=9.72s (07:15:30.035 -> 07:15:39.754)
+[  41.32s]     profiles=Domain=True Private=True Public=True
+[  41.32s] 
+[  41.32s] --- STEP 5: after window, powershell rx 4705 again (firewall ON again) ---
+[  42.12s]     rx[R3_5_ps_after] ps ready=True after 700ms pid=13028
+[  48.26s]     sender: SENT-UNICAST-5-FROM-165
+[  50.16s]     RESULT[R3_5] received=0
+[  50.16s]         {"kind":"rx-start","label":"ps-R3_5_ps_after","pid":13028,"program":"powershell.exe","port":4705,"bo
+und":"0.0.0.0:4705","joined":false,"exclusive":true,"recvTimeoutMs":400,"t":1796512540.343,"iso":"2026-12-06T07:15:40.3
+62"}
+[  50.17s]         {"kind":"rx-end","label":"ps-R3_5_ps_after","count":0}
+[  50.17s] 
+[  50.17s] --- FINAL ---
+[  50.21s] profiles=Domain=True Private=True Public=True
+[  52.10s] leftover ENVPROBE rules=0
+[  52.35s] 4705 now: FREE
+[  52.35s] 
+[  52.36s] =========== SUMMARY ===========
+[  52.37s]   1_python_no_rule                   = 5
+[  52.38s]   2_powershell_no_rule               = 0
+[  52.38s]   3_powershell_mcast_no_rule         = 0
+[  52.39s]   4_powershell_window                = 5
+[  52.39s]   window_seconds                     = 9.72
+[  52.39s]   5_powershell_after_window          = 0
+[  52.39s] total=52.4s
+COMPLETE

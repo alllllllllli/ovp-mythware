@@ -1,0 +1,4 @@
+﻿T_NOW=2026-12-06T07:09:45.1603958+08:00
+pid=7720 session=1 title=[]
+windows_before:
+T_BEFORE_END=2026-12-06T07:09:45.7992164+08:00

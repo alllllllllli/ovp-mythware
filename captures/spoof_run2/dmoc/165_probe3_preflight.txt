@@ -1,0 +1,9 @@
+﻿T_PRE=2026-12-06T07:08:20.1862334+08:00
+dir_created=True
+dshv1_before=False
+dir_listing_before=0
+filters=鏁版嵁鍖呯瓫閫夊櫒: |      # 鍚嶇О      鍗忚        绔彛  |      - --      --        --  |      1 <empty> UDP     4705 
+start=璁板綍绋嬪簭鍙傛暟: ;     璁板綍绋嬪簭鍚嶇О:        PktMon ;     鏃ュ織妯″紡:       寰幆 ;     鏃ュ織鏂囦欢:           C:\Users\admin\dmoc_v1.etl ;     鏈€澶ф枃浠跺ぇ灏?      512 MB ;     宸茬敤鍐呭瓨:        64 MB ;  ; 鏀堕泦鐨勬暟鎹? ;     鏁版嵁鍖呰鏁板櫒锛屾暟鎹寘鎹曡幏 ;  ; 鎹曡幏绫诲瀷: ;     鎵€鏈夋暟鎹寘 ;  ; 鐩戣鐨勭粍浠? ;     鍏ㄩ儴 ;  ; 鏁版嵁鍖呯瓫閫夊櫒: ;      # 鍚嶇О      鍗忚        绔彛  ;      - --      --        --  ;      1 <empty> UDP     4705
+status_has_running=False
+etl_exists=True
+T_READY=2026-12-06T07:08:21.7182802+08:00

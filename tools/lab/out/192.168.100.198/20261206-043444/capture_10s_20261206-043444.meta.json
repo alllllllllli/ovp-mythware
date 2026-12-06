@@ -1,0 +1,14 @@
+{
+    "host":  "DESKTOP-KO84T6J",
+    "ports":  "4705,5512,4809",
+    "seconds":  10,
+    "start":  "2026-12-06T04:34:48.9328739+08:00",
+    "stop":  "2026-12-06T04:34:59.9200416+08:00",
+    "duration_ms":  10987,
+    "etl_bytes":  31821,
+    "pcap_bytes":  54900,
+    "pcap_sha256":  "f541bbfeb53702d5f574123a1e06e267c07dbdc713f6e669e7afb9e383ce584a",
+    "pcap_path":  "C:\\Users\\admin\\AppData\\Local\\Temp\\lab\\capture_20261206-043444.pcapng",
+    "preexisting_filters":  "鏁版嵁鍖呯瓫閫夊櫒: 鏃?",
+    "pktmon_version":  "10.0.19041.2193 (WinBuild.160101.0800)"
+}

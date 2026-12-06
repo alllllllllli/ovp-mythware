@@ -1,0 +1,27 @@
+# 厂商二进制：不再分发（属第三方商业软件），需要时从本机安装目录取
+/captures/TeacherMain.exe
+/captures/StudentMain.exe
+/captures/TeacherResEx.dll
+/captures/bin/
+
+# 构建产物
+/src/go/*.o
+/src/go/*.a
+*.obj
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+
+# 临时 / 运行期产物
+*.log
+*.etl
+/tmp/
+/scratch/

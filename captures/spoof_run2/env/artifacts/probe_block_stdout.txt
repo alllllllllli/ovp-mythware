@@ -1,0 +1,53 @@
+﻿[   0.04s] =========== BLOCK-RULE ISOLATION PROBE ===========
+[   2.43s] PRE profiles: Domain=True Private=True Public=True
+[   3.64s] dump lines=7976 -> C:\Users\admin\Documents\deepseek-harness\default-workspace\ovp-mythware\captures\spoof_r
+un2\env\artifacts\fw_rules_in_verbose.txt
+[   3.73s] parsed rule blocks=0
+[   3.73s] 
+[   3.74s] --- rules mentioning python ---
+[   3.75s] count=0
+[   3.75s] 
+[   3.76s] --- rules mentioning 4705 or 5512 ---
+[   3.76s] count=0
+[   3.77s] 
+[   3.77s] --- enabled inbound BLOCK rules (full) ---
+[  13.20s] 
+[  13.20s] powershell block rules found=2
+[  14.67s]   Name=TCP Query User{65607C7C-387B-44E8-A739-C05ACBCD4ADA}C:\windows\system32\windowspowershell\v1.0\powers
+hell.exe
+[  14.70s]   DisplayName=Windows PowerShell proto=TCP prof=Private, Public enabled=True
+[  16.09s]   Name=UDP Query User{3CD7CF49-4AB5-4D4F-A00A-D53392414605}C:\windows\system32\windowspowershell\v1.0\powers
+hell.exe
+[  16.09s]   DisplayName=Windows PowerShell proto=UDP prof=Private, Public enabled=True
+[  18.87s] 
+[  18.88s] --- D2: ALL profiles disabled, rx = powershell.exe ---
+[  19.44s]     profiles=Domain=False Private=False Public=False
+[  20.32s]     rx[D2_ps_alloff] ready=True pid=15232
+[  27.29s]     sender: SENT-UNICAST-5-FROM-165
+[  28.41s]     RESULT[D2] received=0
+[  28.42s]         {"kind":"rx-start","label":"ps-D2_ps_alloff","pid":15232,"program":"powershell.exe","port":4705,"bou
+nd":"0.0.0.0:4705","joined":false,"t":1796512381.587,"iso":"2026-12-06T07:13:01.616"}
+[  28.42s]         {"kind":"rx-end","label":"ps-D2_ps_alloff","count":0}
+[  28.91s]     window CLOSED duration=10s profiles=Domain=True Private=True Public=True
+[  28.91s] 
+[  28.92s] --- D3: all profiles ON, temporarily disable the powershell UDP BLOCK rule, rx = powershell.exe ---
+[  28.92s]     target rule Name=UDP Query User{3CD7CF49-4AB5-4D4F-A00A-D53392414605}C:\windows\system32\windowspowershe
+ll\v1.0\powershell.exe DisplayName=Windows PowerShell was Enabled=True
+[  33.30s]     now Enabled=False
+[  34.12s]     rx[D3_ps_blockoff] ready=True pid=8784
+[  39.35s]     sender: SENT-UNICAST-5-FROM-165
+[  42.23s]     RESULT[D3] received=0
+[  42.23s]         {"kind":"rx-start","label":"ps-D3_ps_blockoff","pid":8784,"program":"powershell.exe","port":4705,"bo
+und":"0.0.0.0:4705","joined":false,"t":1796512395.447,"iso":"2026-12-06T07:13:15.474"}
+[  42.24s]         {"kind":"rx-end","label":"ps-D3_ps_blockoff","count":0}
+[  46.92s]     RESTORED Enabled=True DisplayName=Windows PowerShell
+[  46.93s] 
+[  46.93s] --- FINAL ---
+[  46.98s] profiles=Domain=True Private=True Public=True
+[  48.48s] leftover ENVPROBE rules=0 (expect 0)
+[  49.97s] powershell UDP block rule Enabled=True (expect True)
+[  49.98s] 
+[  49.98s] D2_ps_allprofiles_off = 0
+[  49.98s] D3_ps_blockrule_off   = 0
+[  49.98s] total=50.0s
+COMPLETE

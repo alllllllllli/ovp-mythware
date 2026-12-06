@@ -1,0 +1,455 @@
+﻿=== ui dump 2026-12-05T22:58:15.1024050+08:00 pid=10176 session=1 ===
+type ok
+--- window 394236 ---
+h=394236 cid=0 class=#32770 text=[极域课堂管理系统软件V6.0 2016 豪华版] vis=False en=True rect=128,100,1152,660
+  menu:
+    NO MENU
+  children:
+    h=198302 cid=1027 class=Edit text=[] vis=False en=False rect=460,180,520,203
+    h=198304 cid=1065 class=Static text=[NOTIFYWINDOW] vis=False en=True rect=452,323,544,336
+    h=198312 cid=1118 class=Edit text=[] vis=False en=True rect=517,406,598,427
+    h=198314 cid=1235 class=RichEdit20A text=[] vis=False en=True rect=509,367,598,390
+    h=198318 cid=1236 class=RichEdit20A text=[] vis=False en=True rect=488,271,577,294
+    h=198320 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=133,130,1146,208
+    h=197652 cid=34170 class=Button text=[文件收集] vis=False en=True rect=1003,130,1067,208
+    h=132094 cid=32839 class=Button text=[文件分发] vis=False en=True rect=934,130,998,208
+    h=198548 cid=33347 class=Button text=[抢答竞赛] vis=False en=True rect=859,130,923,208
+    h=133014 cid=33762 class=Button text=[调查] vis=False en=True rect=811,130,854,208
+    h=133016 cid=33852 class=Button text=[考试] vis=False en=True rect=754,130,806,208
+    h=133018 cid=33357 class=Button text=[分组教学] vis=False en=True rect=679,130,743,208
+    h=133020 cid=33853 class=Button text=[讨论] vis=False en=True rect=617,130,674,208
+    h=132818 cid=32841 class=Button text=[远程命令] vis=False en=True rect=542,130,606,208
+    h=132820 cid=32781 class=Button text=[监控] vis=False en=True rect=489,130,537,208
+    h=132822 cid=33360 class=Button text=[共享白板] vis=False en=True rect=414,130,478,208
+    h=132824 cid=33366 class=Button text=[视频直播] vis=False en=True rect=345,130,409,208
+    h=132826 cid=32785 class=Button text=[网络影院] vis=False en=True rect=276,130,340,208
+    h=132828 cid=32783 class=Button text=[学生演示] vis=False en=True rect=207,130,271,208
+    h=132830 cid=32779 class=Button text=[屏幕广播] vis=False en=True rect=138,130,202,208
+    h=198326 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=133,212,1147,655
+    h=198316 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=133,212,851,655
+    h=198332 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,218,695,246
+    h=263196 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,218,695,246
+    h=198334 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,246,179,649
+    h=525298 cid=111 class=Button text=[] vis=False en=True rect=139,522,179,563
+    h=198284 cid=110 class=Button text=[] vis=False en=True rect=139,476,179,517
+    h=198322 cid=107 class=Button text=[] vis=False en=True rect=139,430,179,471
+    h=263168 cid=106 class=Button text=[] vis=False en=True rect=139,384,179,425
+    h=198350 cid=108 class=Button text=[] vis=False en=True rect=139,338,179,379
+    h=198338 cid=33395 class=Button text=[] vis=False en=True rect=139,292,179,333
+    h=198342 cid=104 class=Button text=[] vis=False en=True rect=139,246,179,287
+    h=198346 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=695,218,845,246
+    h=132026 cid=103 class=Button text=[] vis=False en=True rect=810,219,840,245
+    h=198294 cid=102 class=Button text=[] vis=False en=False rect=769,219,799,245
+    h=198300 cid=100 class=Button text=[] vis=False en=False rect=734,219,764,245
+    h=132088 cid=1 class=AfxWnd80u text=[ELC Monitor View] vis=False en=True rect=179,246,845,649
+    h=393242 cid=100 class=AfxWnd80u text=[] vis=False en=True rect=179,246,845,623
+    h=131290 cid=100 class=Edit text=[] vis=False en=True rect=179,246,179,246
+    h=525268 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=179,623,845,649
+    h=132746 cid=202 class=Button text=[放大] vis=False en=True rect=520,625,586,646
+    h=132736 cid=203 class=Button text=[缩小] vis=False en=True rect=449,625,515,646
+    h=132750 cid=201 class=Button text=[信息] vis=False en=True rect=365,625,438,646
+    h=132754 cid=200 class=Button text=[排序] vis=False en=True rect=287,625,360,646
+    h=198292 cid=32798 class=Button text=[锁定视图] vis=False en=True rect=184,625,276,646
+    h=132744 cid=2 class=AfxWnd80u text=[ELC Report View] vis=False en=True rect=139,218,139,218
+    h=132742 cid=100 class=SysListView32 text=[] vis=False en=True rect=139,218,139,218
+    h=132740 cid=0 class=SysHeader32 text=[] vis=False en=True rect=139,218,139,242
+    h=198048 cid=3 class=AfxWnd80u text=[ELC File Submitting View] vis=False en=True rect=139,218,139,218
+    h=197678 cid=100 class=SysListView32 text=[] vis=False en=True rect=139,218,139,218
+    h=132172 cid=0 class=SysHeader32 text=[] vis=False en=True rect=139,218,139,242
+    h=198052 cid=101 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132514 cid=102 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132650 cid=100 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132656 cid=101 class=Button text=[] vis=False en=True rect=139,218,139,218
+    h=132652 cid=65535 class=Static text=[文件提交请求(0 个学生):] vis=False en=True rect=139,218,139,218
+    h=132654 cid=102 class=SysListView32 text=[] vis=False en=True rect=139,218,139,218
+    h=132414 cid=0 class=SysHeader32 text=[] vis=False en=True rect=139,218,139,242
+    h=198094 cid=103 class=Button text=[接受] vis=False en=False rect=139,218,139,218
+    h=132694 cid=104 class=Button text=[全部接受] vis=False en=False rect=139,218,139,218
+    h=132728 cid=105 class=Button text=[拒绝] vis=False en=False rect=139,218,139,218
+    h=132726 cid=106 class=Button text=[全部拒绝] vis=False en=False rect=139,218,139,218
+    h=132724 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132716 cid=103 class=Button text=[] vis=False en=True rect=139,218,139,218
+    h=132696 cid=104 class=Button text=[设置提交的文件夹] vis=False en=True rect=139,218,139,218
+    h=132722 cid=33833 class=Button text=[打开已提交的文件] vis=False en=True rect=139,218,139,218
+    h=132720 cid=33832 class=Button text=[已禁用] vis=False en=True rect=139,218,139,218
+    h=132718 cid=33831 class=Button text=[已启用] vis=False en=True rect=139,218,139,218
+    h=132714 cid=10 class=AfxWnd80u text=[ELC Policy View] vis=False en=True rect=139,218,139,218
+    h=132712 cid=6 class=AfxWnd80u text=[ELC WebSite Control View] vis=False en=True rect=139,218,139,218
+    h=132710 cid=100 class=SysListView32 text=[] vis=False en=True rect=139,218,139,218
+    h=132708 cid=0 class=SysHeader32 text=[] vis=False en=True rect=139,218,139,242
+    h=198240 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132692 cid=61463 class=Button text=[] vis=False en=True rect=139,218,139,218
+    h=132670 cid=61462 class=Button text=[高级] vis=False en=True rect=139,218,139,218
+    h=132672 cid=61455 class=Button text=[黑名单] vis=False en=True rect=139,218,139,218
+    h=132668 cid=61454 class=Button text=[白名单] vis=False en=True rect=139,218,139,218
+    h=132698 cid=61452 class=Button text=[全部开放] vis=False en=True rect=139,218,139,218
+    h=132700 cid=121 class=Button text=[导出] vis=False en=True rect=139,218,139,218
+    h=132702 cid=120 class=Button text=[导入] vis=False en=True rect=139,218,139,218
+    h=132586 cid=100 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132662 cid=101 class=SysListView32 text=[] vis=False en=True rect=139,218,139,218
+    h=132596 cid=0 class=SysHeader32 text=[] vis=False en=True rect=139,218,139,242
+    h=132598 cid=5 class=AfxWnd80u text=[ELC Application Control View] vis=False en=True rect=139,218,139,218
+    h=132604 cid=100 class=SysListView32 text=[] vis=False en=True rect=139,218,139,218
+    h=132610 cid=0 class=SysHeader32 text=[] vis=False en=True rect=139,218,139,242
+    h=198158 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132568 cid=61461 class=Button text=[] vis=False en=True rect=139,218,139,218
+    h=132560 cid=61460 class=Button text=[高级] vis=False en=True rect=139,218,139,218
+    h=132590 cid=61451 class=Button text=[黑名单] vis=False en=True rect=139,218,139,218
+    h=132592 cid=61450 class=Button text=[白名单] vis=False en=True rect=139,218,139,218
+    h=132594 cid=61449 class=Button text=[全部开放] vis=False en=True rect=139,218,139,218
+    h=132588 cid=121 class=Button text=[导出] vis=False en=True rect=139,218,139,218
+    h=132628 cid=120 class=Button text=[导入] vis=False en=True rect=139,218,139,218
+    h=132566 cid=100 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132564 cid=101 class=SysListView32 text=[] vis=False en=True rect=139,218,139,218
+    h=132562 cid=0 class=SysHeader32 text=[] vis=False en=True rect=139,218,139,242
+    h=132552 cid=7 class=AfxWnd80u text=[ELC File Submitting View] vis=False en=True rect=139,218,139,218
+    h=132556 cid=100 class=SysListView32 text=[] vis=False en=True rect=139,218,139,218
+    h=132554 cid=0 class=SysHeader32 text=[] vis=False en=True rect=139,218,139,242
+    h=198086 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132530 cid=61448 class=Button text=[完全阻止] vis=False en=True rect=139,218,139,218
+    h=132532 cid=61447 class=Button text=[禁止执行] vis=False en=True rect=139,218,139,218
+    h=132526 cid=61446 class=Button text=[只读] vis=False en=True rect=139,218,139,218
+    h=132548 cid=61445 class=Button text=[全部开放] vis=False en=True rect=139,218,139,218
+    h=132528 cid=8 class=AfxWnd80u text=[ELC File Submitting View] vis=False en=True rect=139,218,139,218
+    h=132448 cid=100 class=SysListView32 text=[] vis=False en=True rect=139,218,139,218
+    h=132520 cid=0 class=SysHeader32 text=[] vis=False en=True rect=139,218,139,242
+    h=197998 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132480 cid=61601 class=Button text=[完全阻止] vis=False en=True rect=139,218,139,218
+    h=132474 cid=61600 class=Button text=[禁止执行] vis=False en=True rect=139,218,139,218
+    h=132468 cid=61599 class=Button text=[只读] vis=False en=True rect=139,218,139,218
+    h=132460 cid=61598 class=Button text=[全部开放] vis=False en=True rect=139,218,139,218
+    h=262364 cid=9 class=AfxWnd80u text=[ELC File Submitting View] vis=False en=True rect=139,218,139,218
+    h=132490 cid=100 class=SysListView32 text=[] vis=False en=True rect=139,218,139,218
+    h=132450 cid=0 class=SysHeader32 text=[] vis=False en=True rect=139,218,139,242
+    h=197990 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132446 cid=61603 class=Button text=[完全阻止] vis=False en=True rect=139,218,139,218
+    h=132452 cid=61602 class=Button text=[全部开放] vis=False en=True rect=139,218,139,218
+    h=132420 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,192,139,218
+    h=132422 cid=5 class=Button text=[打印限制] vis=False en=True rect=139,192,139,192
+    h=263500 cid=4 class=Button text=[光驱限制] vis=False en=True rect=139,192,139,192
+    h=132432 cid=3 class=Button text=[U 盘限制] vis=False en=True rect=139,192,139,192
+    h=132434 cid=2 class=Button text=[应用程序策略] vis=False en=True rect=139,192,139,192
+    h=132436 cid=1 class=Button text=[网页限制] vis=False en=True rect=139,192,139,192
+    h=132424 cid=11 class=AfxWnd80u text=[ELC Answer sheet View] vis=False en=True rect=139,218,139,218
+    h=132410 cid=103 class=SysListView32 text=[] vis=False en=True rect=139,218,139,218
+    h=132344 cid=0 class=SysHeader32 text=[] vis=False en=True rect=139,218,139,242
+    h=197938 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,190,139,218
+    h=132254 cid=100 class=Button text=[开始考试] vis=False en=True rect=139,190,139,190
+    h=132252 cid=113 class=Button text=[新的考试] vis=False en=True rect=139,190,139,190
+    h=132372 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,190,139,218
+    h=132220 cid=118 class=Button text=[清除所有] vis=False en=False rect=139,190,139,190
+    h=132348 cid=117 class=Button text=[删除] vis=False en=False rect=139,190,139,190
+    h=132346 cid=109 class=Button text=[答题卡] vis=False en=True rect=139,190,139,190
+    h=197888 cid=102 class=Button text=[试卷] vis=False en=True rect=139,190,139,190
+    h=132354 cid=101 class=Button text=[学生列表] vis=False en=True rect=139,190,139,190
+    h=132370 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=149,190,249,218
+    h=132356 cid=108 class=Button text=[00:00:00] vis=False en=True rect=175,193,244,214
+    h=132332 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132318 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=197862 cid=104 class=AfxWnd80u text=[NJTD-QuizStatisticView] vis=False en=True rect=139,218,139,218
+    h=132320 cid=100 class=NJTD-PaperWnd text=[NJTD--CPaperStatisticView] vis=False en=True rect=139,218,139,218
+    h=132322 cid=10000 class=AfxWnd80u text=[NJTD-ToolBar] vis=False en=True rect=139,218,139,218
+    h=132302 cid=3 class=Button text=[] vis=False en=True rect=139,218,139,218
+    h=197844 cid=2 class=Button text=[] vis=False en=True rect=139,218,139,218
+    h=132300 cid=1 class=Button text=[] vis=False en=True rect=139,218,139,218
+    h=132304 cid=100 class=AfxWnd80u text=[NJTD--CAnswerSheetStatisticView] vis=False en=True rect=139,218,139,218
+    h=132282 cid=100 class=AfxFrameOrView80u text=[NJTD--CAnswerSheetQuestionStatisticView] vis=False en=True rect=139,218,139,218
+    h=197826 cid=101 class=AfxWnd80u text=[NJTD--CAnswerSheetStudentAnswerView] vis=False en=True rect=139,218,139,218
+    h=132284 cid=102 class=AfxFrameOrView80u text=[] vis=False en=True rect=139,218,139,218
+    h=132286 cid=100 class=AfxWnd80u text=[NJTD--CListCtrlEx] vis=False en=True rect=139,218,139,218
+    h=132250 cid=101 class=NJTD-CListBody text=[] vis=False en=True rect=139,218,139,218
+    h=132276 cid=100 class=SysHeader32 text=[] vis=False en=True rect=139,218,139,218
+    h=132278 cid=110 class=SysListView32 text=[] vis=False en=True rect=139,218,139,218
+    h=132274 cid=0 class=SysHeader32 text=[] vis=False en=True rect=139,218,139,218
+    h=132222 cid=12 class=AfxWnd80u text=[ELC Whiteboard View] vis=False en=True rect=139,218,139,218
+    h=132470 cid=65535 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132472 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,192,139,218
+    h=132486 cid=3318 class=Button text=[配置] vis=False en=True rect=139,192,139,192
+    h=132484 cid=3317 class=Button text=[创建分组] vis=False en=True rect=139,192,139,192
+    h=132482 cid=3314 class=Button text=[下一轮 - %d] vis=False en=True rect=139,192,139,192
+    h=132478 cid=1111 class=Button text=[停止] vis=False en=True rect=139,192,139,192
+    h=132476 cid=3313 class=Button text=[提问] vis=False en=True rect=139,192,139,192
+    h=132488 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132502 cid=1113 class=Button text=[取消] vis=False en=True rect=139,218,139,218
+    h=132492 cid=1112 class=Button text=[应用] vis=False en=True rect=139,218,139,218
+    h=132504 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,192,139,218
+    h=132508 cid=3316 class=Button text=[错误] vis=False en=True rect=139,192,139,192
+    h=132506 cid=3315 class=Button text=[正确] vis=False en=True rect=139,192,139,192
+    h=132518 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132522 cid=1099 class=Button text=[应用] vis=False en=True rect=139,218,139,218
+    h=132606 cid=-1 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132608 cid=1088 class=Button text=[] vis=False en=True rect=139,218,139,218
+    h=132612 cid=0 class=Button text=[根据组数] vis=False en=True rect=139,218,139,218
+    h=132614 cid=0 class=Edit text=[] vis=False en=True rect=139,218,139,218
+    h=132618 cid=-1 class=msctls_updown32 text=[] vis=False en=True rect=139,218,156,234
+    h=132620 cid=1 class=Button text=[根据人数] vis=False en=True rect=139,218,139,218
+    h=132624 cid=0 class=Edit text=[] vis=False en=True rect=139,218,139,218
+    h=132626 cid=-1 class=msctls_updown32 text=[] vis=False en=True rect=139,218,156,234
+    h=132630 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132640 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132642 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132644 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132648 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132658 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132244 cid=13 class=AfxWnd80u text=[ELC Whiteboard View] vis=False en=True rect=139,218,139,218
+    h=132246 cid=0 class=Afx:01E90000:b text=[共享白板] vis=False en=True rect=139,218,139,218
+    h=132242 cid=1000 class=AfxWnd80u text=[WhiteBoardMainView] vis=False en=True rect=139,218,139,218
+    h=197766 cid=0 class=AfxWnd80u text=[WhiteBoardNormalView] vis=False en=True rect=139,218,139,218
+    h=132224 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132226 cid=100 class=SysListView32 text=[] vis=False en=True rect=139,218,139,218
+    h=197712 cid=0 class=SysHeader32 text=[] vis=False en=True rect=139,218,139,218
+    h=263258 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132204 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132202 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132196 cid=201 class=Button text=[个人绘制] vis=False en=True rect=139,218,139,218
+    h=132194 cid=200 class=Button text=[协作] vis=False en=False rect=139,218,139,218
+    h=197736 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132190 cid=203 class=Button text=[导出] vis=False en=False rect=139,218,139,218
+    h=132188 cid=202 class=Button text=[导入] vis=False en=True rect=139,218,139,218
+    h=197720 cid=100 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132178 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132180 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132164 cid=1001 class=Edit text=[] vis=False en=True rect=139,218,139,218
+    h=132166 cid=1002 class=Button text=[] vis=False en=False rect=139,218,139,218
+    h=132168 cid=1003 class=Button text=[] vis=False en=False rect=139,218,139,218
+    h=197596 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132152 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132732 cid=110 class=Button text=[] vis=False en=True rect=139,218,139,218
+    h=132762 cid=121 class=Button text=[] vis=False en=True rect=139,218,139,218
+    h=132774 cid=118 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132794 cid=117 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=197672 cid=118 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=197662 cid=120 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=197648 cid=119 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=197646 cid=102 class=Button text=[新建] vis=False en=True rect=139,218,139,218
+    h=132150 cid=101 class=Button text=[共享] vis=False en=True rect=139,218,139,218
+    h=459648 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132690 cid=110 class=Button text=[] vis=False en=True rect=139,218,139,218
+    h=132730 cid=111 class=Button text=[] vis=False en=True rect=139,218,139,218
+    h=132632 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132584 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132582 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132580 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132572 cid=101 class=Button text=[删除] vis=False en=False rect=139,218,139,218
+    h=132574 cid=100 class=Button text=[文档已导入.] vis=False en=True rect=139,218,139,218
+    h=132578 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132540 cid=104 class=Button text=[] vis=False en=True rect=139,218,139,218
+    h=132542 cid=105 class=Button text=[] vis=False en=True rect=139,218,139,218
+    h=132544 cid=106 class=Button text=[] vis=False en=True rect=139,218,139,218
+    h=132546 cid=103 class=Button text=[取消] vis=False en=True rect=139,218,139,218
+    h=132570 cid=102 class=Button text=[应用] vis=False en=True rect=139,218,139,218
+    h=132576 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132538 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132536 cid=100 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132534 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132500 cid=100 class=Button text=[取消] vis=False en=True rect=139,218,139,218
+    h=132498 cid=0 class=msctls_progress32 text=[] vis=False en=True rect=139,218,139,218
+    h=132496 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132494 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132466 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132464 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132444 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132850 cid=106 class=Button text=[] vis=False en=True rect=139,218,139,218
+    h=197962 cid=103 class=Button text=[] vis=False en=True rect=139,218,139,218
+    h=132438 cid=102 class=Button text=[] vis=False en=True rect=139,218,139,218
+    h=132440 cid=100 class=Button text=[停止] vis=False en=True rect=139,218,139,218
+    h=132442 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132902 cid=106 class=Button text=[] vis=False en=True rect=139,218,139,218
+    h=132900 cid=103 class=Button text=[] vis=False en=True rect=139,218,139,218
+    h=132898 cid=102 class=Button text=[] vis=False en=True rect=139,218,139,218
+    h=132908 cid=104 class=Button text=[返回] vis=False en=True rect=139,218,139,218
+    h=132904 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132906 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132878 cid=1001 class=Edit text=[] vis=False en=True rect=139,218,139,218
+    h=132880 cid=1002 class=Button text=[] vis=False en=False rect=139,218,139,218
+    h=132882 cid=1003 class=Button text=[] vis=False en=True rect=139,218,139,218
+    h=132884 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132886 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132874 cid=110 class=Button text=[] vis=False en=True rect=139,218,139,218
+    h=132872 cid=121 class=Button text=[] vis=False en=True rect=139,218,139,218
+    h=132862 cid=118 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132856 cid=117 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132868 cid=118 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132876 cid=120 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132892 cid=119 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132890 cid=112 class=Button text=[停止] vis=False en=True rect=139,218,139,218
+    h=132888 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132358 cid=110 class=Button text=[] vis=False en=True rect=139,218,139,218
+    h=197940 cid=111 class=Button text=[] vis=False en=True rect=139,218,139,218
+    h=132390 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132398 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132338 cid=100 class=Static text=[] vis=False en=True rect=139,218,202,281
+    h=132396 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132384 cid=13 class=Button text=[] vis=False en=True rect=139,218,139,218
+    h=132378 cid=12 class=Button text=[] vis=False en=True rect=139,218,139,218
+    h=132376 cid=14 class=Button text=[演示] vis=False en=True rect=139,218,139,218
+    h=132388 cid=10 class=Button text=[返回] vis=False en=True rect=139,218,139,218
+    h=132392 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132340 cid=13 class=Button text=[] vis=False en=True rect=139,218,139,218
+    h=132342 cid=12 class=Button text=[] vis=False en=True rect=139,218,139,218
+    h=132380 cid=11 class=Button text=[注释] vis=False en=True rect=139,218,139,218
+    h=132382 cid=10 class=Button text=[返回] vis=False en=True rect=139,218,139,218
+    h=132336 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132334 cid=0 class=#32770 text=[] vis=False en=True rect=139,218,723,407
+    h=132330 cid=2011 class=Edit text=[] vis=False en=True rect=471,254,514,277
+    h=132328 cid=2013 class=msctls_updown32 text=[] vis=False en=True rect=512,254,530,277
+    h=197860 cid=2012 class=Edit text=[] vis=False en=True rect=471,283,514,306
+    h=132316 cid=2014 class=msctls_updown32 text=[] vis=False en=True rect=512,283,530,306
+    h=132314 cid=2002 class=Static text=[IDS_WHITEBOARD_SET_GROUP_METHODS:] vis=False en=True rect=150,233,374,249
+    h=132312 cid=2003 class=Button text=[IDS_WHITEBOARD_SET_GROUP_NUM:] vis=False en=True rect=180,260,395,276
+    h=132310 cid=2004 class=Button text=[IDS_WHITEBOARD_SET_GROUP_MEMBER_NUM:] vis=False en=True rect=180,290,432,306
+    h=197842 cid=2005 class=Button text=[IDS_WHITEBOARD_SET_GROUP_MANUAL:] vis=False en=True rect=180,319,413,335
+    h=132298 cid=2006 class=Button text=[IDS_WHITEBOARD_USE_FIXED_GROUP:] vis=False en=True rect=180,348,395,364
+    h=132296 cid=2007 class=Button text=[IDS_WHITEBOARD_USE_LAST_GROUP:] vis=False en=True rect=180,377,395,393
+    h=132294 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132292 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=197824 cid=1088 class=Button text=[] vis=False en=True rect=139,218,139,218
+    h=197816 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132272 cid=100 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132270 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=139,218,139,218
+    h=132266 cid=102 class=Button text=[取消] vis=False en=True rect=139,218,139,218
+    h=132268 cid=101 class=Button text=[应用] vis=False en=True rect=139,218,139,218
+    h=132264 cid=100 class=AfxWnd80u text=[] vis=False en=True rect=857,212,1147,655
+    h=132262 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=863,218,1141,302
+    h=197792 cid=34167 class=Button text=[黑屏安静] vis=False en=True rect=868,223,1002,260
+    h=197784 cid=34169 class=Button text=[取消黑屏安静] vis=False en=True rect=1003,223,1136,260
+    h=132240 cid=33732 class=Button text=[自动连接] vis=False en=False rect=868,261,1002,297
+    h=132238 cid=32795 class=Button text=[管理班级] vis=False en=True rect=1003,261,1136,297
+    h=132236 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=863,306,1141,515
+    h=263162 cid=100 class=AfxWnd80u text=[] vis=False en=True rect=868,311,1136,339
+    h=132234 cid=101 class=RichEdit20W text=[] vis=False en=True rect=868,340,1136,474
+    h=132232 cid=102 class=RichEdit20W text=[] vis=False en=True rect=868,311,868,311
+    h=197764 cid=61524 class=AfxWnd80u text=[] vis=False en=True rect=868,340,1136,410
+    h=132218 cid=61525 class=AfxWnd80u text=[] vis=False en=True rect=868,339,1136,361
+    h=132216 cid=61526 class=Button text=[返回] vis=False en=True rect=873,340,919,359
+    h=132214 cid=61527 class=AfxWnd80u text=[] vis=False en=True rect=868,361,1136,410
+    h=132212 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=868,411,1136,441
+    h=197718 cid=112 class=Button text=[] vis=False en=True rect=1131,424,1131,428
+    h=132210 cid=113 class=ComboBox text=[] vis=False en=True rect=939,414,1131,437
+    h=132192 cid=111 class=Button text=[发送到:] vis=False en=True rect=873,415,939,436
+    h=197706 cid=103 class=Edit text=[] vis=False en=True rect=868,442,1136,474
+    h=132162 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=868,475,1136,510
+    h=198594 cid=32784 class=Button text=[阻止] vis=False en=True rect=1055,476,1131,509
+    h=132160 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=863,519,1141,649
+    h=132158 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=868,524,1136,570
+    h=132154 cid=1 class=AfxWnd80u text=[] vis=False en=True rect=916,536,1131,558
+    h=132156 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=868,570,1136,616
+    h=197684 cid=3 class=AfxWnd80u text=[] vis=False en=True rect=916,582,1131,604
+    h=197680 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=868,620,1136,644
+    h=197668 cid=101 class=Button text=[] vis=False en=True rect=1076,621,1131,642
+    h=197634 cid=100 class=Button text=[] vis=False en=True rect=902,621,955,642
+    h=197666 cid=101 class=AfxWnd80u text=[] vis=False en=True rect=851,212,857,655
+    h=197636 cid=0 class=Button text=[] vis=False en=True rect=937,108,973,129
+    h=197644 cid=0 class=Button text=[] vis=False en=True rect=973,108,1002,129
+    h=197640 cid=0 class=Button text=[] vis=False en=True rect=1002,108,1038,129
+    h=132842 cid=0 class=Button text=[] vis=False en=True rect=1045,108,1081,129
+    h=132838 cid=0 class=Button text=[] vis=False en=True rect=1081,108,1110,129
+    h=132834 cid=0 class=Button text=[] vis=False en=True rect=1110,108,1146,129
+--- window 132916 ---
+h=132916 cid=0 class=Afx:00400000:b text=[] vis=True en=True rect=364,-62,881,48
+  menu:
+    NO MENU
+  children:
+--- window 132914 ---
+h=132914 cid=0 class=Afx:00400000:b text=[] vis=False en=True rect=383,-62,897,48
+  menu:
+    NO MENU
+  children:
+--- window 132912 ---
+h=132912 cid=0 class=Afx:00400000:b text=[] vis=False en=True rect=0,-62,352,48
+  menu:
+    NO MENU
+  children:
+--- window 132360 ---
+h=132360 cid=0 class=Afx:01E90000:20b:00050791:00000000:00000000 text=[Capture Wnd] vis=False en=True rect=0,0,1280,800
+  menu:
+    NO MENU
+  children:
+    h=132408 cid=0 class=AfxWnd80u text=[] vis=False en=True rect=0,0,155,26
+    h=197886 cid=101 class=Button text=[取消] vis=False en=True rect=80,1,150,25
+    h=132406 cid=100 class=Button text=[确定] vis=False en=True rect=5,1,75,25
+--- fresh top-level of pid 11232 ---
+  h=132916 class=Afx:00400000:b text=[] vis=True rect=364,-62,881,48
+  h=132914 class=Afx:00400000:b text=[] vis=False rect=383,-62,897,48
+  h=132912 class=Afx:00400000:b text=[] vis=False rect=0,-62,352,48
+  h=524910 class=Afx:01B10000:3 text=[Clock] vis=False rect=-19,34,123,176
+  h=132360 class=Afx:01E90000:20b:00050791:00000000:00000000 text=[Capture Wnd] vis=False rect=0,0,1280,800
+  h=132680 class=Afx:01E90000:20b:00050791:00000000:00000000 text=[Capture Wnd] vis=False rect=0,0,1280,800
+  h=197744 class=tooltips_class32 text=[] vis=False rect=0,0,0,0
+  h=263330 class=tooltips_class32 text=[] vis=False rect=0,0,0,0
+  h=197936 class=tooltips_class32 text=[] vis=False rect=0,0,0,0
+  h=197992 class=tooltips_class32 text=[] vis=False rect=0,0,0,0
+  h=197994 class=tooltips_class32 text=[] vis=False rect=0,0,0,0
+  h=198060 class=tooltips_class32 text=[] vis=False rect=0,0,0,0
+  h=197954 class=tooltips_class32 text=[] vis=False rect=0,0,0,0
+  h=198152 class=tooltips_class32 text=[] vis=False rect=0,0,0,0
+  h=198136 class=tooltips_class32 text=[] vis=False rect=0,0,0,0
+  h=198242 class=tooltips_class32 text=[] vis=False rect=0,0,0,0
+  h=197952 class=tooltips_class32 text=[] vis=False rect=0,0,0,0
+  h=197710 class=tooltips_class32 text=[] vis=False rect=0,0,0,0
+  h=263194 class=tooltips_class32 text=[] vis=False rect=0,0,0,0
+  h=131418 class=tooltips_class32 text=[] vis=False rect=359,283,614,322
+  h=132844 class=tooltips_class32 text=[] vis=False rect=1005,137,1042,159
+  h=132836 class=tooltips_class32 text=[] vis=False rect=1016,104,1094,126
+  h=328692 class=tooltips_class32 text=[] vis=False rect=1076,239,1113,261
+  h=198572 class=#32770 text=[等待连接列表] vis=False rect=369,146,912,615
+  h=198538 class=#32770 text=[请求帮助] vis=False rect=396,188,884,573
+  h=198460 class=tooltips_class32 text=[] vis=False rect=0,0,0,0
+  h=132926 class=tooltips_class32 text=[] vis=False rect=0,0,0,0
+  h=132944 class=tooltips_class32 text=[] vis=False rect=0,0,0,0
+  h=132946 class=tooltips_class32 text=[] vis=False rect=0,0,0,0
+  h=132660 class=#32770 text=[学生端属性] vis=False rect=450,196,831,604
+  h=132430 class=#32770 text=[] vis=False rect=343,159,937,601
+  h=197650 class=#32770 text=[] vis=False rect=343,159,937,601
+  h=132832 class=tooltips_class32 text=[] vis=False rect=0,0,0,0
+  h=132840 class=tooltips_class32 text=[] vis=False rect=0,0,0,0
+  h=197642 class=tooltips_class32 text=[] vis=False rect=0,0,0,0
+  h=197638 class=tooltips_class32 text=[] vis=False rect=0,0,0,0
+  h=132260 class=tooltips_class32 text=[] vis=False rect=0,0,0,0
+  h=132394 class=tooltips_class32 text=[] vis=False rect=0,0,0,0
+  h=132386 class=tooltips_class32 text=[] vis=False rect=0,0,0,0
+  h=132374 class=Afx:01E90000:23:00010003:00000000:00000000 text=[] vis=False rect=0,0,0,0
+  h=132362 class=Afx:01E90000:23:00010003:00000000:00000000 text=[] vis=False rect=0,0,326,300
+  h=132366 class=Afx:01E90000:23:00010003:00000000:00000000 text=[] vis=False rect=0,0,325,365
+  h=132368 class=Afx:01E90000:23:00010003:00000000:00000000 text=[鸟瞰图] vis=False rect=0,0,300,150
+  h=132870 class=Afx:01E90000:20b:00010003:00000000:00000000 text=[] vis=False rect=0,0,326,300
+  h=132860 class=tooltips_class32 text=[] vis=False rect=0,0,0,0
+  h=132858 class=Afx:01E90000:3:00010003:00000000:00000000 text=[] vis=False rect=0,0,128,200
+  h=132854 class=tooltips_class32 text=[] vis=False rect=0,0,0,0
+  h=132852 class=Afx:01E90000:3:00010003:00000000:00000000 text=[] vis=False rect=0,0,204,194
+  h=132866 class=tooltips_class32 text=[] vis=False rect=0,0,0,0
+  h=132864 class=Afx:01E90000:3:00010003:00000000:00000000 text=[] vis=False rect=0,0,335,62
+  h=132896 class=tooltips_class32 text=[] vis=False rect=0,0,0,0
+  h=132894 class=Afx:01E90000:3:00010003:00000000:00000000 text=[] vis=False rect=0,0,336,62
+  h=132602 class=tooltips_class32 text=[] vis=False rect=0,0,0,0
+  h=132634 class=tooltips_class32 text=[] vis=False rect=0,0,0,0
+  h=132636 class=Afx:01E90000:23:00010003:00000000:00000000 text=[] vis=False rect=0,0,0,0
+  h=132682 class=Afx:01E90000:23:00010003:00000000:00000000 text=[] vis=False rect=0,0,326,300
+  h=132686 class=Afx:01E90000:23:00010003:00000000:00000000 text=[] vis=False rect=0,0,325,365
+  h=132688 class=Afx:01E90000:23:00010003:00000000:00000000 text=[鸟瞰图] vis=False rect=0,0,300,150
+  h=132772 class=Afx:01E90000:20b:00010003:00000000:00000000 text=[] vis=False rect=0,0,326,300
+  h=198598 class=tooltips_class32 text=[] vis=False rect=0,0,0,0
+  h=132792 class=Afx:01E90000:3:00010003:00000000:00000000 text=[] vis=False rect=0,0,128,200
+  h=197674 class=tooltips_class32 text=[] vis=False rect=0,0,0,0
+  h=197676 class=Afx:01E90000:3:00010003:00000000:00000000 text=[] vis=False rect=0,0,204,194
+  h=197670 class=tooltips_class32 text=[] vis=False rect=0,0,0,0
+  h=197664 class=Afx:01E90000:3:00010003:00000000:00000000 text=[] vis=False rect=0,0,335,62
+  h=197656 class=tooltips_class32 text=[] vis=False rect=0,0,0,0
+  h=197654 class=Afx:01E90000:3:00010003:00000000:00000000 text=[] vis=False rect=0,0,336,62
+  h=132206 class=tooltips_class32 text=[] vis=False rect=0,0,0,0
+  h=328424 class=tooltips_class32 text=[] vis=False rect=0,0,0,0
+  h=198270 class=tooltips_class32 text=[] vis=False rect=0,0,0,0
+  h=394236 class=#32770 text=[极域课堂管理系统软件V6.0 2016 豪华版] vis=False rect=128,100,1152,660
+  h=198564 class=tooltips_class32 text=[] vis=False rect=0,0,0,0
+  h=198528 class=tooltips_class32 text=[] vis=False rect=0,0,0,0
+  h=132920 class=ATL:006E8620 text=[AudioMixerControl] vis=False rect=52,52,1012,601
+  h=198454 class=ATL:006E8620 text=[AudioMixerControl] vis=False rect=26,26,986,575
+  h=198470 class=tooltips_class32 text=[] vis=False rect=0,0,0,0
+  h=198488 class=tooltips_class32 text=[] vis=False rect=0,0,0,0
+  h=198340 class=tooltips_class32 text=[] vis=False rect=0,0,0,0
+  h=197734 class=ComboLBox text=[] vis=False rect=0,23,192,40
+  h=132146 class=GDI+ Hook Window Class text=[GDI+ Window (TeacherMain.exe)] vis=False rect=0,0,1,1
+  h=132510 class=MSCTFIME UI text=[MSCTFIME UI] vis=False rect=0,0,0,0
+  h=198306 class=IME text=[Default IME] vis=False rect=0,0,0,0
+  h=394224 class=IME text=[Default IME] vis=False rect=0,0,0,0
+=== done ===

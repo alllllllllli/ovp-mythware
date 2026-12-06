@@ -1,0 +1,14 @@
+{
+    "host":  "DESKTOP-KO84T6J",
+    "ports":  "4705,5512,4809",
+    "seconds":  45,
+    "start":  "2026-12-06T05:22:09.6790545+08:00",
+    "stop":  "2026-12-06T05:22:55.8292914+08:00",
+    "duration_ms":  46150,
+    "etl_bytes":  53473,
+    "pcap_bytes":  190020,
+    "pcap_sha256":  "fcd73d57aba97175282739385dcd64b3fda7517bf2be71c1d7d05e74a0874b96",
+    "pcap_path":  "C:\\Users\\admin\\AppData\\Local\\Temp\\lab\\capture_20261206-052204.pcapng",
+    "preexisting_filters":  "数据包筛选器: 无",
+    "pktmon_version":  "10.0.19041.2193 (WinBuild.160101.0800)"
+}

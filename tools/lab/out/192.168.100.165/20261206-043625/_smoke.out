@@ -1,0 +1,7 @@
+smoke host=DESKTOP-69B5N6N echo=alpha-beta sleep=250
+logdir=C:\Users\admin\AppData\Local\Temp\lab\run\20261206-043625\logs
+wrote C:\Users\admin\AppData\Local\Temp\lab\run\20261206-043625\logs\smoke.log
+done alpha-beta
+
+<<ERRORS>>
+this-is-an-intentional-stderr-line

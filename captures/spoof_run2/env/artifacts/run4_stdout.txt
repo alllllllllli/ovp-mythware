@@ -1,0 +1,45 @@
+﻿[   0.03s] =========== RUN4: MINIMAL WINDOW = disable only the powershell BLOCK rules ===========
+[   2.01s] PRE profiles: Domain=True Private=True Public=True
+[  10.73s] powershell inbound block rules: 2
+[  12.03s]     Name=TCP Query User{65607C7C-387B-44E8-A739-C05ACBCD4ADA}C:\windows\system32\windowspowershell\v1.0\powe
+rshell.exe
+[  12.05s]       proto=TCP prof=Private, Public display=Windows PowerShell
+[  13.36s]     Name=UDP Query User{3CD7CF49-4AB5-4D4F-A00A-D53392414605}C:\windows\system32\windowspowershell\v1.0\powe
+rshell.exe
+[  13.36s]       proto=UDP prof=Private, Public display=Windows PowerShell
+[  13.43s] 
+[  13.43s] --- STEP 1: all profiles ON, disable ONLY those block rules, powershell rx 4705 ---
+[  19.43s]     window opened at 07:17:00.506; profiles=Domain=True Private=True Public=True
+[  23.49s]     block rules now Enabled: False,False
+[  24.40s]     rx[R4_1_ps_blockoff] ps ready=True pid=19852
+[  33.08s]     sender: SENT-UNICAST-5-FROM-165
+[  33.37s]     RESULT[R4_1] received=0
+[  33.38s]         {"kind":"rx-start","label":"ps-R4_1_ps_blockoff","pid":19852,"program":"powershell.exe","port":4705,
+"bound":"0.0.0.0:4705","joined":false,"exclusive":true,"recvTimeoutMs":400,"t":1796512631.26,"iso":"2026-12-06T07:17:11
+.283"}
+[  33.38s]         {"kind":"rx-end","label":"ps-R4_1_ps_blockoff","count":0}
+[  39.11s]     window CLOSED at 07:17:26.170; duration=25.67s
+[  42.32s]     block rules restored Enabled: True,True
+[  42.32s] 
+[  42.33s] --- STEP 2: control - python rx 4705, all rules untouched, firewall ON ---
+[  49.01s]     rx[R4_2_py_control] py ready=False pid=17464
+[  54.32s]     sender: SENT-UNICAST-5-FROM-165
+[  54.54s]     RESULT[R4_2] received=-1
+[  54.54s] 
+[  54.55s] --- STEP 3: re-confirm powershell rx with block rules back ON ---
+[  61.24s]     rx[R4_3_ps_restored] ps ready=False pid=3608
+[  66.38s]     sender: SENT-UNICAST-5-FROM-165
+[  66.59s]     RESULT[R4_3] received=-1
+[  66.69s] 
+[  66.69s] --- FINALLY ---
+[  75.79s] block rules Enabled: True,True (want True,True)
+[  75.82s] profiles=Domain=True Private=True Public=True
+[  77.67s] leftover ENVPROBE rules=0
+[  77.67s] 
+[  77.67s] =========== SUMMARY ===========
+[  77.69s]   1_powershell_block_rules_off         = 0
+[  77.69s]   2_python_control                     = -1
+[  77.70s]   3_powershell_after_restore           = -1
+[  77.70s]   window_seconds = 25.67
+[  77.70s] total=77.7s
+COMPLETE

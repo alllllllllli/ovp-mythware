@@ -1,0 +1,7 @@
+scp.exe : scp: C:/Users/admin/AppData/Local/Temp/dsh-drain-20261206-071639/watchdog.log: No such file or directory
+ËùÔÚÎ»ÖÃ C:\Users\admin\Documents\deepseek-harness\default-workspace\ovp-mythware\src\channel_drain.ps1:807 ×Ö·û: 12
++     $out = & scp -O -i $SshKey -o BatchMode=yes -o StrictHostKeyCheck ...
++            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (scp: C:/Users/a...le or directory:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

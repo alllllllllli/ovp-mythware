@@ -1,0 +1,34 @@
+[local] 编排模式：deploy -> run on 192.168.100.165 -> fetch into C:\Users\admin\Documents\deepseek-harness\default-workspace\ovp-mythware\captures\spoof_run2\drain\runs\runB_22s_probe
+[remote] mkdir C:\Users\admin\AppData\Local\Temp\dsh-drain-20261206-071124 -> exit=0 MKDIR_OK
+[remote] deploy script -> exit=0 
+[remote] 运行（远端输出落 run.out.txt，随后取回）
+[remote] exit=0 EXIT=1
+[remote] fetch run.out.txt -> exit=0 
+
+==== 目标机输出 ====
+[phase] 2026-12-06T07:11:51.052  BEGIN host=DESKTOP-69B5N6N teacher=192.168.100.108 hold=22s rule=DSH-DRAIN-TMP
+[phase] 2026-12-06T07:11:54.516  CAPTURE_START pktmon ok=False
+[warn] pktmon 未起来：宸叉坊鍔犵瓫閫夊櫒銆? / 宸插惎鍔ㄦ暟鎹寘鐩戣鍣ㄣ�?
+[phase] 2026-12-06T07:11:54.531  BASELINE 8s
+[phase] 2026-12-06T07:12:02.695  WATCHDOG pid=4228 deadline=+52s
+[phase] 2026-12-06T07:12:05.824  RULE_ADD t0=2026-12-05T23:12:05.824Z name=DSH-DRAIN-TMP remote=192.168.100.108 port=4705
+  rule=DSH-DRAIN-TMP  persistent=1 activestore=1 netsh=False
+    enabled=True dir=Inbound action=Block profile=Any proto=UDP localport=4705 remote=192.168.100.108
+[phase] 2026-12-06T07:12:09.092  HOLD 22s
+[phase] 2026-12-06T07:12:34.969  RULE_DEL t1=2026-12-05T23:12:33.233Z removeStart=2026-12-05T23:12:31.169Z removed=1 verifiedGone=True heldMs=28287
+[ok]   规则已删除并验证：Get-NetFirewallRule -DisplayName 'DSH-DRAIN-TMP' 为空
+[phase] 2026-12-06T07:12:34.976  RECOVER 12s
+RESULT=FAIL RULE_LEFT=0 RULE_NAME=DSH-DRAIN-TMP
+powershell.exe : PktMon.exe : 鏁版嵁鍖呯洃瑙嗗櫒娌℃湁杩愯銆?
+所在位置 行:2 字符: 1
++ & 'C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe' -NoProf ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (PktMon.exe : 鏁版嵁鍖呯洃瑙嗗櫒娌℃湁杩愯銆?:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+所在位置 C:\Users\admin\AppData\Local\Temp\dsh-drain-20261206-071124\channel_drain.ps1:414 字符: 14
++     $stop = (& pktmon stop 2>&1) -join ' '
++              ~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (鏁版嵁鍖呯洃瑙嗗櫒娌℃湁杩愯銆?:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 

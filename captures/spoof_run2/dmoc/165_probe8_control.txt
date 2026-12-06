@@ -1,0 +1,8 @@
+﻿T=2026-12-06T07:13:02.4037552+08:00
+StudentMain pid=7720 session=1 mainwnd=0 gdi=0 user=0
+explorer pid=5552 session=1 mainwnd=0 gdi=0 user=0
+dwm pid=664 session=1 mainwnd=0 gdi=0 user=0
+query_session:
+会话名            用户名                   ID  状态    类型        设备 
+>services                                    0  断开                        
+ console           admin                     1  运行中

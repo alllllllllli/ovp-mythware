@@ -1,0 +1,32 @@
+[
+  {
+    "tag": "src1_jyutrainer",
+    "url": "https://raw.githubusercontent.com/imengyu/JiYuTrainer/HEAD/JiYuTrainer/JyUdpAttack.h",
+    "path": "C:\\Users\\admin\\Documents\\deepseek-harness\\default-workspace\\ovp-mythware\\captures\\dmoc\\raw\\src1_JyUdpAttack.h",
+    "http_status": 200,
+    "bytes": 5244,
+    "sha256": "956d35ec99edc24f4cc2dda3a7b7d075cc68ebc51a7874742e2840c5775185ad",
+    "ok": true,
+    "fetched_at_utc": "2026-12-05T23:07:10Z"
+  },
+  {
+    "tag": "src2_udp_attack",
+    "url": "https://raw.githubusercontent.com/ht0Ruial/Jiyu_udp_attack/HEAD/Jiyu_udp_attack.py",
+    "path": "C:\\Users\\admin\\Documents\\deepseek-harness\\default-workspace\\ovp-mythware\\captures\\dmoc\\raw\\src2_Jiyu_udp_attack.py",
+    "http_status": 200,
+    "bytes": 25185,
+    "sha256": "2c6338e94e0e38005d87dd7b6dfe2b2332dfd2dc1a32d565de513a0b8c32d980",
+    "ok": true,
+    "fetched_at_utc": "2026-12-05T23:07:10Z"
+  },
+  {
+    "tag": "src3_gist",
+    "url": "https://api.github.com/gists/57bdd9578f105f20009cc6fd2b64f4da",
+    "path": "C:\\Users\\admin\\Documents\\deepseek-harness\\default-workspace\\ovp-mythware\\captures\\dmoc\\raw\\src3_gist.json",
+    "http_status": 200,
+    "bytes": 10058,
+    "sha256": "f7a4d11b3b3ac9eee9648197e9e4e1f7ae7fe91df3b81b936767e3ed8794c6e2",
+    "ok": true,
+    "fetched_at_utc": "2026-12-05T23:07:11Z"
+  }
+]

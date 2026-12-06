@@ -1,0 +1,4 @@
+﻿isadmin=True
+whoami=desktop-69b5n6n\admin
+鏁版嵁鍖呯瓫閫夊櫒:
+    鏃?

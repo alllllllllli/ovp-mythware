@@ -1,0 +1,362 @@
+﻿{
+    "generated_at":  "2026-12-06T05:57:39.0901748+08:00",
+    "root":  "C:\\Users\\admin\\Documents\\deepseek-harness\\default-workspace\\ovp-mythware\\captures\\spoof_run1\\mc",
+    "note":  "pcapng 由 pktmon 导出（if_tsresol=6 微秒）。run1 是注入失败的空白对照；run2=注入(学生已挂.108)；run3=注入+重启.198；run4=注入(学生处于LOGI发现态)。",
+    "files":  [
+                  {
+                      "path":  "_restart_198.ps1",
+                      "bytes":  1756,
+                      "sha256":  "209b7babcfc9f467298b91f21fd000e84b683f10bf040c7db1e990cb6eecedf1"
+                  },
+                  {
+                      "path":  "_section.md",
+                      "bytes":  7970,
+                      "sha256":  "0a3c54d43dda22ee6f41ff6704587182e87e618f6a84c59690bf12c197dde034"
+                  },
+                  {
+                      "path":  "192.168.100.165\\20261206-053604\\discovery_spoof.code",
+                      "bytes":  3,
+                      "sha256":  "83cf8b609de60036a8277bd0e96135751bbc07eb234256d4b65b893360651bf2"
+                  },
+                  {
+                      "path":  "192.168.100.165\\20261206-053604\\discovery_spoof.meta.json",
+                      "bytes":  695,
+                      "sha256":  "4db6ef6347aa9dbfec63251dc3c48d9d0935e0316357cc89c06d7dfdcb38f240"
+                  },
+                  {
+                      "path":  "192.168.100.165\\20261206-053604\\discovery_spoof.out",
+                      "bytes":  572,
+                      "sha256":  "33d1833dc6970ed946f7e56df8cf05e277133f56b4ba916148d3a87918ffbf46"
+                  },
+                  {
+                      "path":  "192.168.100.165\\20261206-053737\\discovery_spoof.code",
+                      "bytes":  1,
+                      "sha256":  "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+                  },
+                  {
+                      "path":  "192.168.100.165\\20261206-053737\\discovery_spoof.meta.json",
+                      "bytes":  859,
+                      "sha256":  "2c4f9a3e11272068a3a426a15212fd640e641503abe13546ad4eb537aae7ea53"
+                  },
+                  {
+                      "path":  "192.168.100.165\\20261206-053737\\discovery_spoof.out",
+                      "bytes":  0,
+                      "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                  },
+                  {
+                      "path":  "192.168.100.165\\20261206-054048\\discovery_spoof.code",
+                      "bytes":  1,
+                      "sha256":  "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+                  },
+                  {
+                      "path":  "192.168.100.165\\20261206-054048\\discovery_spoof.meta.json",
+                      "bytes":  906,
+                      "sha256":  "387cf7082ae3455361f3b62d64f2a3f58a17d32a25aab67c2af5855419677d02"
+                  },
+                  {
+                      "path":  "192.168.100.165\\20261206-054048\\discovery_spoof.out",
+                      "bytes":  0,
+                      "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                  },
+                  {
+                      "path":  "192.168.100.165\\20261206-054809\\discovery_spoof.code",
+                      "bytes":  1,
+                      "sha256":  "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+                  },
+                  {
+                      "path":  "192.168.100.165\\20261206-054809\\discovery_spoof.meta.json",
+                      "bytes":  694,
+                      "sha256":  "faea0417239f6b7b26a2ee77b3a46c88e99e4b998c7b8c0fcbde4bd9f94a84de"
+                  },
+                  {
+                      "path":  "192.168.100.165\\20261206-054809\\discovery_spoof.out",
+                      "bytes":  0,
+                      "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                  },
+                  {
+                      "path":  "192.168.100.198\\20261206-054115\\_restart_198.code",
+                      "bytes":  1,
+                      "sha256":  "5feceb66ffc86f38d952786c6d696c79c2dbc239dd4e91b46729d73a27fb57e9"
+                  },
+                  {
+                      "path":  "192.168.100.198\\20261206-054115\\_restart_198.meta.json",
+                      "bytes":  809,
+                      "sha256":  "fddb6cea1e229ae7cb0c0c9fd636d1b53b9d13c719d63563c7a33ccd3abce96b"
+                  },
+                  {
+                      "path":  "192.168.100.198\\20261206-054115\\_restart_198.out",
+                      "bytes":  625,
+                      "sha256":  "77de2e68272083665c04e888b0f9b69fca56aad664d96619a844053ee3ee08e1"
+                  },
+                  {
+                      "path":  "mc_analysis.txt",
+                      "bytes":  10697,
+                      "sha256":  "2f945bfc08b7b624a33e9c7b57d50dd3da29436dbe8f7098325f51f0fd950a96"
+                  },
+                  {
+                      "path":  "probe\\now_165.meta.json",
+                      "bytes":  583,
+                      "sha256":  "1b6ced66c9b9e067021c443f1cc57e9388d942bfab8d872848564e653912c64b"
+                  },
+                  {
+                      "path":  "probe\\now_165.pcapng",
+                      "bytes":  18652,
+                      "sha256":  "d11732f4b56ceff0bdcb30bbe90ecdd5f79b0db714cc8360960ae76d8ae35cdb"
+                  },
+                  {
+                      "path":  "probe\\now2_165.meta.json",
+                      "bytes":  583,
+                      "sha256":  "c226653276179920aaf5a3bbb9d88433a8c3a4a489e93cefba1191ee5742c64b"
+                  },
+                  {
+                      "path":  "probe\\now2_165.pcapng",
+                      "bytes":  18652,
+                      "sha256":  "d1cf71e503dc3dc61047d87a8dad25e2786f48e8150252ef08343235082f45e4"
+                  },
+                  {
+                      "path":  "run1_165.meta.json",
+                      "bytes":  584,
+                      "sha256":  "dac97ceb852bf4fe3386e1c23f8e004c50f79551b75d131b44cdaff4be6f49a5"
+                  },
+                  {
+                      "path":  "run1_165.pcapng",
+                      "bytes":  272204,
+                      "sha256":  "11fe44e93cdb074c6290373788220965562919b351901ebb6c6b929b577a12ca"
+                  },
+                  {
+                      "path":  "run1_198.meta.json",
+                      "bytes":  584,
+                      "sha256":  "e4f8d9bce478caf35cfe2ef01a804a1e9daf3025f0cdfe68b42ce015941956da"
+                  },
+                  {
+                      "path":  "run1_198.pcapng",
+                      "bytes":  297380,
+                      "sha256":  "32c4618f91bdca28c96519969b9dd705c52eb21639161ac6a43df920e3bb25e1"
+                  },
+                  {
+                      "path":  "run2_165.meta.json",
+                      "bytes":  584,
+                      "sha256":  "520b2ef6f084fdd320f84523e0b5dfb7ff2b5c40aa524cb58aa2ac2d4db3b4bc"
+                  },
+                  {
+                      "path":  "run2_165.pcapng",
+                      "bytes":  510628,
+                      "sha256":  "70571597a3d30e92815a174a7117cb7a33c10f0805bbf70ed60fa1c07eab2172"
+                  },
+                  {
+                      "path":  "run2_198.meta.json",
+                      "bytes":  584,
+                      "sha256":  "07b520f5c8f133e9808ea673932b8925fc844663a6caacbc5c8a2484a037f709"
+                  },
+                  {
+                      "path":  "run2_198.pcapng",
+                      "bytes":  447444,
+                      "sha256":  "244649fe0d46f5f8f9b3710fde2ea00e1cce7e9a6616113d77f6b8d27efd6353"
+                  },
+                  {
+                      "path":  "run3_165.meta.json",
+                      "bytes":  585,
+                      "sha256":  "713272e6fe1e3c40a48377528ab05f26746726d86a4b8a811f0cd0ac06ce5bfb"
+                  },
+                  {
+                      "path":  "run3_165.pcapng",
+                      "bytes":  944940,
+                      "sha256":  "0b16f4597ace9b1df92e061bf1fb694c0a62a28b2c7f94e58037f5a4053690cb"
+                  },
+                  {
+                      "path":  "run3_198.meta.json",
+                      "bytes":  585,
+                      "sha256":  "78b030464599645e78e52f4d6a72d517a5fd8e16ebc599e10c8129b01a932c20"
+                  },
+                  {
+                      "path":  "run3_198.pcapng",
+                      "bytes":  872212,
+                      "sha256":  "3a61b20215c5ad03119048955440ba46d2e89ff01a06ce699f43e7b2ab819257"
+                  },
+                  {
+                      "path":  "run4_165.meta.json",
+                      "bytes":  586,
+                      "sha256":  "d2c8962604b4dba565720832c4f87a0630e644fe4b656f857eafc66ec311b67c"
+                  },
+                  {
+                      "path":  "run4_165.pcapng",
+                      "bytes":  1040404,
+                      "sha256":  "b516b094d8f1327e472c6b294e465813d8821f354a75d9b75037ecdb58bf4897"
+                  },
+                  {
+                      "path":  "run4_198.meta.json",
+                      "bytes":  586,
+                      "sha256":  "0111b8f60f949d07bc8d654fea2469f7816872d9871ef230b9491361db2c4f75"
+                  },
+                  {
+                      "path":  "run4_198.pcapng",
+                      "bytes":  1072316,
+                      "sha256":  "cba0f4be119b3dbf112a3614e661931766c7638d888db12b9941e9add67f5b69"
+                  },
+                  {
+                      "path":  "SHA256SUMS.json",
+                      "bytes":  19611,
+                      "sha256":  "df2cda57799c3b2b8383650f885b755e722b09aaad8d1d79bb35382dfcff27b4"
+                  },
+                  {
+                      "path":  "state\\192.168.100.165\\state_20261206-053423\\state_20261206-053423.cap.json",
+                      "bytes":  240,
+                      "sha256":  "ebd0a5af4fe7af0c17cf3c9261f36b3930c6af3a973bea584f736d3a8b4116d7"
+                  },
+                  {
+                      "path":  "state\\192.168.100.165\\state_20261206-053423\\state_20261206-053423.json",
+                      "bytes":  1833,
+                      "sha256":  "27d45643b0ac61dca9bb0219b811506b1210c9f9e355183ec6a26ca6f70f7a91"
+                  },
+                  {
+                      "path":  "state\\192.168.100.165\\state_20261206-053423\\state_20261206-053423.pcapng",
+                      "bytes":  44796,
+                      "sha256":  "25e663f8d8053cde9f834fc9f137e172e4d37f8758d6fa708283ac482096bf6e"
+                  },
+                  {
+                      "path":  "state\\192.168.100.165\\state_20261206-053423\\state_20261206-053423.result.json",
+                      "bytes":  2720,
+                      "sha256":  "5193f7b47ba9c80efdfb7e7e9f84cf8c4a2b42761afc583c84985f5b657c6963"
+                  },
+                  {
+                      "path":  "state\\192.168.100.165\\state_20261206-053423\\state_20261206-053423.warn.json",
+                      "bytes":  0,
+                      "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                  },
+                  {
+                      "path":  "state\\192.168.100.165\\state_20261206-054351\\state_20261206-054351.cap.json",
+                      "bytes":  240,
+                      "sha256":  "cec18689a5f9becddc7815bc29e827b681a41d8f0c0a2cc67f45d85f2d13634a"
+                  },
+                  {
+                      "path":  "state\\192.168.100.165\\state_20261206-054351\\state_20261206-054351.json",
+                      "bytes":  1638,
+                      "sha256":  "5cadfe36d7ed3ac652530c86d748b4039facecfaf8c25c88c281bea4f7df24a4"
+                  },
+                  {
+                      "path":  "state\\192.168.100.165\\state_20261206-054351\\state_20261206-054351.pcapng",
+                      "bytes":  14956,
+                      "sha256":  "4f62132525b771f3aaff54e0e61025cf68f574e48506b7b63d74ac443c0ffc32"
+                  },
+                  {
+                      "path":  "state\\192.168.100.165\\state_20261206-054351\\state_20261206-054351.result.json",
+                      "bytes":  1784,
+                      "sha256":  "1a4bc4601a0a99a325ee02bfd3434d5b03c6acf80d53f6bbe4f6277badcbe7f6"
+                  },
+                  {
+                      "path":  "state\\192.168.100.165\\state_20261206-054351\\state_20261206-054351.warn.json",
+                      "bytes":  0,
+                      "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                  },
+                  {
+                      "path":  "state\\192.168.100.165\\state_20261206-055244\\state_20261206-055244.cap.json",
+                      "bytes":  240,
+                      "sha256":  "375bc053c47ada3b788eba5d212e384aa462cac3ddef4ba3ae355a0c414ba4cb"
+                  },
+                  {
+                      "path":  "state\\192.168.100.165\\state_20261206-055244\\state_20261206-055244.json",
+                      "bytes":  1638,
+                      "sha256":  "c2c1bce505243ef693a344b6cbedf598b7000af931f95cc5e9310658cf8766c2"
+                  },
+                  {
+                      "path":  "state\\192.168.100.165\\state_20261206-055244\\state_20261206-055244.pcapng",
+                      "bytes":  14476,
+                      "sha256":  "3c54e70d0a79d724562473544ccb36c7a16104254408dae50eac63a76af651d3"
+                  },
+                  {
+                      "path":  "state\\192.168.100.165\\state_20261206-055244\\state_20261206-055244.result.json",
+                      "bytes":  1784,
+                      "sha256":  "a167063118343fa30dd5cef0ee1ed69c18053b37a0986be88d9732351dd31b87"
+                  },
+                  {
+                      "path":  "state\\192.168.100.165\\state_20261206-055244\\state_20261206-055244.warn.json",
+                      "bytes":  0,
+                      "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                  },
+                  {
+                      "path":  "state\\192.168.100.198\\state_20261206-053457\\state_20261206-053457.cap.json",
+                      "bytes":  240,
+                      "sha256":  "d5ff9c52d212f9440532fb23ce29e3b45d2d77647a345307630ec04c04cc9f49"
+                  },
+                  {
+                      "path":  "state\\192.168.100.198\\state_20261206-053457\\state_20261206-053457.json",
+                      "bytes":  1833,
+                      "sha256":  "e9621d7fcfb8be7ce07ef428e565d2a6bcb97f840a96442918af9ae053c0b869"
+                  },
+                  {
+                      "path":  "state\\192.168.100.198\\state_20261206-053457\\state_20261206-053457.pcapng",
+                      "bytes":  44516,
+                      "sha256":  "a277f66b01d3469754e27db49294d2c79ef796317b1ac57d478cec80d1cd9c3e"
+                  },
+                  {
+                      "path":  "state\\192.168.100.198\\state_20261206-053457\\state_20261206-053457.result.json",
+                      "bytes":  2719,
+                      "sha256":  "7ef0c124952c70618a459cd69eb7bb6bd806de05677b31aa6dd73b72d950f991"
+                  },
+                  {
+                      "path":  "state\\192.168.100.198\\state_20261206-053457\\state_20261206-053457.warn.json",
+                      "bytes":  0,
+                      "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                  },
+                  {
+                      "path":  "state\\192.168.100.198\\state_20261206-054300\\state_20261206-054300.cap.json",
+                      "bytes":  240,
+                      "sha256":  "cb37f825cf69c9b639ab85069ecc4b36a1014c1cf5304ffe9dd70f3887687bc2"
+                  },
+                  {
+                      "path":  "state\\192.168.100.198\\state_20261206-054300\\state_20261206-054300.json",
+                      "bytes":  1640,
+                      "sha256":  "0b7f5a85329c48efe6d688e4fd7f87a5aa5d12427f92c60bfff6545d5868a8e6"
+                  },
+                  {
+                      "path":  "state\\192.168.100.198\\state_20261206-054300\\state_20261206-054300.pcapng",
+                      "bytes":  14956,
+                      "sha256":  "2207c49e1a2380f3cea94d7ef8f7279068e7d135daa49ae68cb2c2ebf5a6832e"
+                  },
+                  {
+                      "path":  "state\\192.168.100.198\\state_20261206-054300\\state_20261206-054300.result.json",
+                      "bytes":  1786,
+                      "sha256":  "34bcb64500a7c56168e75ae06ec81d8233304788c0ae876da281ed318a690815"
+                  },
+                  {
+                      "path":  "state\\192.168.100.198\\state_20261206-054300\\state_20261206-054300.warn.json",
+                      "bytes":  0,
+                      "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                  },
+                  {
+                      "path":  "state\\192.168.100.198\\state_20261206-055318\\state_20261206-055318.cap.json",
+                      "bytes":  240,
+                      "sha256":  "6f1941f6a7aada55266a9d9c1b8f7772e70e40e87070c90df4d3a28dce2a9c2a"
+                  },
+                  {
+                      "path":  "state\\192.168.100.198\\state_20261206-055318\\state_20261206-055318.json",
+                      "bytes":  1637,
+                      "sha256":  "fd6260e4508502326ae3e05152335541fefcea38be53871e243f68fc9e4b7dc2"
+                  },
+                  {
+                      "path":  "state\\192.168.100.198\\state_20261206-055318\\state_20261206-055318.pcapng",
+                      "bytes":  14956,
+                      "sha256":  "0877ee307786fee018d6941d549a03992f83b5859f16ec92d0e776477e0821b3"
+                  },
+                  {
+                      "path":  "state\\192.168.100.198\\state_20261206-055318\\state_20261206-055318.result.json",
+                      "bytes":  1783,
+                      "sha256":  "696408990056fde85a0a95b7d650150fe1546f8ca6692a0cf6d80ab9e148b038"
+                  },
+                  {
+                      "path":  "state\\192.168.100.198\\state_20261206-055318\\state_20261206-055318.warn.json",
+                      "bytes":  0,
+                      "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+                  },
+                  {
+                      "path":  "tool_log_excerpt.txt",
+                      "bytes":  2606,
+                      "sha256":  "80df1fe9d2f8180b7645cd06cdea84ea25d499291aa332b08a1f0c035bbbafb0"
+                  }
+              ],
+    "results_md":  {
+                       "path":  "C:\\Users\\admin\\Documents\\deepseek-harness\\default-workspace\\ovp-mythware\\captures\\spoof_run1\\RESULTS.md",
+                       "bytes":  23218,
+                       "sha256":  "12da99405632195ef49beed36dc2082e4a059b064456093555ef61f5bd106911"
+                   }
+}

@@ -1,0 +1,104 @@
+﻿dump unique inbound display names = 229
+current inbound rules = 423
+current unique inbound display names = 229
+--- inbound display names NOT present in the 07:12 dump ---
+count=16
+   NEW: Groove 音乐 (x1)
+   NEW: Microsoft Store (x1)
+   NEW: Microsoft Store 体验主机 (x1)
+   NEW: Microsoft 便笺 (x1)
+   NEW: Microsoft 照片 (x1)
+   NEW: Windows Feature Experience Pack (x1)
+   NEW: Windows Search (x1)
+   NEW: Windows 安全中心 (x1)
+   NEW: Xbox Game Bar (x1)
+   NEW: 电影和电视 (x1)
+   NEW: 工作或学校帐户 (x1)
+   NEW: 开始 (x1)
+   NEW: 你的帐户 (x1)
+   NEW: 应用安装程序 (x1)
+   NEW: 邮件和日历 (x1)
+   NEW: 桌面应用 Web 查看器 (x1)
+--- inbound rules whose DisplayName is a bare .exe (notification-generated) ---
+   [True/Allow] wps.exe proto=Any prof=Any prog=C:\Users\admin\AppData\Local\Kingsoft\WPS Office\12.1.0.29690\office6\wps.exe
+   [True/Allow] wpscloudsvr.exe proto=Any prof=Any prog=C:\Users\admin\AppData\Local\Kingsoft\WPS Office\12.1.0.29690\office6\wpscloudsvr.exe
+   [True/Allow] promecefpluginhost.exe proto=Any prof=Any prog=C:\Users\admin\AppData\Local\Kingsoft\WPS Office\12.1.0.29690\office6\promecefpluginhost.exe
+   [True/Allow] wpslingxi.exe proto=Any prof=Any prog=C:\Users\admin\AppData\Local\Kingsoft\WPS Office\12.1.0.29690\office6\wpslingxi.exe
+   [True/Allow] DispcapHelper.exe proto=TCP prof=Public prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\DispcapHelper.exe
+   [True/Allow] DispcapHelper.exe proto=TCP prof=Private prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\DispcapHelper.exe
+   [True/Allow] DispcapHelper.exe proto=TCP prof=Domain prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\DispcapHelper.exe
+   [True/Allow] DispcapHelper.exe proto=UDP prof=Public prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\DispcapHelper.exe
+   [True/Allow] DispcapHelper.exe proto=UDP prof=Private prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\DispcapHelper.exe
+   [True/Allow] DispcapHelper.exe proto=UDP prof=Domain prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\DispcapHelper.exe
+   [True/Allow] Error.exe proto=TCP prof=Public prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\Error.exe
+   [True/Allow] Error.exe proto=TCP prof=Private prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\Error.exe
+   [True/Allow] Error.exe proto=TCP prof=Domain prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\Error.exe
+   [True/Allow] Error.exe proto=UDP prof=Public prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\Error.exe
+   [True/Allow] Error.exe proto=UDP prof=Private prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\Error.exe
+   [True/Allow] Error.exe proto=UDP prof=Domain prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\Error.exe
+   [True/Allow] GATESRV.exe proto=TCP prof=Public prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\GATESRV.exe
+   [True/Allow] GATESRV.exe proto=TCP prof=Private prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\GATESRV.exe
+   [True/Allow] GATESRV.exe proto=TCP prof=Domain prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\GATESRV.exe
+   [True/Allow] GATESRV.exe proto=UDP prof=Public prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\GATESRV.exe
+   [True/Allow] GATESRV.exe proto=UDP prof=Private prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\GATESRV.exe
+   [True/Allow] GATESRV.exe proto=UDP prof=Domain prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\GATESRV.exe
+   [True/Allow] InstHelpApp.exe proto=TCP prof=Public prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\InstHelpApp.exe
+   [True/Allow] InstHelpApp.exe proto=TCP prof=Private prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\InstHelpApp.exe
+   [True/Allow] InstHelpApp.exe proto=TCP prof=Domain prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\InstHelpApp.exe
+   [True/Allow] InstHelpApp.exe proto=UDP prof=Public prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\InstHelpApp.exe
+   [True/Allow] InstHelpApp.exe proto=UDP prof=Private prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\InstHelpApp.exe
+   [True/Allow] InstHelpApp.exe proto=UDP prof=Domain prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\InstHelpApp.exe
+   [True/Allow] InstHelpApp64.exe proto=TCP prof=Public prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\InstHelpApp64.exe
+   [True/Allow] InstHelpApp64.exe proto=TCP prof=Private prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\InstHelpApp64.exe
+   [True/Allow] InstHelpApp64.exe proto=TCP prof=Domain prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\InstHelpApp64.exe
+   [True/Allow] InstHelpApp64.exe proto=UDP prof=Public prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\InstHelpApp64.exe
+   [True/Allow] InstHelpApp64.exe proto=UDP prof=Private prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\InstHelpApp64.exe
+   [True/Allow] InstHelpApp64.exe proto=UDP prof=Domain prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\InstHelpApp64.exe
+   [True/Allow] MasterHelper.exe proto=TCP prof=Public prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\MasterHelper.exe
+   [True/Allow] MasterHelper.exe proto=TCP prof=Private prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\MasterHelper.exe
+   [True/Allow] MasterHelper.exe proto=TCP prof=Domain prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\MasterHelper.exe
+   [True/Allow] MasterHelper.exe proto=UDP prof=Public prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\MasterHelper.exe
+   [True/Allow] MasterHelper.exe proto=UDP prof=Private prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\MasterHelper.exe
+   [True/Allow] MasterHelper.exe proto=UDP prof=Domain prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\MasterHelper.exe
+   [True/Allow] ProcHelper64.exe proto=TCP prof=Public prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\ProcHelper64.exe
+   [True/Allow] ProcHelper64.exe proto=TCP prof=Private prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\ProcHelper64.exe
+   [True/Allow] ProcHelper64.exe proto=TCP prof=Domain prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\ProcHelper64.exe
+   [True/Allow] ProcHelper64.exe proto=UDP prof=Public prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\ProcHelper64.exe
+   [True/Allow] ProcHelper64.exe proto=UDP prof=Private prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\ProcHelper64.exe
+   [True/Allow] ProcHelper64.exe proto=UDP prof=Domain prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\ProcHelper64.exe
+   [True/Allow] Shutdown.exe proto=TCP prof=Public prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\Shutdown.exe
+   [True/Allow] Shutdown.exe proto=TCP prof=Private prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\Shutdown.exe
+   [True/Allow] Shutdown.exe proto=TCP prof=Domain prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\Shutdown.exe
+   [True/Allow] Shutdown.exe proto=UDP prof=Public prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\Shutdown.exe
+   [True/Allow] Shutdown.exe proto=UDP prof=Private prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\Shutdown.exe
+   [True/Allow] Shutdown.exe proto=UDP prof=Domain prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\Shutdown.exe
+   [True/Allow] SpecialSet.exe proto=TCP prof=Public prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\SpecialSet.exe
+   [True/Allow] SpecialSet.exe proto=TCP prof=Private prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\SpecialSet.exe
+   [True/Allow] SpecialSet.exe proto=TCP prof=Domain prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\SpecialSet.exe
+   [True/Allow] SpecialSet.exe proto=UDP prof=Public prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\SpecialSet.exe
+   [True/Allow] SpecialSet.exe proto=UDP prof=Private prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\SpecialSet.exe
+   [True/Allow] SpecialSet.exe proto=UDP prof=Domain prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\SpecialSet.exe
+   [True/Allow] StudentMain.exe proto=TCP prof=Public prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\StudentMain.exe
+   [True/Allow] StudentMain.exe proto=TCP prof=Private prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\StudentMain.exe
+   [True/Allow] StudentMain.exe proto=TCP prof=Domain prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\StudentMain.exe
+   [True/Allow] StudentMain.exe proto=UDP prof=Public prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\StudentMain.exe
+   [True/Allow] StudentMain.exe proto=UDP prof=Private prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\StudentMain.exe
+   [True/Allow] StudentMain.exe proto=UDP prof=Domain prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\StudentMain.exe
+   [True/Allow] TDChalk.exe proto=TCP prof=Public prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\TDChalk.exe
+   [True/Allow] TDChalk.exe proto=TCP prof=Private prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\TDChalk.exe
+   [True/Allow] TDChalk.exe proto=TCP prof=Domain prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\TDChalk.exe
+   [True/Allow] TDChalk.exe proto=UDP prof=Public prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\TDChalk.exe
+   [True/Allow] TDChalk.exe proto=UDP prof=Private prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\TDChalk.exe
+   [True/Allow] TDChalk.exe proto=UDP prof=Domain prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\TDChalk.exe
+   [True/Allow] TDOvrSet.exe proto=TCP prof=Public prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\TDOvrSet.exe
+   [True/Allow] TDOvrSet.exe proto=TCP prof=Private prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\TDOvrSet.exe
+   [True/Allow] TDOvrSet.exe proto=TCP prof=Domain prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\TDOvrSet.exe
+   [True/Allow] TDOvrSet.exe proto=UDP prof=Public prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\TDOvrSet.exe
+   [True/Allow] TDOvrSet.exe proto=UDP prof=Private prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\TDOvrSet.exe
+   [True/Allow] TDOvrSet.exe proto=UDP prof=Domain prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\TDOvrSet.exe
+   [True/Allow] ThinBroadcast.exe proto=TCP prof=Public prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\ThinBroadcast.exe
+   [True/Allow] ThinBroadcast.exe proto=TCP prof=Private prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\ThinBroadcast.exe
+   [True/Allow] ThinBroadcast.exe proto=TCP prof=Domain prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\ThinBroadcast.exe
+   [True/Allow] ThinBroadcast.exe proto=UDP prof=Public prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\ThinBroadcast.exe
+   [True/Allow] ThinBroadcast.exe proto=UDP prof=Private prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\ThinBroadcast.exe
+   [True/Allow] ThinBroadcast.exe proto=UDP prof=Domain prog=C:\Program Files (x86)\青葡萄\青葡萄电子课室系统\ThinBroadcast.exe

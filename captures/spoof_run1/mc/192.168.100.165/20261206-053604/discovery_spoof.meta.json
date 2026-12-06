@@ -1,0 +1,19 @@
+{
+    "host":  "DESKTOP-69B5N6N",
+    "user":  "DESKTOP-69B5N6N\\admin",
+    "script":  "C:\\Users\\admin\\AppData\\Local\\Temp\\lab\\src\\discovery_spoof.ps1",
+    "arguments":  "-NoListen -AlsoOonc -AdvertiseIp 192.168.100.165 -IntervalMs 150 -Seconds 40 -LogPath C:\\Windows\\Temp\\lab\\out\\mc.csv",
+    "start":  "2026-12-06T05:36:17.9989671+08:00",
+    "end":  "2026-12-06T05:36:19.1397373+08:00",
+    "duration_ms":  1141,
+    "exit_code":  999,
+    "threw":  true,
+    "remote_pid":  1284,
+    "new_processes":  [
+
+                      ],
+    "files":  [
+                  "discovery_spoof.code (3 B)",
+                  "discovery_spoof.out (572 B)"
+              ]
+}

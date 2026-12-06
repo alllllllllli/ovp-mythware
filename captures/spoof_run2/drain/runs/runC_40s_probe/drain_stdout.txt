@@ -1,0 +1,47 @@
+[local] 编排模式：deploy -> run on 192.168.100.165 -> fetch into C:\Users\admin\Documents\deepseek-harness\default-workspace\ovp-mythware\captures\spoof_run2\drain\runs\runC_40s_probe
+[remote] mkdir C:\Users\admin\AppData\Local\Temp\dsh-drain-20261206-071348 -> exit=0 MKDIR_OK
+[remote] deploy script -> exit=0 
+[remote] 运行（远端输出落 run.out.txt，随后取回）
+[remote] exit=0 EXIT=0
+[remote] fetch run.out.txt -> exit=0 
+
+==== 目标机输出 ====
+[phase] 2026-12-06T07:14:06.166  BEGIN host=DESKTOP-69B5N6N teacher=192.168.100.108 hold=40s rule=DSH-DRAIN-TMP
+[phase] 2026-12-06T07:14:10.254  CAPTURE_START pktmon ok=True
+[phase] 2026-12-06T07:14:10.490  BASELINE 8s
+[phase] 2026-12-06T07:14:19.247  WATCHDOG pid=3212 deadline=+70s
+[phase] 2026-12-06T07:14:23.509  RULE_ADD t0=2026-12-05T23:14:23.508Z name=DSH-DRAIN-TMP remote=192.168.100.108 port=4705
+  rule=DSH-DRAIN-TMP  persistent=1 activestore=1 netsh=False
+    enabled=True dir=Inbound action=Block profile=Any proto=UDP localport=4705 remote=192.168.100.108
+[phase] 2026-12-06T07:14:28.166  HOLD 40s
+[phase] 2026-12-06T07:15:12.065  RULE_DEL t1=2026-12-05T23:15:10.637Z removeStart=2026-12-05T23:15:08.325Z removed=1 verifiedGone=True heldMs=48920
+[ok]   规则已删除并验证：Get-NetFirewallRule -DisplayName 'DSH-DRAIN-TMP' 为空
+[phase] 2026-12-06T07:15:12.075  RECOVER 12s
+[phase] 2026-12-06T07:15:25.046  CAPTURE_STOP pcap=C:\Users\admin\AppData\Local\Temp\dsh-drain-20261206-071348\drain.pcapng bytes=176116
+[phase] 2026-12-06T07:15:25.852  PARSE frames=994 dupDropped=764 events=230
+
+==== 4705 报文画像（去重后） ====
+  tag    src              sport  dst              dport    count  mean-ms
+  CANC   192.168.100.108  57927  224.50.50.42     4705        74      1008
+  OONC   192.168.100.108  57927  224.50.50.42     4705        74      1008
+  CANC   192.168.100.157  4705   192.168.100.165  4705        26     270.9
+  DENT   192.168.100.165  65030  192.168.100.108  4705        18    3916.3
+  SRNT   192.168.100.108  57927  192.168.100.165  4705        18    3916.3
+  LANT   192.168.100.165  65030  192.168.100.108  4705         8    9503.6
+  MYTH   192.168.100.165  59581  192.168.100.157  4705         5     189.1
+  MYTH   192.168.100.165  59580  192.168.100.157  4705         5     192.9
+  KACA   192.168.100.165  65030  192.168.100.108  4705         1          
+  WACA   192.168.100.108  57927  192.168.100.165  4705         1          
+
+==== 关键判据 ====
+  CANC from 192.168.100.108: pre=14 during=46 post=14
+  KACA total=1  DENT total=18
+  => 阻断窗口内仍有教师 CANC：规则未命中，检查 Profile/RemoteAddress/组播路径
+  => 恢复：07:15:10.943 起重新收到 CANC，距删规则 306.2 ms
+  KACA 192.168.100.165:65030 -> 192.168.100.108:4705 at 07:15:09.926 (during-hold)
+[phase] 2026-12-06T07:15:26.527  EVIDENCE events.csv + drain.pcapng + phase log in C:\Users\admin\AppData\Local\Temp\dsh-drain-20261206-071348
+RESULT=OK RULE_LEFT=0 RULE_NAME=DSH-DRAIN-TMP
+[remote] fetched drain.pcapng (176116 bytes)
+[remote] fetched drain.etl (48434 bytes)
+[remote] fetched events.csv (19649 bytes)
+[remote] fetched phases.csv (1214 bytes)

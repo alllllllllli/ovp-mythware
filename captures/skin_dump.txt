@@ -1,0 +1,316 @@
+======================================================================
+teacher_SkinUI.xml
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<skins version="1.0">
+
+  <global>
+    <colors mainbackground="#455b95" panebackground="#e5e8f8" />
+  </global>
+
+  <pictures>
+    <picture style="style1">
+      <skin id="background" image="skin\background1.png" />
+    </picture>
+    <picture style="mainui_slider_thumb">
+      <skin id="background" counts="4" arrange="v" image="skin\mainui_slider_thumb.png" />
+    </picture>
+    <picture style="mainui_logo">
+      <colors background="#ffffff" />
+      <skin id="background" image="skin\mainui_logo.png" />
+    </picture>
+    <picture style="logo2">
+      <colors background="#ffffff" />
+      <skin id="background" image="skin\logo2.png" />
+    </picture>
+    <picture style="overlay_filesubmit">
+      <skin id="background" counts="4" arrange="v" image="skin\new.png"/>
+    </picture>
+    <picture style="logo1">
+      <colors background="#ffffff" />
+      <skin id="background" image="skin\logo1.png" />
+    </picture>
+    <picture style="waiting">
+      <colors background="#ffffff" />
+      <skin id="background" image="skin\waiting.gif" />
+    </picture>
+    <picture style="request-waiting">
+      <skin id="background" image="skin\request-waiting.gif" />
+    </picture>
+  </pictures>
+
+  <menus>
+    <menu style="style1">
+      <colors textnormal="#000000" texthot="#000000" textdisabled="#000000" select="#000000" selectborder="#000000" separator="#000000" border="#000000" background="#000000"/>
+      <skins>
+        <skin id="check" image="skin\main_pane.png" />
+        <skin id="radio" image="skin\main_pane.png" />
+        <skin id="arrow" image="skin\main_pane.png" />
+      </skins>
+    </menu>
+  </menus>
+
+  <richmenus>
+    <richmenu style="style1">
+      <colors textnormal="#455b95" texthot="#455b95" textdisabled="#cccccc" separator="#000000" />
+      <skins>
+        <skin id="check" counts="1" arrange="v" leftsplit="8" rightsplit="32" topsplit="8" bottomsplit="32" image="skin\menu_check_1.png" />
+        <skin id="select" counts="1" arrange="v" leftsplit="8" rightsplit="32" topsplit="8" bottomsplit="17" image="skin\menu_select_1.png" />
+        <skin id="background" counts="1" arrange="v" leftsplit="8" rightsplit="32" topsplit="8" bottomsplit="12" image="skin\menu_background_1.png" />
+      </skins>
+    </richmenu>
+  </richmenus>
+
+  <buttons>
+    <button style="style1">
+      <colors background="#bfbfbf" normal="#455b95" hot="#455b95" down="#455b95" disabled="#f0f0f0" groupborder="#cccccc" />
+      <adjustpos x="0" y="-1" />
+      <skins>
+        <skin id="background" counts="4" arrange="v" leftsplit="6" rightsplit="14" topsplit="6" bottomsplit="14" image="skin\btn_backgnd_1.png" />
+        <skin id="dropdown" counts="1" image="skin\dropdown.png" />
+      </skins>
+    </button>
+    <button style="style2">
+      <colors background="#e5e8f8" normal="#333333" hot="#333333" down="#333333" disabled="#808080" />
+      <adjustpos x="0" y="-1" />
+      <skins>
+        <skin id="background" counts="4" arrange="v" leftsplit="6" rightsplit="14" topsplit="6" bottomsplit="14" image="skin\btn_backgnd_2.png" />
+        <skin id="dropdown" counts="1" image="skin\dropdown.png" />
+      </skins>
+    </button>
+    <button style="style3">
+      <colors background="#e5e8f8" normal="#ffffff" hot="#ffffff" down="#ffffff" disabled="#cccccc" />
+      <adjustpos x="0" y="-1" />
+      <skins>
+        <skin id="background" counts="4" arrange="v" leftsplit="12" rightsplit="18" topsplit="10" bottomsplit="12" image="skin\btn_backgnd_3.png" />
+      </skins>
+    </button>
+    <button style="style4">
+      <colors background="#e5e8f8" normal="#333333" hot="#333333" down="#333333" disabled="#808080" />
+      <adjustpos x="0" y="-1" />
+      <skins>
+        <skin id="background" counts="4" arrange="v" leftsplit="4" rightsplit="16" topsplit="4" bottomsplit="16" image="skin\btn_backgnd_4_1.png" />
+        <skin id="dropdown" counts="1" image="skin\dropdown.png" />
+      </skins>
+    </button>
+    <button style="style5">
+      <colors background="#e5e8f8" normal="#333333" hot="#333333" down="#333333" disabled="#808080" />
+      <adjustpos x="0" y="-1" />
+      <skins>
+        <skin id="background" counts="4" arrange="v" leftsplit="4" rightsplit="26" topsplit="4" bottomsplit="29" image="skin\btn_backgnd_5_1.png" />
+        <skin id="dropdown" counts="1" image="skin\dropdown.png" />
+      </skins>
+    </button>
+    <button style="checkbox1">
+      <colors background="#e5e8f8" normal="#455b95" hot="#455b95" down="#455b95" disabled="#cccccc" groupborder="#cccccc"/>
+      <adjustpos x="0" y="0" />
+      <skins>
+        <skin id="background" counts="4" arrange="v" image="skin\checkbox_bk.png" />
+        <skin id="check" counts="4" arrange="v" image="skin\checkbox_check.png" />
+        <skin id="Indeterminate" counts="4" arrange="v" image="skin\checkbox_Indeterminate.png" />
+      </skins>
+    </button>
+    <button style="checkbox2">
+      <colors background="#455b95" normal="#e5e8f8" hot="#e5e8f8" down="#e5e8f8" disabled="#cccccc" groupborder="#cccccc"/>
+      <adjustpos x="0" y="0" />
+      <skins>
+        <skin id="background" counts="4" arrange="v" image="skin\checkbox_bk.png" />
+        <skin id="check" counts="4" arrange="v" image="skin\checkbox_check.png" />
+        <skin id="Indeterminate" counts="4" arrange="v" image="skin\checkbox_Indeterminate.png" />
+      </skins>
+    </button>
+    <button style="groupbox1">
+      <colors background="#e5e8f8" normal="#455b95" hot="#455b95" down="#455b95" disabled="#cccccc" groupborder="#cccccc"/>
+    </button>
+    <button style="groupbox2">
+      <colors background="#455b95" normal="#e5e8f8" hot="#e5e8f8" down="#e5e8f8" disabled="#cccccc" groupborder="#cccccc"/>
+    </button>
+    <button style="union_button_left_1">
+      <colors background="#bfbfbf" normal="#455b95" hot="#455b95" down="#455b95" disabled="#808080
+======================================================================
+teacher_SkinUIR.xml
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<skins version="1.0">
+
+  <global>
+    <colors mainbackground="#455b95" panebackground="#e5e8f8" />
+  </global>
+
+  <pictures>
+    <picture style="style1">
+      <skin id="background" image="skin\background1.png" />
+    </picture>
+    <picture style="mainui_slider_thumb">
+      <skin id="background" counts="4" arrange="v" image="skin\mainui_slider_thumb.png" />
+    </picture>
+    <picture style="mainui_logo">
+      <colors background="#ffffff" />
+      <skin id="background" image="skin\mainui_logo.png" />
+    </picture>
+    <picture style="logo2">
+      <colors background="#ffffff" />
+      <skin id="background" image="skin\logo2.png" />
+    </picture>
+    <picture style="overlay_filesubmit">
+      <skin id="background" counts="4" arrange="v" image="skin\new.png"/>
+    </picture>
+    <picture style="logo1">
+      <colors background="#ffffff" />
+      <skin id="background" image="skin\logo1.png" />
+    </picture>
+    <picture style="waiting">
+      <colors background="#ffffff" />
+      <skin id="background" image="skin\waiting.gif" />
+    </picture>
+    <picture style="request-waiting">
+      <skin id="background" image="skin\request-waiting.gif" />
+    </picture>
+  </pictures>
+
+  <menus>
+    <menu style="style1">
+      <colors textnormal="#000000" texthot="#000000" textdisabled="#000000" select="#000000" selectborder="#000000" separator="#000000" border="#000000" background="#000000"/>
+      <skins>
+        <skin id="check" image="skin\main_pane.png" />
+        <skin id="radio" image="skin\main_pane.png" />
+        <skin id="arrow" image="skin\main_pane.png" />
+      </skins>
+    </menu>
+  </menus>
+
+  <richmenus>
+    <richmenu style="style1">
+      <colors textnormal="#455b95" texthot="#455b95" textdisabled="#cccccc" separator="#000000" />
+      <skins>
+        <skin id="check" counts="1" arrange="v" leftsplit="8" rightsplit="32" topsplit="8" bottomsplit="32" image="skin\menu_check_1.png" />
+        <skin id="select" counts="1" arrange="v" leftsplit="8" rightsplit="32" topsplit="8" bottomsplit="17" image="skin\menu_select_1.png" />
+        <skin id="background" counts="1" arrange="v" leftsplit="8" rightsplit="32" topsplit="8" bottomsplit="12" image="skin\menu_background_1.png" />
+      </skins>
+    </richmenu>
+  </richmenus>
+
+  <buttons>
+    <button style="style1">
+      <colors background="#bfbfbf" normal="#455b95" hot="#455b95" down="#455b95" disabled="#f0f0f0" groupborder="#cccccc" />
+      <adjustpos x="0" y="-1" />
+      <skins>
+        <skin id="background" counts="4" arrange="v" leftsplit="6" rightsplit="14" topsplit="6" bottomsplit="14" image="skin\btn_backgnd_1.png" />
+        <skin id="dropdown" counts="1" image="skin\dropdown.png" />
+      </skins>
+    </button>
+    <button style="style2">
+      <colors background="#e5e8f8" normal="#333333" hot="#333333" down="#333333" disabled="#808080" />
+      <adjustpos x="0" y="-1" />
+      <skins>
+        <skin id="background" counts="4" arrange="v" leftsplit="6" rightsplit="14" topsplit="6" bottomsplit="14" image="skin\btn_backgnd_2.png" />
+        <skin id="dropdown" counts="1" image="skin\dropdown.png" />
+      </skins>
+    </button>
+    <button style="style3">
+      <colors background="#e5e8f8" normal="#ffffff" hot="#ffffff" down="#ffffff" disabled="#cccccc" />
+      <adjustpos x="0" y="-1" />
+      <skins>
+        <skin id="background" counts="4" arrange="v" leftsplit="12" rightsplit="18" topsplit="10" bottomsplit="12" image="skin\btn_backgnd_3.png" />
+      </skins>
+    </button>
+    <button style="style4">
+      <colors background="#e5e8f8" normal="#333333" hot="#333333" down="#333333" disabled="#808080" />
+      <adjustpos x="0" y="-1" />
+      <skins>
+        <skin id="background" counts="4" arrange="v" leftsplit="4" rightsplit="16" topsplit="4" bottomsplit="16" image="skin\btn_backgnd_4_1.png" />
+        <skin id="dropdown" counts="1" image="skin\dropdown.png" />
+      </skins>
+    </button>
+    <button style="style5">
+      <colors background="#e5e8f8" normal="#333333" hot="#333333" down="#333333" disabled="#808080" />
+      <adjustpos x="0" y="-1" />
+      <skins>
+        <skin id="background" counts="4" arrange="v" leftsplit="4" rightsplit="26" topsplit="4" bottomsplit="29" image="skin\btn_backgnd_5_1.png" />
+        <skin id="dropdown" counts="1" image="skin\dropdown.png" />
+      </skins>
+    </button>
+    <button style="checkbox1">
+      <colors background="#e5e8f8" normal="#455b95" hot="#455b95" down="#455b95" disabled="#cccccc" groupborder="#cccccc"/>
+      <adjustpos x="0" y="0" />
+      <skins>
+        <skin id="background" counts="4" arrange="v" image="skin\checkbox_bk.png" />
+        <skin id="check" counts="4" arrange="v" image="skin\checkbox_check.png" />
+        <skin id="Indeterminate" counts="4" arrange="v" image="skin\checkbox_Indeterminate.png" />
+      </skins>
+    </button>
+    <button style="checkbox2">
+      <colors background="#455b95" normal="#e5e8f8" hot="#e5e8f8" down="#e5e8f8" disabled="#cccccc" groupborder="#cccccc"/>
+      <adjustpos x="0" y="0" />
+      <skins>
+        <skin id="background" counts="4" arrange="v" image="skin\checkbox_bk.png" />
+        <skin id="check" counts="4" arrange="v" image="skin\checkbox_check.png" />
+        <skin id="Indeterminate" counts="4" arrange="v" image="skin\checkbox_Indeterminate.png" />
+      </skins>
+    </button>
+    <button style="groupbox1">
+      <colors background="#e5e8f8" normal="#455b95" hot="#455b95" down="#455b95" disabled="#cccccc" groupborder="#cccccc"/>
+    </button>
+    <button style="groupbox2">
+      <colors background="#455b95" normal="#e5e8f8" hot="#e5e8f8" down="#e5e8f8" disabled="#cccccc" groupborder="#cccccc"/>
+    </button>
+    <button style="union_button_left_1">
+      <colors background="#bfbfbf" normal="#455b95" hot="#455b95" down="#455b95" disabled="#808080
+======================================================================
+teacher_Skin.xml
+﻿<?xml version="1.0" encoding="utf-8" standalone="yes" ?>
+<skins version="1.0" width="1024" height="560">
+
+  <skininfo>
+    <files normal="Skin\Normal.png" hot="Skin\Hot.png" down="Skin\Down.png" disabled="Skin\Disabled.png" />
+    <dragregion height="30" />
+    <colors backcolor="#ffffff" event_normal="#202020" event_high="#ef7814" message_normal="#202020" message_high="#1e6496" />
+  </skininfo>
+
+  <skinlayout>
+    <!-- Main UI -->
+    <slice split="yes" split_line="30" layout="v" size_rate="0:1">
+
+      <!-- Caption -->
+      <slice split="no">
+        <region resize="h" left="790" right="800"/>
+      </slice>
+
+      <!-- below the caption -->
+      <slice split="yes" split_line="106" layout="v" size_rate="0:1">
+        <!-- function buttons region -->
+        <slice split="no">
+          <region resize="h" left="1000" right="1010" />
+        </slice>
+
+        <slice split="no" background="#ffffff">
+          <region resize="hv" left="300" right="310" top="300" bottom="310" />
+        </slice>
+
+      </slice>
+    </slice>
+  </skinlayout>
+
+  <controls>
+    <!-- Buttons -->
+    <!-- function buttons -->
+	
+<control class="button" id="BUTTON_MAIN_MENU" rect="809,8,36,21" tip="菜单"/>
+	<control class="button" id="BUTTON_OPTIONS" rect="845,8,29,21" tip="选项"/>
+    <control class="button" id="BUTTON_HELP" rect="874,8,36,21" tip="帮助"/>
+    <control class="button" id="BUTTON_MINIMIZE" rect="917,8,36,21" tip="最小化"/>
+    <control class="button" id="BUTTON_MAXIMIZE" rect="953,8,29,21" tip="最大化/还原"/>
+    <control class="button" id="BUTTON_EXIT" rect="982,8,36,21" tip="关闭"/>
+
+    <!-- child windows -->
+    <!--control class="child" id="CHILD_FUNCTION_BAR_TOP" rect="5,30,1013,78" background="#ffffff"/>
+    <control class="child" id="CLASS_VIEW_TOP" rect="5,112,1014,443" background="#ffffff"/-->
+	
+	<!-- child windows -->
+    <control class="child" id="CHILD_FUNCTION_BAR_BOTTOM" rect="5,477,1013,78" background="#ffffff"/>
+    <control class="child" id="CLASS_VIEW_BOTTOM" rect="5,30,1014,443" background="#ffffff"/>
+
+  <control class="child" id="CHILD_FUNCTION_BAR" rect="5,30,1013,78" background="#ffffff"/>
+    <control class="child" id="CLASS_VIEW" rect="5,112,1014,443" background="#ffffff"/>
+
+</controls>
+
+</skins>

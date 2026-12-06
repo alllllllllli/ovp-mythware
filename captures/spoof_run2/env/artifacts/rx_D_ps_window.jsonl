@@ -1,0 +1,2 @@
+{"kind":"rx-start","label":"ps-D_ps_window","pid":164,"program":"powershell.exe","port":4705,"bound":"0.0.0.0:4705","joined":false,"t":1796512219.207,"iso":"2026-12-06T07:10:19.231"}
+{"kind":"rx-end","label":"ps-D_ps_window","count":0}

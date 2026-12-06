@@ -1,0 +1,2 @@
+{"kind": "rx-start", "label": "smoke-py", "pid": 18172, "program": "C:\\Users\\admin\\.dsh\\dsh-runtimes\\dsh-primary-runtime\\dependencies\\python\\python.exe", "port": 4706, "t": 1796512150.405749, "iso": "2026-12-06T07:09:10.405", "bound": ["0.0.0.0", 4706], "joined": false, "rcvbuf": 4194304}
+{"kind": "rx-end", "label": "smoke-py", "count": 0, "t": 1796512152.462174}

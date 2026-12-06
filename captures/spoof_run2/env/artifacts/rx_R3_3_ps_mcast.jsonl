@@ -1,0 +1,2 @@
+{"kind":"rx-start","label":"ps-R3_3_ps_mcast","pid":16388,"program":"powershell.exe","port":5512,"bound":"0.0.0.0:5512","joined":true,"exclusive":true,"recvTimeoutMs":400,"t":1796512520.557,"iso":"2026-12-06T07:15:20.566"}
+{"kind":"rx-end","label":"ps-R3_3_ps_mcast","count":0}

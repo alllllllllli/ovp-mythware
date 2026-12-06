@@ -1,0 +1,1 @@
+﻿1180092|pid=3340|vis=0|cls=ConsoleWindowClass|txt=管理员: c:\windows\system32\windowspowershell\v1.0\powershell.exe

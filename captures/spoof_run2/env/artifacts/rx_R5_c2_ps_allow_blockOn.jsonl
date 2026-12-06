@@ -1,0 +1,2 @@
+{"kind":"rx-start","label":"ps-R5_c2_ps_allow_blockOn","pid":16304,"program":"powershell.exe","port":4707,"bound":"0.0.0.0:4707","joined":false,"exclusive":true,"recvTimeoutMs":400,"t":1796512744.627,"iso":"2026-12-06T07:19:04.641"}
+{"kind":"rx-end","label":"ps-R5_c2_ps_allow_blockOn","count":0}

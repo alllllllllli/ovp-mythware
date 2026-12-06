@@ -1,0 +1,2 @@
+{"kind":"rx-start","label":"smoke-ps","pid":20052,"program":"powershell.exe","port":4707,"bound":"0.0.0.0:4707","joined":false,"t":1796512153.032,"iso":"2026-12-06T07:09:13.046"}
+{"kind":"rx-end","label":"smoke-ps","count":0}

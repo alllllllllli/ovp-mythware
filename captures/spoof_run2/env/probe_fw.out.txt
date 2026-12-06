@@ -1,0 +1,236 @@
+﻿
+===== IDENTITY =====
+whoami=desktop-qlo0lsc\admin
+IsAdmin=True
+OS=Microsoft Windows 10 专业版 build=19045
+DomainJoined=False Domain=WORKGROUP
+
+===== Get-NetFirewallProfile (elevated, full) =====
+
+
+Name                            : Domain
+Enabled                         : True
+DefaultInboundAction            : NotConfigured
+DefaultOutboundAction           : NotConfigured
+NotifyOnListen                  : True
+LogAllowed                      : False
+LogBlocked                      : False
+LogFileName                     : %systemroot%\system32\LogFiles\Firewall\pfirewall.log
+LogMaxSizeKilobytes             : 4096
+AllowInboundRules               : NotConfigured
+AllowLocalFirewallRules         : NotConfigured
+AllowLocalIPsecRules            : NotConfigured
+AllowUserApps                   : NotConfigured
+AllowUserPorts                  : NotConfigured
+AllowUnicastResponseToMulticast : NotConfigured
+DisabledInterfaceAliases        : {NotConfigured}
+
+Name                            : Private
+Enabled                         : True
+DefaultInboundAction            : NotConfigured
+DefaultOutboundAction           : NotConfigured
+NotifyOnListen                  : True
+LogAllowed                      : False
+LogBlocked                      : False
+LogFileName                     : %systemroot%\system32\LogFiles\Firewall\pfirewall.log
+LogMaxSizeKilobytes             : 4096
+AllowInboundRules               : NotConfigured
+AllowLocalFirewallRules         : NotConfigured
+AllowLocalIPsecRules            : NotConfigured
+AllowUserApps                   : NotConfigured
+AllowUserPorts                  : NotConfigured
+AllowUnicastResponseToMulticast : NotConfigured
+DisabledInterfaceAliases        : {NotConfigured}
+
+Name                            : Public
+Enabled                         : True
+DefaultInboundAction            : NotConfigured
+DefaultOutboundAction           : NotConfigured
+NotifyOnListen                  : True
+LogAllowed                      : False
+LogBlocked                      : False
+LogFileName                     : %systemroot%\system32\LogFiles\Firewall\pfirewall.log
+LogMaxSizeKilobytes             : 4096
+AllowInboundRules               : NotConfigured
+AllowLocalFirewallRules         : NotConfigured
+AllowLocalIPsecRules            : NotConfigured
+AllowUserApps                   : NotConfigured
+AllowUserPorts                  : NotConfigured
+AllowUnicastResponseToMulticast : NotConfigured
+DisabledInterfaceAliases        : {NotConfigured}
+
+
+
+
+
+===== netsh advfirewall show allprofiles =====
+
+域配置文件 设置: 
+----------------------------------------------------------------------
+状态                                  启用
+防火墙策略                          BlockInbound,AllowOutbound
+LocalFirewallRules                    N/A (仅 GPO 存储)
+LocalConSecRules                      N/A (仅 GPO 存储)
+InboundUserNotification               启用
+RemoteManagement                      禁用
+UnicastResponseToMulticast            启用
+
+日志:
+LogAllowedConnections                 禁用
+LogDroppedConnections                 禁用
+FileName                              %systemroot%\system32\LogFiles\Firewall\pfirewall.log
+MaxFileSize                           4096
+
+
+专用配置文件 设置: 
+----------------------------------------------------------------------
+状态                                  启用
+防火墙策略                          BlockInbound,AllowOutbound
+LocalFirewallRules                    N/A (仅 GPO 存储)
+LocalConSecRules                      N/A (仅 GPO 存储)
+InboundUserNotification               启用
+RemoteManagement                      禁用
+UnicastResponseToMulticast            启用
+
+日志:
+LogAllowedConnections                 禁用
+LogDroppedConnections                 禁用
+FileName                              %systemroot%\system32\LogFiles\Firewall\pfirewall.log
+MaxFileSize                           4096
+
+
+公用配置文件 设置: 
+----------------------------------------------------------------------
+状态                                  启用
+防火墙策略                          BlockInbound,AllowOutbound
+LocalFirewallRules                    N/A (仅 GPO 存储)
+LocalConSecRules                      N/A (仅 GPO 存储)
+InboundUserNotification               启用
+RemoteManagement                      禁用
+UnicastResponseToMulticast            启用
+
+日志:
+LogAllowedConnections                 禁用
+LogDroppedConnections                 禁用
+FileName                              %systemroot%\system32\LogFiles\Firewall\pfirewall.log
+MaxFileSize                           4096
+
+确定。
+
+
+===== netsh advfirewall show currentprofile =====
+
+专用配置文件 设置: 
+----------------------------------------------------------------------
+状态                                  启用
+防火墙策略                          BlockInbound,AllowOutbound
+LocalFirewallRules                    N/A (仅 GPO 存储)
+LocalConSecRules                      N/A (仅 GPO 存储)
+InboundUserNotification               启用
+RemoteManagement                      禁用
+UnicastResponseToMulticast            启用
+
+日志:
+LogAllowedConnections                 禁用
+LogDroppedConnections                 禁用
+FileName                              %systemroot%\system32\LogFiles\Firewall\pfirewall.log
+MaxFileSize                           4096
+
+
+公用配置文件 设置: 
+----------------------------------------------------------------------
+状态                                  启用
+防火墙策略                          BlockInbound,AllowOutbound
+LocalFirewallRules                    N/A (仅 GPO 存储)
+LocalConSecRules                      N/A (仅 GPO 存储)
+InboundUserNotification               启用
+RemoteManagement                      禁用
+UnicastResponseToMulticast            启用
+
+日志:
+LogAllowedConnections                 禁用
+LogDroppedConnections                 禁用
+FileName                              %systemroot%\system32\LogFiles\Firewall\pfirewall.log
+MaxFileSize                           4096
+
+确定。
+
+
+===== RULE COUNTS =====
+TotalRules=652
+--- by PolicyStoreSourceType
+  Local              652
+--- by Action
+  Allow      647
+  Block      5
+--- by Direction
+  Inbound    421
+  Outbound   231
+--- by Enabled
+  False      243
+  True       409
+--- by Profile
+  Private, Public                71
+  Domain                         118
+  Any                            195
+  Domain, Private                30
+  Public                         92
+  Private                        69
+  Domain, Public                 10
+  Domain, Private, Public        67
+
+===== INBOUND BLOCK + ENABLED  (leading suspects) =====
+Count=5
+  [Local] 123pan.exe  (group=)
+  [Local] 123pan.exe  (group=)
+  [Local] dsh-mobile-iroh-host-win32-x64.exe  (group=)
+  [Local] Windows PowerShell  (group=)
+  [Local] Windows PowerShell  (group=)
+
+===== BLOCK-INBOUND rules that are GENERIC / catch-all looking =====
+RULE: dsh-mobile-iroh-host-win32-x64.exe
+   src=Local prof=Public proto=TCP lport=Any rport=Any laddr=Any raddr=Any app=C:\users\admin\.dsh\mobile-access\components\iroh\0.1.0-alpha.1\dsh-mobile-iroh-host-win32-x64.exe svc=
+RULE: 123pan.exe
+   src=Local prof=Public proto=UDP lport=Any rport=Any laddr=Any raddr=Any app=C:\users\admin\appdata\local\123pan\3.3.1\123pan.exe svc=
+RULE: 123pan.exe
+   src=Local prof=Public proto=TCP lport=Any rport=Any laddr=Any raddr=Any app=C:\users\admin\appdata\local\123pan\3.3.1\123pan.exe svc=
+RULE: Windows PowerShell
+   src=Local prof=Private, Public proto=TCP lport=Any rport=Any laddr=Any raddr=Any app=C:\windows\system32\windowspowershell\v1.0\powershell.exe svc=
+RULE: Windows PowerShell
+   src=Local prof=Private, Public proto=UDP lport=Any rport=Any laddr=Any raddr=Any app=C:\windows\system32\windowspowershell\v1.0\powershell.exe svc=
+
+===== ALLOW rules that would cover UDP 4705 or 5512 =====
+ALLOW: 仅 WFD 驱动程序(TCP-In) | src=Local en=True prof=Any proto=TCP lport=Any raddr=Any
+ALLOW: 仅 WFD 驱动程序(UDP-In) | src=Local en=True prof=Any proto=UDP lport=Any raddr=Any
+ALLOW: 连接设备平台(UDP-In) | src=Local en=True prof=Domain, Private proto=UDP lport=Any raddr=Any
+ALLOW: 连接设备平台(TCP-In) | src=Local en=True prof=Domain, Private proto=TCP lport=Any raddr=Any
+ALLOW: 连接设备平台 - Wi-Fi Direct 传输(TCP-In) | src=Local en=True prof=Public proto=TCP lport=Any raddr=Any
+ALLOW: 核心网络 - Internet 组管理协议(IGMP-In) | src=Local en=True prof=Any proto=2 lport=Any raddr=Any
+ALLOW: 核心网络 - IPv6 (IPv6-In) | src=Local en=True prof=Any proto=41 lport=Any raddr=Any
+ALLOW: 性能日志和警报(TCP-In) | src=Local en=False prof=Private, Public proto=TCP lport=Any raddr=LocalSubnet
+ALLOW: 性能日志和警报(TCP-In) | src=Local en=False prof=Domain proto=TCP lport=Any raddr=Any
+ALLOW: iSCSI 服务(TCP-In) | src=Local en=False prof=Domain proto=TCP lport=Any raddr=Any
+ALLOW: iSCSI 服务(TCP-In) | src=Local en=False prof=Private, Public proto=TCP lport=Any raddr=LocalSubnet
+ALLOW: 虚拟机监控(回显请求- ICMPv4-In) | src=Local en=False prof=Any proto=ICMPv4 lport=Any raddr=Any
+ALLOW: 虚拟机监控(回显请求 - ICMPv6-In) | src=Local en=False prof=Any proto=ICMPv6 lport=Any raddr=Any
+ALLOW: 通过 TCP 的邻近感应共享(TCP sharing-In) | src=Local en=True prof=Any proto=TCP lport=Any raddr=Any
+ALLOW: Teredo 网络发现(SSDP-In) | src=Local en=True prof=Public proto=UDP lport=Any raddr=Any
+ALLOW: Teredo 网络发现(UPnP-In) | src=Local en=True prof=Public proto=TCP lport=Any raddr=Any
+ALLOW: AllJoyn 路由器 (UDP-In) | src=Local en=True prof=Domain, Private proto=UDP lport=Any raddr=Any
+ALLOW: 路由和远程访问(GRE-In) | src=Local en=False prof=Any proto=47 lport=Any raddr=Any
+ALLOW: Wi-Fi Direct 网络发现(输入) | src=Local en=True prof=Public proto=Any lport=Any raddr=Any
+ALLOW: Wi-Fi Direct 后台处理程序使用(输入) | src=Local en=True prof=Public proto=Any lport=Any raddr=Any
+ALLOW: Wi-Fi Direct 扫描服务使用(输入) | src=Local en=True prof=Public proto=Any lport=Any raddr=Any
+ALLOW: TPM 虚拟智能卡管理(TCP-In) | src=Local en=False prof=Domain proto=TCP lport=Any raddr=Any
+ALLOW: TPM 虚拟智能卡管理(TCP-In) | src=Local en=False prof=Private, Public proto=TCP lport=Any raddr=LocalSubnet
+ALLOW: 无线显示器(TCP-In) | src=Local en=True prof=Any proto=TCP lport=Any raddr=Any
+ALLOW: Windows 对等协作基础(TCP-In) | src=Local en=False prof=Any proto=TCP lport=Any raddr=Any
+ALLOW: Windows Management Instrumentation (WMI-In) | src=Local en=False prof=Domain proto=TCP lport=Any raddr=Any
+ALLOW: Windows Management Instrumentation (ASync-In) | src=Local en=False prof=Domain proto=TCP lport=Any raddr=Any
+ALLOW: Windows Management Instrumentation (WMI-In) | src=Local en=False prof=Private, Public proto=TCP lport=Any raddr=LocalSubnet
+ALLOW: Windows Management Instrumentation (ASync-In) | src=Local en=False prof=Private, Public proto=TCP lport=Any raddr=LocalSubnet
+ALLOW: 分布式事务处理协调器(TCP-In) | src=Local en=False prof=Domain proto=TCP lport=Any raddr=Any
+ALLOW: 分布式事务处理协调器(TCP-In) | src=Local en=False prof=Private, Public proto=TCP lport=Any raddr=LocalSubnet
+ALLOW: 远程协助(TCP-In) | src=Local en=False prof=Public proto=TCP lport=Any raddr=Any
+ALLOW: 远程协助(RA 服务器 TCP-In) | src=Local en=True prof=Domain proto=TCP lport=Any raddr=Any
+ALLOW: 远程协助(TCP-In) | src=Local en=True prof=Domain, Private proto=TCP lport=Any raddr=Any

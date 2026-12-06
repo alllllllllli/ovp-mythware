@@ -1,0 +1,2 @@
+{"kind":"rx-start","label":"ps-R4_1_ps_blockoff","pid":19852,"program":"powershell.exe","port":4705,"bound":"0.0.0.0:4705","joined":false,"exclusive":true,"recvTimeoutMs":400,"t":1796512631.26,"iso":"2026-12-06T07:17:11.283"}
+{"kind":"rx-end","label":"ps-R4_1_ps_blockoff","count":0}

@@ -1,0 +1,52 @@
+{
+    "host":  "DESKTOP-KO84T6J",
+    "sampled_at":  "2026-12-06T06:27:29.0949415+08:00",
+    "user":  "DESKTOP-KO84T6J\\admin",
+    "student":  [
+                    {
+                        "pid":  5168,
+                        "start":  "2026-12-06T05:41:44.9564403+08:00",
+                        "responding":  true,
+                        "ws_mb":  23.5,
+                        "path":  "C:\\Program Files (x86)\\Mythware\\极域课堂管理系统软件V6.0 2016 豪华版\\StudentMain.exe"
+                    }
+                ],
+    "udp_4705":  [
+                     {
+                         "local":  "192.168.100.198:4705",
+                         "pid":  5168,
+                         "proc":  "StudentMain"
+                     }
+                 ],
+    "udp_5512":  [
+                     {
+                         "local":  "192.168.100.198:5512",
+                         "pid":  5168,
+                         "proc":  "StudentMain"
+                     }
+                 ],
+    "udp_4809":  [
+                     {
+                         "local":  "192.168.100.198:4809",
+                         "pid":  5168,
+                         "proc":  "StudentMain"
+                     }
+                 ],
+    "ipv4":  [
+                 {
+                     "addr":  "192.168.100.198/24",
+                     "ifindex":  12,
+                     "alias":  "以太网"
+                 },
+                 {
+                     "addr":  "172.24.112.20/24",
+                     "ifindex":  24,
+                     "alias":  "wwnet0"
+                 },
+                 {
+                     "addr":  "127.0.0.1/8",
+                     "ifindex":  1,
+                     "alias":  "Loopback Pseudo-Interface 1"
+                 }
+             ]
+}

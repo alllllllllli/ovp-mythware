@@ -1,0 +1,58 @@
+﻿
+===== INTERFACE 14 BINDINGS =====
+
+ComponentID     DisplayName                  Enabled
+-----------     -----------                  -------
+ms_wfplwf_lower WFP 本机 MAC 层轻型筛选器               True
+ms_netbios      NetBIOS Interface               True
+ms_server       Microsoft 网络的文件和打印机共享           True
+ms_msclient     Microsoft 网络客户端                 True
+ms_lltdio       链路层拓扑发现映射器 I/O 驱动程序             True
+ms_implat       Microsoft 网络适配器多路传送器协议         False
+ms_ndiscap      Microsoft NDIS 捕获               True
+ms_netbt        WINS Client(TCP/IP) Protocol    True
+ms_tcpip        Internet 协议版本 4 (TCP/IPv4)      True
+ms_rdma_ndk     Microsoft RDMA - NDK            True
+ms_pppoe        以太网点对点协议                        True
+ms_lldp         Microsoft LLDP 协议驱动程序           True
+ms_ndisuio      NDIS 用户模式 I/O 协议                True
+ms_tcpip6       Internet 协议版本 6 (TCP/IPv6)      True
+ms_rspndr       链路层拓扑发现响应程序                     True
+ms_wfplwf_upper WFP 802.3 MAC 层轻型筛选器            True
+ms_pacer        QoS 数据包计划程序                     True
+
+
+
+
+===== INTERFACE 14 raw details =====
+
+
+ifIndex              : 14
+Name                 : 以太网 2
+InterfaceDescription : Red Hat VirtIO Ethernet Adapter #2
+InterfaceGuid        : {AF518C1F-4700-473B-9EDD-2176FDDB2E1A}
+MacAddress           : 7C-CD-4D-1F-25-C3
+Status               : Up
+MediaConnectionState : Connected
+PnPDeviceID          : PCI\VEN_1AF4&DEV_1000&SUBSYS_00011AF4&REV_00\3&267a616a&0&50
+DriverProvider       : Red Hat, Inc.
+DriverVersion        : 100.100.104.26600
+
+
+
+
+
+===== ALL Block rules including DISABLED =====
+BlockRulesTotal=5
+Inbound/ENABLED dsh-mobile-iroh-host-win32-x64.exe
+    dir=Inbound prof=Public proto=TCP lport=Any rport=Any raddr=Any app=C:\users\admin\.dsh\mobile-access\components\iroh\0.1.0-alpha.1\dsh-mobile-iroh-host-win32-x64.exe
+Inbound/ENABLED 123pan.exe
+    dir=Inbound prof=Public proto=UDP lport=Any rport=Any raddr=Any app=C:\users\admin\appdata\local\123pan\3.3.1\123pan.exe
+Inbound/ENABLED 123pan.exe
+    dir=Inbound prof=Public proto=TCP lport=Any rport=Any raddr=Any app=C:\users\admin\appdata\local\123pan\3.3.1\123pan.exe
+Inbound/ENABLED Windows PowerShell
+    dir=Inbound prof=Private, Public proto=TCP lport=Any rport=Any raddr=Any app=C:\windows\system32\windowspowershell\v1.0\powershell.exe
+Inbound/ENABLED Windows PowerShell
+    dir=Inbound prof=Private, Public proto=UDP lport=Any rport=Any raddr=Any app=C:\windows\system32\windowspowershell\v1.0\powershell.exe
+
+===== RULES mentioning python / .py / 4705 / 5512 / 225.2.2.1 =====

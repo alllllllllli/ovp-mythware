@@ -1,0 +1,130 @@
+﻿
+===== WFP lightweight filter components registered system-wide =====
+
+Name    Enabled
+----    -------
+Domain     True
+Private    True
+Public     True
+
+
+
+Network control subkeys=9
+
+===== NDIS filter/lightweight drivers (net class, all providers) =====
+
+DeviceName                             DriverProviderName DriverVersion     InfName     
+----------                             ------------------ -------------     -------     
+WAN Miniport (PPTP)                    Microsoft          10.0.19041.1      netrasa.inf 
+Microsoft Kernel Debug Network Adapter Microsoft          10.0.19041.1      kdnic.inf   
+WAN Miniport (IP)                      Microsoft          10.0.19041.1      netrasa.inf 
+WAN Miniport (SSTP)                    Microsoft          10.0.19041.1      netsstpa.inf
+WAN Miniport (IKEv2)                   Microsoft          10.0.19041.1      netavpna.inf
+WAN Miniport (L2TP)                    Microsoft          10.0.19041.1      netrasa.inf 
+WAN Miniport (PPPOE)                   Microsoft          10.0.19041.1      netrasa.inf 
+WAN Miniport (Network Monitor)         Microsoft          10.0.19041.1      netrasa.inf 
+WAN Miniport (IPv6)                    Microsoft          10.0.19041.1      netrasa.inf 
+Red Hat VirtIO Ethernet Adapter        Red Hat, Inc.      100.100.104.26600 oem4.inf    
+Red Hat VirtIO Ethernet Adapter        Red Hat, Inc.      100.100.104.26600 oem4.inf    
+Meta Tunnel                            WireGuard LLC      0.14.0.0          oem20.inf   
+et_1 Tunnel                            WireGuard LLC      0.14.0.0          oem20.inf   
+wwnet-tun Tunnel                       WireGuard LLC      0.14.0.0          oem20.inf   
+Meta Tunnel                            WireGuard LLC      0.14.0.0          oem20.inf   
+
+
+
+
+===== NON-MICROSOFT services that are RUNNING and network-capable =====
+
+Name                DisplayName                              StartType
+----                -----------                              ---------
+BthAvctpSvc         AVCTP 服务                                    Manual
+clash_verge_service Clash Verge Service                      Automatic
+netprofm            Network List Service                        Manual
+WinHttpAutoProxySvc WinHTTP Web Proxy Auto-Discovery Service    Manual
+wwnet               WideWired                                Automatic
+
+
+
+
+===== fltmc filters =====
+
+筛选器名称                      数字实例       高度          框架
+------------------------------  -------------  ------------  -----
+bindflt                                 1       409800         0
+UCPD                                    7       385250.5       0
+TDFileFilter                            7       370033         0
+sysdiag                                 7       324600         0
+storqosflt                              0       244000         0
+wcifs                                   0       189900         0
+CldFlt                                  0       180451         0
+FileCrypt                               0       141100         0
+luafv                                   1       135000         0
+npsvctrig                               1        46000         0
+Wof                                     3        40700         0
+FileInfo                                7        40500         0
+
+===== fltmc instances count =====
+lines=36
+筛选器                卷名                              高度        实例名称       框架   SprtFtrs  VlStatus
+--------------------  -------------------------------------  ------------  ----------------------  -----   --------  --------
+FileInfo              D:                                         40500     FileInfo                  0     00000007  
+FileInfo              E:                                         40500     FileInfo                  0     00000007  
+FileInfo                                                         40500     FileInfo                  0     00000007  
+FileInfo              C:                                         40500     FileInfo                  0     00000007  
+FileInfo                                                         40500     FileInfo                  0     00000007  
+FileInfo              F:                                         40500     FileInfo                  0     00000007  
+FileInfo              \Device\Mup                                40500     FileInfo                  0     00000007  
+TDFileFilter          D:                                        370033     TDFileFilter Instance     0     00000004  
+TDFileFilter          E:                                        370033     TDFileFilter Instance     0     00000004  
+TDFileFilter                                                    370033     TDFileFilter Instance     0     00000004  
+TDFileFilter          C:                                        370033     TDFileFilter Instance     0     00000004  
+TDFileFilter                                                    370033     TDFileFilter Instance     0     00000004  
+TDFileFilter          F:                                        370033     TDFileFilter Instance     0     00000004  
+TDFileFilter          \Device\Mup                               370033     TDFileFilter Instance     0     00000004  
+UCPD                  D:                                        385250.5   UCPD - Top Instance       0     0000000f  
+UCPD                  E:                                        385250.5   UCPD - Top Instance       0     0000000f  
+UCPD                                                            385250.5   UCPD - Top Instance       0     0000000f  
+UCPD                  C:                                        385250.5   UCPD - Top Instance       0     0000000f  
+UCPD                                                            385250.5   UCPD - Top Instance       0     0000000f  
+UCPD                  F:                                        385250.5   UCPD - Top Instance       0     0000000f  
+UCPD                  \Device\Mup                               385250.5   UCPD - Top Instance       0     0000000f  
+Wof                   C:                                         40700     Wof Instance              0     00000007  
+Wof                                                              40700     Wof Instance              0     00000007  
+Wof                   F:                                         40700     Wof Instance              0     00000007  
+bindflt               C:                                        409800     bindflt Instance          0     00000007  
+luafv                 C:                                        135000     luafv                     0     00000007  
+npsvctrig             \Device\NamedPipe                          46000     npsvctrig                 0     00000000  
+sysdiag               D:                                        324600     sysdiag                   0     0000000c  
+sysdiag               E:                                        324600     sysdiag                   0     0000000c  
+sysdiag                                                         324600     sysdiag                   0     0000000c  
+sysdiag               C:                                        324600     sysdiag                   0     0000000c  
+sysdiag                                                         324600     sysdiag                   0     0000000c  
+sysdiag               F:                                        324600     sysdiag                   0     0000000c  
+sysdiag               \Device\Mup                               324600     sysdiag                   0     0000000c  
+
+===== ACTIVE STORE - the policy the engine actually enforces =====
+ActiveStoreRules=652
+  Action=Allow count=647
+  Action=Block count=5
+  Src=Local count=652
+--- ActiveStore inbound Block enabled:
+count=5
+   dsh-mobile-iroh-host-win32-x64.exe prof=Public src=Local
+   123pan.exe prof=Public src=Local
+   123pan.exe prof=Public src=Local
+   Windows PowerShell prof=Private, Public src=Local
+   Windows PowerShell prof=Private, Public src=Local
+
+===== Do any ACTIVE-STORE rules mention our ports? =====
+PortFilterObjects=652
+
+===== Precedence check: is there a Block rule that wins over Allow for our traffic? =====
+Policy reminder from docs: Block rules are evaluated before Allow rules; an enabled block match drops the packet regardless of allow rules.
+Enabled inbound Block rules targeting interpreter binaries:
+  en=True prof=Public app=C:\users\admin\.dsh\mobile-access\components\iroh\0.1.0-alpha.1\dsh-mobile-iroh-host-win32-x64.exe
+  en=True prof=Public app=C:\users\admin\appdata\local\123pan\3.3.1\123pan.exe
+  en=True prof=Public app=C:\users\admin\appdata\local\123pan\3.3.1\123pan.exe
+  en=True prof=Private, Public app=C:\windows\system32\windowspowershell\v1.0\powershell.exe
+  en=True prof=Private, Public app=C:\windows\system32\windowspowershell\v1.0\powershell.exe
+COMPLETE

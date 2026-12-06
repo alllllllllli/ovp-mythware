@@ -1,0 +1,61 @@
+{
+    "host":  "DESKTOP-69B5N6N",
+    "when":  "2026-12-06T04:19:35.5632776+08:00",
+    "isAdmin":  true,
+    "user":  "DESKTOP-69B5N6N\\admin",
+    "ipv4":  [
+                 "192.168.100.165/24 if=12 ��̫�� origin=Dhcp",
+                 "172.24.112.13/24 if=24 wwnet0 origin=Manual",
+                 "127.0.0.1/8 if=1 Loopback Pseudo-Interface 1 origin=WellKnown"
+             ],
+    "adapters":  [
+                     "��̫�� idx=12 idx2=12 status=Up speed=10 Gbps mac=70-DC-C5-61-2C-96",
+                     "wwnet0 idx=24 idx2=24 status=Up speed=100 Gbps mac="
+                 ],
+    "student":  [
+                    "7720 start=2026-12-05T16:22:02.8866350+08:00 resp=True ws=87.9MB path=c:\\Program Files (x86)\\Mythware\\������ù���ϵͳ���V6.0 2016 ������\\StudentMain.exe"
+                ],
+    "udp_4705":  [
+                     "192.168.100.165:4705 pid=7720 proc=StudentMain"
+                 ],
+    "udp_5512":  [
+                     "192.168.100.165:5512 pid=7720 proc=StudentMain"
+                 ],
+    "udp_4809":  [
+                     "192.168.100.165:4809 pid=7720 proc=StudentMain"
+                 ],
+    "bind":  [
+                 "any:4705 reuse=False ok=True errno= msg=bound=0.0.0.0:4705",
+                 "any:4705 reuse=True ok=True errno= msg=bound=0.0.0.0:4705",
+                 "192.168.100.165:4705 reuse=False ok=False errno=10048 msg=ʹ�á�1�����������á�Bind��ʱ�����쳣:��ͨ��ÿ���׽��ֵ�ַ(Э��/�����ַ/�˿�)ֻ����ʹ��һ�Ρ���",
+                 "172.24.112.13:4705 reuse=False ok=True errno= msg=bound=172.24.112.13:4705",
+                 "any:5512 reuse=False ok=True errno= msg=bound=0.0.0.0:5512",
+                 "any:5512 reuse=True ok=True errno= msg=bound=0.0.0.0:5512",
+                 "192.168.100.165:5512 reuse=False ok=False errno=10048 msg=ʹ�á�1�����������á�Bind��ʱ�����쳣:��ͨ��ÿ���׽��ֵ�ַ(Э��/�����ַ/�˿�)ֻ����ʹ��һ�Ρ���",
+                 "172.24.112.13:5512 reuse=False ok=True errno= msg=bound=172.24.112.13:5512"
+             ],
+    "mcast":  [
+                  "if=12 grp=225.2.2.1 JOIN_OK",
+                  "if=12 grp=239.255.255.250 JOIN_OK",
+                  "if=24 grp=225.2.2.1 JOIN_OK",
+                  "if=24 grp=239.255.255.250 JOIN_OK",
+                  "if=12 MulticastOption+listen5512 BIND5512_JOIN_OK",
+                  "if=24 MulticastOption+listen5512 BIND5512_JOIN_OK"
+              ],
+    "tools":  {
+                  "pktmon":  "pktmon : 未知命令�?-version”。参�?pktmon \b 帮助�?\r\n����λ�� ��:134 �ַ�: 28\r\n+ try { $out.tools.pktmon = (pktmon --version 2\u003e\u00261 | Out-String).Trim() ...\r\n+                            ~~~~~~~~~~~~~~~~~~~~~\r\n    + CategoryInfo          : NotSpecified: (未知命令�?-version”。参�?pktmon \b 帮助�?:String) [], RemoteException\r\n    + FullyQualifiedErrorId : NativeCommandError",
+                  "netsh":  "C:\\Windows\\system32\\netsh.exe",
+                  "netstat":  "C:\\Windows\\system32\\NETSTAT.EXE",
+                  "tshark":  "\u003cabsent\u003e",
+                  "dumpcap":  "\u003cabsent\u003e",
+                  "sc":  "",
+                  "schtasks":  "C:\\Windows\\system32\\schtasks.exe",
+                  "wevtutil":  "C:\\Windows\\system32\\wevtutil.exe",
+                  "netsh_probe":  "Idx     Met         MTU          ״̬                ����\r | ---  ----------  ----------  ------------  ---------------------------\r |   1          75  4294967295  connected     Loopback Pseudo-Interface 1\r"
+              },
+    "mcast_groups":  [
+                         "12 ��̫��",
+                         "24 wwnet0",
+                         "1 Loopback Pseudo-Interface 1"
+                     ]
+}

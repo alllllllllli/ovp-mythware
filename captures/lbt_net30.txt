@@ -1,0 +1,291 @@
+﻿=== bin\LibNET30.dll size 193312 ImageBase 10000000 ===
+  .text    VA=00001000 VSize=0001f000 Raw=00001000 RSize=0001f000
+  .rdata   VA=00020000 VSize=00009000 Raw=00020000 RSize=00009000
+  .data    VA=00029000 VSize=000114fc Raw=00029000 RSize=00001000
+  .rsrc    VA=0003b000 VSize=00001000 Raw=0002a000 RSize=00001000
+  .reloc   VA=0003c000 VSize=00002000 Raw=0002b000 RSize=00002000
+
+=== IMPORTS ===
+ -- WS2_32.dll (38)
+    100201bc WSACloseEvent
+    100201c0 WSASetEvent
+    100201c4 WSAResetEvent
+    100201c8 WSAEventSelect
+    100201cc WSAEnumNetworkEvents
+    100201d0 closesocket
+    100201d4 bind
+    100201d8 setsockopt
+    100201dc listen
+    100201e0 WSASend
+    100201e4 WSARecv
+    100201e8 shutdown
+    100201ec WSASendTo
+    100201f0 WSARecvFrom
+    100201f4 WSASocketW
+    100201f8 socket
+    100201fc send
+    10020200 __WSAFDIsSet
+    10020204 select
+    10020208 recv
+    1002020c connect
+    10020210 ioctlsocket
+    10020214 WSAAsyncGetHostByName
+    10020218 WSACancelAsyncRequest
+    1002021c inet_ntoa
+    10020220 WSAIoctl
+    10020224 WSACleanup
+    10020228 WSAStartup
+    1002022c getsockopt
+    10020230 sendto
+    10020234 recvfrom
+    10020238 WSACreateEvent
+    1002023c ntohs
+    10020240 htonl
+    10020244 htons
+    10020248 inet_addr
+    1002024c ntohl
+    10020250 WSAGetLastError
+ -- MSWSOCK.dll (1)
+    10020184 AcceptEx
+ -- KERNEL32.dll (44)
+ -- USER32.dll (11)
+ -- MSVCR80.dll (47)
+ -- MSVCP80.dll (3)
+
+=== EXPORTS (filtered) ===
+  10003840 ??0CAsyncClientSocket@@QAE@ABV0@@Z
+  10007380 ??0CAsyncClientSocket@@QAE@XZ
+  100021e0 ??0CAsyncSocket@@QAE@ABV0@@Z
+  10004720 ??0CAsyncSocket@@QAE@XZ
+  100022d0 ??0CAsyncTCPSocket@@QAE@ABV0@@Z
+  10002290 ??0CAsyncTCPSocket@@QAE@XZ
+  100023d0 ??0CAsyncUDPSocket@@QAE@ABV0@@Z
+  10002390 ??0CAsyncUDPSocket@@QAE@XZ
+  100030e0 ??0CClientSocket@@QAE@ABV0@@Z
+  10006440 ??0CClientSocket@@QAE@XZ
+  10002920 ??0CIpAddress@@QAE@ABUsockaddr_in@@@Z
+  100028f0 ??0CIpAddress@@QAE@ABV0@@Z
+  10002950 ??0CIpAddress@@QAE@KG@Z
+  100041d0 ??0CIpAddress@@QAE@PBDG@Z
+  10004210 ??0CIpAddress@@QAE@PB_WG@Z
+  100028b0 ??0CIpAddress@@QAE@XZ
+  10002d30 ??0CNetworkEvent@@QAE@ABV0@@Z
+  10002d10 ??0CNetworkEvent@@QAE@PAX@Z
+  10002cf0 ??0CNetworkEvent@@QAE@XZ
+  10002f20 ??0CUDPSocket@@QAE@ABV0@@Z
+  10002e80 ??0CUDPSocket@@QAE@XZ
+  10008b20 ??1CAsyncClientSocket@@UAE@XZ
+  100054e0 ??1CAsyncSocket@@UAE@XZ
+  100022b0 ??1CAsyncTCPSocket@@UAE@XZ
+  100023b0 ??1CAsyncUDPSocket@@UAE@XZ
+  10007370 ??1CClientSocket@@UAE@XZ
+  10002990 ??1CIpAddress@@UAE@XZ
+  10004260 ??1CNetworkEvent@@UAE@XZ
+  10002fe0 ??1CUDPSocket@@UAE@XZ
+  100039a0 ??4CAsyncClientSocket@@QAEAAV0@ABV0@@Z
+  10002200 ??4CAsyncSocket@@QAEAAV0@ABV0@@Z
+  100022f0 ??4CAsyncTCPSocket@@QAEAAV0@ABV0@@Z
+  10002400 ??4CAsyncUDPSocket@@QAEAAV0@ABV0@@Z
+  10003100 ??4CClientSocket@@QAEAAV0@ABV0@@Z
+  10002cc0 ??4CIpAddress@@QAEABV0@ABV0@@Z
+  10002e60 ??4CNetworkEvent@@QAEABV0@ABV0@@Z
+  10002650 ??4CSocketUtils@@QAEAAV0@ABV0@@Z
+  10003090 ??4CUDPSocket@@QAEABV0@ABV0@@Z
+  10002cb0 ??BCIpAddress@@QBEABUsockaddr_in@@XZ
+  10002d60 ??BCNetworkEvent@@QBEQAXXZ
+  10003080 ??BCUDPSocket@@QBE?BIXZ
+  1002038c ??_7CAsyncClientSocket@@6B@
+  10020330 ??_7CAsyncSocket@@6B@
+  10020338 ??_7CAsyncTCPSocket@@6B@
+  10020340 ??_7CAsyncUDPSocket@@6B@
+  1002036c ??_7CClientSocket@@6B@
+  10020354 ??_7CIpAddress@@6B@
+  1002035c ??_7CNetworkEvent@@6B@
+  10020364 ??_7CUDPSocket@@6B@
+  100048e0 ?AcceptEx@CAsyncTCPSocket@@QAEHPAVCAsyncSocket@@PAXKKKPAVCIOOverlapped@@@Z
+  10001e10 ?AddRef@CTask@@UAEJXZ
+  10001500 ?AddRef@CTaskOverlapped@@UAEJXZ
+  10008640 ?AsyncRequest@CAsyncClientSocket@@UAEHKKKPAKPAX@Z
+  100021b0 ?Attach@CAsyncSocket@@QAEXI@Z
+  10004750 ?Bind@CAsyncSocket@@QAEHKG@Z
+  100064b0 ?Bind@CClientSocket@@QAEHKG@Z
+  10006ae0 ?Connect@CAsyncClientSocket@@UAEHKG@Z
+  100068d0 ?Connect@CClientSocket@@UAEHKGK@Z
+  10004980 ?ConnectEx@CAsyncTCPSocket@@QAEHKGPAVCIOOverlapped@@@Z
+  10006a70 ?Create@CAsyncClientSocket@@UAEHXZ
+  100054f0 ?Create@CAsyncSocket@@QAEHH@Z
+  100022c0 ?Create@CAsyncTCPSocket@@QAEHXZ
+  100023c0 ?Create@CAsyncUDPSocket@@QAEHXZ
+  10006450 ?Create@CClientSocket@@UAEHXZ
+  10004020 ?Create@CHostNameResolver@@QAEHXZ
+  10002d70 ?Create@CNetworkEvent@@QAEHXZ
+  10007440 ?Create@CStreamRingBuffer@@QAEHH@Z
+  1000bea0 ?Create@CTaskOverlappedPool@@QAEHXZ
+  100162f0 ?Create@CTaskQueue@@QAEHH@Z
+  10016e30 ?Create@CTimeoutHeap@@QAEHHHH@Z
+  100192e0 ?Create@CUDPSocket@@QAEHABVCIpAddress@@@Z
+  100082a0 ?Deinitialize@CAsyncClientSocket@@QAEXXZ
+  10007db0 ?Destroy@CAsyncClientSocket@@UAEXXZ
+  10004730 ?Destroy@CAsyncSocket@@QAEXXZ
+  10006490 ?Destroy@CClientSocket@@UAEXXZ
+  10002d90 ?Destroy@CNetworkEvent@@QAEHXZ
+  10018bf0 ?Destroy@CUDPSocket@@QAEHXZ
+  100021c0 ?Detach@CAsyncSocket@@QAEIXZ
+  10018d90 ?DisableBroadcast@CUDPSocket@@QAEHXZ
+  10019e10 ?DisablePrioritySend@CUDPSocket@@SAXXZ
+  10004c60 ?DoneConnectEx@CAsyncTCPSocket@@SAXXZ
+  10014090 ?EmptyLocalInterfaceInfo@CSocketUtils@@KAXXZ
+  10004d80 ?EnableBroadcast@CAsyncUDPSocket@@QAEHH@Z
+  10018d50 ?EnableBroadcast@CUDPSocket@@QAEHXZ
+  1001a010 ?EnablePrioritySend@CUDPSocket@@SAHXZ
+  10002e30 ?EnumNetworkEvents@CNetworkEvent@@QAEHAAU_WSANETWORKEVENTS@@@Z
+  100029e0 ?GetAddressString@CIpAddress@@QBEHPADAAK@Z
+  10002a90 ?GetAddressString@CIpAddress@@QBEHPA_WAAK@Z
+  10014290 ?GetBroadcastIPAddr@CSocketUtils@@SAKK@Z
+  10002630 ?GetConnectEx@CSocketUtils@@SAP6GHIPBUsockaddr@@HPAXKPAKPAU_OVERLAPPED@@@ZXZ
+  10002640 ?GetDisconnectEx@CSocketUtils@@SAP6GHIPAU_OVERLAPPED@@KK@ZXZ
+  100021d0 ?GetErrorNo@CAsyncSocket@@IAEHXZ
+  100030d0 ?GetErrorNo@CClientSocket@@IAEHXZ
+  100030c0 ?GetHandle@CClientSocket@@QAEIXZ
+  10002d50 ?GetHandle@CNetworkEvent@@QBEQAXXZ
+  10003070 ?GetHandle@CUDPSocket@@QBE?BIXZ
+  100021a0 ?GetIOHandle@CAsyncSocket@@QAEPAXXZ
+  1000b5c0 ?GetInterface@CIpAddress@@SAHAAKH@Z
+  100029d0 ?GetIpAddress@CIpAddress@@QBEKXZ
+  10002580 ?GetLocalIPAddr@CSocketUtils@@SAKH@Z
+  10003040 ?GetLocalInterface@CUDPSocket@@QBEHAAVCIpAddress@@@Z
+  100142f0 ?GetLocalInterfaceInfo@CSocketUtils@@KAHXZ
+  10018a80 ?GetLoopback@CUDPSocket@@QBEHAAH@Z
+  1000b5b0 ?GetNumInterface@CIpAddress@@SAHXZ
+  10002500 ?GetNumLocalIPAddrs@CSocketUtils@@SAHXZ
+  10002b40 ?GetPort@CIpAddress@@QBEGXZ
+  10018b70 ?GetRecvBufferSize@CUDPSocket@@QBEHAAH@Z
+  10018af0 ?GetSendBufferSize@CUDPSocket@@QBEHAAH@Z
+  10007410 ?GetSendQueueCount@CAsyncClientSocket@@UAEHXZ
+  100029a0 ?GetSockAddr@CIpAddress@@QBEHAAUsockaddr_in@@@Z
+  10006ac0 ?GetSocketIOState@CAsyncClientSocket@@QAEHXZ
+  10006aa0 ?GetSocketState@CAsyncClientSocket@@QAE?AW4STATE@1@XZ
+  10018a10 ?GetTTL@CUDPSocket@@QBEHAAH@Z
+  10014130 ?IPAddrToString@CSocketUtils@@SAHKPAD@Z
+  10014180 ?IPAddrToString@CSocketUtils@@SAHKPA_W@Z
+  100031c0 ?InProcessThread@CAsyncClientSocket@@QAEHXZ
+  10005530 ?InitConnectEx@CAsyncTCPSocket@@SAHXZ
+  10008130 ?Initialize@CAsyncClientSocket@@QAEHXZ
+  10014610 ?Initialize@CSocketUtils@@SAHXZ
+  10014450 ?InitializeExtensionFunctions@CSocketUtils@@SAHXZ
+  10002c90 ?IsBroadcastAddress@CIpAddress@@QBEHXZ
+  10002c30 ?IsCalssC@CIpAddress@@QBEHXZ
+  10002bf0 ?IsClassA@CIpAddress@@QBEHXZ
+  10002c10 ?IsClassB@CIpAddress@@QBEHXZ
+  10002c50 ?IsClassD@CIpAddress@@QBEHXZ
+  100140e0 ?IsLocalIPAddr@CSocketUtils@@SAHK@Z
+  10002c70 ?IsMulticastAddress@CIpAddress@@QBEHXZ
+  100024d0 ?IsMulticastIPAddr@CSocketUtils@@SAHK@Z
+  10004cb0 ?JoinMulticastGroup@CAsyncUDPSocket@@QAEHKK@Z
+  10018c20 ?JoinMulticastGroup@CUDPSocket@@QAEHABVCIpAddress@@0@Z
+  10019380 ?JoinMulticastGroup@CUDPSocket@@QAEHABVCIpAddress@@@Z
+  10004d30 ?LeaveMulticastGroup@CAsyncUDPSocket@@QAEHXZ
+  10018cf0 ?LeaveMulticastGroup@CUDPSocket@@QAEHXZ
+  100048b0 ?Listen@CAsyncTCPSocket@@QAEHH@Z
+  10003250 ?OnConnectFailed@CAsyncClientSocket@@IAEXH@Z
+  100031e0 ?OnConnectSuccessful@CAsyncClientSocket@@IAEXXZ
+  10003640 ?OnDataArrived@CAsyncClientSocket@@IAEXPAXH@Z
+  100036b0 ?OnDataSended@CAsyncClientSocket@@IAEXPAXH@Z
+  100034f0 ?OnReceiveFailed@CAsyncClientSocket@@IAEXH@Z
+  10003480 ?OnReceiveSuccessful@CAsyncClientSocket@@IAEXXZ
+  100037a0 ?OnRequest@CAsyncClientSocket@@IAEKKKK@Z
+  100033a0 ?OnSendAborted@CAsyncClientSocket@@IAEXPAXH@Z
+  10003410 ?OnSendFailed@CAsyncClientSocket@@IAEXH@Z
+  100032c0 ?OnSendSuccessful@CAsyncClientSocket@@IAEXXZ
+  10003330 ?OnSendSuccessfulEx@CAsyncClientSocket@@IAEXPAXH@Z
+  100035d0 ?OnShutdownFailed@CAsyncClientSocket@@IAEXH@Z
+  10003560 ?OnShutdownSuccessful@CAsyncClientSocket@@IAEXXZ
+  10003720 ?OnTimeout@CAsyncClientSocket@@IAEXKKK@Z
+  1001a040 ?PrioritySend@CUDPSocket@@QAEHPBXKAAKABVCIpAddress@@W4_PRIORITY@1@@Z
+  1000c490 ?RMCreateFrameAssembler@@YAPAVIFrameAssembler@@KPAVICallback@1@K@Z
+  1000c250 ?RMCreateGroupReceiver@@YAPAVIReliableMulticastGroupReceiver@@PAVICallback@1@PAX@Z
+  1000c1c0 ?RMCreateReceiver@@YAPAVIReliableMulticastReceiver@@PAVICallback@1@K@Z
+  1000c150 ?RMCreateSender@@YAPAVIReliableMulticastSender@@XZ
+  10006c20 ?Receive@CAsyncClientSocket@@UAEHPAXK@Z
+  10004bc0 ?Receive@CAsyncTCPSocket@@QAEHPAU_WSABUF@@KPAKPAVCIOOverlapped@@@Z
+  100067d0 ?Receive@CClientSocket@@QAEHPAXKPAKK@Z
+  10006a60 ?Receive@CClientSocket@@UAEHPAXKK@Z
+  10018e10 ?Receive@CUDPSocket@@QAEHPBXKAAKAAVCIpAddress@@@Z
+  10018ef0 ?ReceiveEx@CUDPSocket@@QAEHPAU_WSABUF@@KAAKAAVCIpAddress@@@Z
+  10004f30 ?ReceiveFrom@CAsyncUDPSocket@@QAEHPAU_WSABUF@@KPAKPAUsockaddr@@PAHPAVCIOOverlapped@@@Z
+  100145e0 ?RefreshLocalInterfaceInfo@CSocketUtils@@SAHXZ
+  10006cc0 ?RegisterTimeout@CAsyncClientSocket@@UAEXKKKK@Z
+  10002dd0 ?Reset@CNetworkEvent@@QAEHXZ
+  10002df0 ?Select@CNetworkEvent@@QAEHIJ@Z
+  100083b0 ?Send@CAsyncClientSocket@@UAEHPAXK@Z
+  10004b30 ?Send@CAsyncTCPSocket@@QAEHPAU_WSABUF@@KPAKPAVCIOOverlapped@@@Z
+  100066c0 ?Send@CClientSocket@@QAEHPAXKPAKK@Z
+  10006a50 ?Send@CClientSocket@@UAEHPAXKK@Z
+  1001a0a0 ?Send@CUDPSocket@@QAEHPBXKAAKABVCIpAddress@@@Z
+  10018eb0 ?SendEx@CUDPSocket@@QAEHPAU_WSABUF@@KAAKABVCIpAddress@@@Z
+  10018dd0 ?SendInternal@CUDPSocket@@IAEHPBXKAAKABVCIpAddress@@@Z
+  10004e40 ?SendTo@CAsyncUDPSocket@@QAEHPAU_WSABUF@@KPAKKGPAVCIOOverlapped@@@Z
+  10002db0 ?Set@CNetworkEvent@@QAEHXZ
+  10002b80 ?SetAddressString@CIpAddress@@QAEHQBD@Z
+  10002ba0 ?SetAddressString@CIpAddress@@QAEHQB_W@Z
+  10003190 ?SetCallback@CAsyncClientSocket@@QAEXPAVICallback@1@@Z
+  10002bc0 ?SetIpAddress@CIpAddress@@QAEHK@Z
+  10004af0 ?SetKeepAlive@CAsyncTCPSocket@@QAEHH@Z
+  10006650 ?SetKeepAlive@CClientSocket@@QAEHH@Z
+  10004dc0 ?SetLoopback@CAsyncUDPSocket@@QAEHH@Z
+  10018ac0 ?SetLoopback@CUDPSocket@@QAEHH@Z
+  10004ab0 ?SetNoDelay@CAsyncTCPSocket@@QAEHH@Z
+  10006610 ?SetNoDelay@CClientSocket@@QAEHH@Z
+  10002bd0 ?SetPort@CIpAddress@@QAEHG@Z
+  10004870 ?SetRecvBufferSize@CAsyncSocket@@QAEHH@Z
+  100065d0 ?SetRecvBufferSize@CClientSocket@@QAEHH@Z
+  10018bb0 ?SetRecvBufferSize@CUDPSocket@@QAEHH@Z
+  100047f0 ?SetReuseAddr@CAsyncSocket@@QAEHH@Z
+  10006550 ?SetReuseAddr@CClientSocket@@QAEHH@Z
+  10004830 ?SetSendBufferSize@CAsyncSocket@@QAEHH@Z
+  10006590 ?SetSendBufferSize@CClientSocket@@QAEHH@Z
+  10018b30 ?SetSendBufferSize@CUDPSocket@@QAEHH@Z
+  10002b50 ?SetSockAddr@CIpAddress@@QAEHABUsockaddr_in@@@Z
+  10004e00 ?SetTTL@CAsyncUDPSocket@@QAEHH@Z
+  10018a50 ?SetTTL@CUDPSocket@@QAEHH@Z
+  10004c80 ?Shutdown@CAsyncTCPSocket@@QAEHXZ
+  10006690 ?Shutdown@CClientSocket@@QAEHXZ
+  100024f0 ?StringToIPAddr@CSocketUtils@@SAKPBD@Z
+  100141f0 ?StringToIPAddr@CSocketUtils@@SAKPB_W@Z
+  10008500 ?SyncRequest@CAsyncClientSocket@@UAEHKKKPAK@Z
+  10006e40 ?ThreadProc@CAsyncClientSocket@@KGKPAX@Z
+  10008770 ?ThreadProc@CAsyncClientSocket@@MAEKXZ
+  10006e50 ?TryReceive@CAsyncClientSocket@@IAEXXZ
+  10007e90 ?TrySend@CAsyncClientSocket@@IAEXXZ
+  100145b0 ?Uninitialize@CSocketUtils@@SAXXZ
+  10006d50 ?UnregisterTimeout@CAsyncClientSocket@@UAEXK@Z
+  10006dc0 ?UnregisterTimeout@CAsyncClientSocket@@UAEXKK@Z
+  100299f8 ?m_bExtFunctionInitialized@CSocketUtils@@1HA
+  100299d0 ?m_csThreadLock@CSocketUtils@@1U_RTL_CRITICAL_SECTION@@A
+  100299fc ?m_lpfnConnectEx@CSocketUtils@@1P6GHIPBUsockaddr@@HPAXKPAKPAU_OVERLAPPED@@@ZA
+  10029a00 ?m_lpfnDisconnectEx@CSocketUtils@@1P6GHIPAU_OVERLAPPED@@KK@ZA
+  100299e8 ?m_nInitializeCount@CSocketUtils@@1HA
+  100299ec ?m_nNumLocalIPAddrs@CSocketUtils@@1HA
+  100299c8 ?m_pConnectQueue@CAsyncTCPSocket@@1PAVCConnectQueue@@A
+  100299f4 ?m_pdwBroadcastIPAddrs@CSocketUtils@@1PAKA
+  100299f0 ?m_pdwLocalIPAddrs@CSocketUtils@@1PAKA
+
+=== STRINGS: dotted IPs / tag-like ===
+
+=== IMM SWEEP (multicast addresses, optnames, ports) ===
+ -- 225.2.2.1/224.50.50.42
+    010202e1 -> -
+    2a3232e0 -> -
+    e1020201 -> -
+    2a323232 -> -
+ -- optnames 4/9/11/12
+    00000004 -> 0021c5, 002da3, 004279, 004489, 0044fe, 004bf0, 004f66, 005bd5, 005cd5, 007911, 0079e1, 00956b
+    00000009 -> 01bed3, 01ceec, 01d247, 023240
+    0000000b -> 01bea1
+    0000000c -> 005be3, 005ce3, 006f7c, 007480, 009b03, 009c43, 009d02, 00aedc, 00af6c, 00c355, 00c442, 00c472
+ -- ports
+    00001588 -> -
+    00001261 -> -
+    000012c9 -> -
+    0000e755 -> -
+    0000e756 -> -

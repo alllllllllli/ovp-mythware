@@ -1,0 +1,245 @@
+﻿probe start 2026-12-05T22:57:11.5721592+08:00 pid=8036 session=1 user=admin
+screen=0,0 1280x800
+png=238517
+--- windows ---
+131132|pid=8628|vis=False|class=GDI+ Hook Window Class|title=GDI+ Window (TabTip.exe)|rect=0,0,1,1
+65660|pid=3852|vis=False|class=GDI+ Hook Window Class|title=GDI+ Window (GameViewerServer.exe)|rect=0,0,1,1
+65808|pid=5636|vis=False|class=tooltips_class32|title=|rect=386,738,447,760
+131310|pid=5636|vis=False|class=tooltips_class32|title=|rect=6,738,43,760
+65850|pid=5636|vis=False|class=tooltips_class32|title=|rect=1208,738,1280,760
+65820|pid=5636|vis=False|class=tooltips_class32|title=|rect=1072,738,1169,760
+919750|pid=5636|vis=False|class=tooltips_class32|title=|rect=0,0,0,0
+65980|pid=5636|vis=False|class=ForegroundStaging|title=|rect=0,0,0,0
+65924|pid=5636|vis=False|class=ForegroundStaging|title=|rect=0,0,0,0
+65846|pid=5636|vis=False|class=tooltips_class32|title=|rect=0,0,0,0
+65842|pid=5636|vis=False|class=tooltips_class32|title=|rect=0,0,0,0
+65838|pid=5636|vis=False|class=tooltips_class32|title=|rect=0,0,0,0
+65812|pid=5636|vis=False|class=tooltips_class32|title=|rect=0,0,0,0
+65794|pid=5636|vis=False|class=tooltips_class32|title=|rect=0,0,0,0
+65778|pid=5636|vis=False|class=tooltips_class32|title=|rect=0,0,0,0
+65874|pid=5636|vis=False|class=TaskListThumbnailWnd|title=|rect=0,552,1280,774
+65872|pid=5636|vis=False|class=tooltips_class32|title=|rect=563,738,666,760
+65858|pid=5636|vis=False|class=tooltips_class32|title=|rect=0,0,0,0
+65854|pid=5636|vis=False|class=tooltips_class32|title=|rect=0,0,0,0
+131294|pid=5636|vis=True|class=Shell_TrayWnd|title=|rect=0,760,1280,800
+132916|pid=11232|vis=True|class=Afx:00400000:b|title=|rect=364,-62,881,48
+65856|pid=5636|vis=False|class=tooltips_class32|title=|rect=1036,618,1181,640
+65822|pid=5636|vis=False|class=NotifyIconOverflowWindow|title=|rect=1000,640,1120,760
+66122|pid=5636|vis=False|class=ATL:00007FFE25898280|title=|rect=0,0,0,0
+66116|pid=5636|vis=False|class=SystemTray_Main|title=电池指示器|rect=0,0,14,14
+66172|pid=5636|vis=False|class=ATL:00007FFE1BDFB210|title=Network Flyout|rect=0,0,0,0
+66168|pid=5636|vis=False|class=PNIHiddenWnd|title=|rect=0,0,136,39
+1114964|pid=10032|vis=False|class=Qt51519QWindowToolTipSaveBits|title=GameViewer|rect=1058,19,1094,38
+395540|pid=10496|vis=False|class=SDL_app|title=连连控|rect=1244,652,1280,688
+65890|pid=5636|vis=False|class=tooltips_class32|title=|rect=35,188,103,210
+132914|pid=11232|vis=False|class=Afx:00400000:b|title=|rect=383,-62,897,48
+132912|pid=11232|vis=False|class=Afx:00400000:b|title=|rect=0,-62,352,48
+524910|pid=11232|vis=False|class=Afx:01B10000:3|title=Clock|rect=-19,34,123,176
+132360|pid=11232|vis=False|class=Afx:01E90000:20b:00050791:00000000:00000000|title=Capture Wnd|rect=0,0,1280,800
+132680|pid=11232|vis=False|class=Afx:01E90000:20b:00050791:00000000:00000000|title=Capture Wnd|rect=0,0,1280,800
+197744|pid=11232|vis=False|class=tooltips_class32|title=|rect=0,0,0,0
+263330|pid=11232|vis=False|class=tooltips_class32|title=|rect=0,0,0,0
+197936|pid=11232|vis=False|class=tooltips_class32|title=|rect=0,0,0,0
+197992|pid=11232|vis=False|class=tooltips_class32|title=|rect=0,0,0,0
+197994|pid=11232|vis=False|class=tooltips_class32|title=|rect=0,0,0,0
+198060|pid=11232|vis=False|class=tooltips_class32|title=|rect=0,0,0,0
+197954|pid=11232|vis=False|class=tooltips_class32|title=|rect=0,0,0,0
+198152|pid=11232|vis=False|class=tooltips_class32|title=|rect=0,0,0,0
+198136|pid=11232|vis=False|class=tooltips_class32|title=|rect=0,0,0,0
+198242|pid=11232|vis=False|class=tooltips_class32|title=|rect=0,0,0,0
+197952|pid=11232|vis=False|class=tooltips_class32|title=|rect=0,0,0,0
+197710|pid=11232|vis=False|class=tooltips_class32|title=|rect=0,0,0,0
+263194|pid=11232|vis=False|class=tooltips_class32|title=|rect=0,0,0,0
+328318|pid=5636|vis=False|class=Windows.UI.Core.CoreWindow|title=Window|rect=0,0,1280,760
+656126|pid=3900|vis=True|class=ConsoleWindowClass|title=管理员: Windows PowerShell|rect=199,14,1072,764
+1179672|pid=8036|vis=False|class=GDI+ Hook Window Class|title=GDI+ Window (powershell.exe)|rect=0,0,1,1
+1049462|pid=7036|vis=True|class=Notepad|title=*新建文本文档 - 记事本|rect=301,53,1261,602
+655746|pid=4332|vis=True|class=ConsoleWindowClass|title=管理员: Windows PowerShell|rect=156,61,1029,800
+65910|pid=5636|vis=False|class=ApplicationManager_DesktopShellWindow|title=|rect=0,0,0,0
+460746|pid=2500|vis=True|class=Windows.UI.Core.CoreWindow|title=Cortana|rect=0,33,500,740
+459598|pid=7832|vis=False|class=PseudoConsoleWindow|title=|rect=0,0,136,39
+328524|pid=3864|vis=False|class=PseudoConsoleWindow|title=|rect=0,0,136,39
+656350|pid=9288|vis=False|class=PseudoConsoleWindow|title=|rect=0,0,136,39
+197606|pid=2880|vis=False|class=PseudoConsoleWindow|title=|rect=0,0,136,39
+328672|pid=8080|vis=False|class=PseudoConsoleWindow|title=|rect=0,0,136,39
+197592|pid=2756|vis=False|class=ConsoleWindowClass|title=C:\Program Files\Netease\GameViewer\bin\uuyc-mux.exe|rect=78,78,1071,597
+1640610|pid=7748|vis=False|class=PseudoConsoleWindow|title=|rect=0,0,136,39
+328606|pid=10032|vis=False|class=Qt51519QWindowIcon|title=网易UU远程|rect=180,40,1100,720
+395538|pid=10496|vis=False|class=SDL_app|title=|rect=0,0,136,39
+131418|pid=11232|vis=False|class=tooltips_class32|title=|rect=359,283,614,322
+132844|pid=11232|vis=False|class=tooltips_class32|title=|rect=1005,137,1042,159
+132836|pid=11232|vis=False|class=tooltips_class32|title=|rect=1016,104,1094,126
+328692|pid=11232|vis=False|class=tooltips_class32|title=|rect=1076,239,1113,261
+198572|pid=11232|vis=False|class=#32770|title=等待连接列表|rect=369,146,912,615
+198538|pid=11232|vis=False|class=#32770|title=请求帮助|rect=396,188,884,573
+198460|pid=11232|vis=False|class=tooltips_class32|title=|rect=0,0,0,0
+132926|pid=11232|vis=False|class=tooltips_class32|title=|rect=0,0,0,0
+132944|pid=11232|vis=False|class=tooltips_class32|title=|rect=0,0,0,0
+132946|pid=11232|vis=False|class=tooltips_class32|title=|rect=0,0,0,0
+132660|pid=11232|vis=False|class=#32770|title=学生端属性|rect=450,196,831,604
+132430|pid=11232|vis=False|class=#32770|title=|rect=343,159,937,601
+197650|pid=11232|vis=False|class=#32770|title=|rect=343,159,937,601
+132832|pid=11232|vis=False|class=tooltips_class32|title=|rect=0,0,0,0
+132840|pid=11232|vis=False|class=tooltips_class32|title=|rect=0,0,0,0
+197642|pid=11232|vis=False|class=tooltips_class32|title=|rect=0,0,0,0
+197638|pid=11232|vis=False|class=tooltips_class32|title=|rect=0,0,0,0
+132260|pid=11232|vis=False|class=tooltips_class32|title=|rect=0,0,0,0
+132394|pid=11232|vis=False|class=tooltips_class32|title=|rect=0,0,0,0
+132386|pid=11232|vis=False|class=tooltips_class32|title=|rect=0,0,0,0
+132374|pid=11232|vis=False|class=Afx:01E90000:23:00010003:00000000:00000000|title=|rect=0,0,0,0
+132362|pid=11232|vis=False|class=Afx:01E90000:23:00010003:00000000:00000000|title=|rect=0,0,326,300
+132366|pid=11232|vis=False|class=Afx:01E90000:23:00010003:00000000:00000000|title=|rect=0,0,325,365
+132368|pid=11232|vis=False|class=Afx:01E90000:23:00010003:00000000:00000000|title=鸟瞰图|rect=0,0,300,150
+132870|pid=11232|vis=False|class=Afx:01E90000:20b:00010003:00000000:00000000|title=|rect=0,0,326,300
+132860|pid=11232|vis=False|class=tooltips_class32|title=|rect=0,0,0,0
+132858|pid=11232|vis=False|class=Afx:01E90000:3:00010003:00000000:00000000|title=|rect=0,0,128,200
+132854|pid=11232|vis=False|class=tooltips_class32|title=|rect=0,0,0,0
+132852|pid=11232|vis=False|class=Afx:01E90000:3:00010003:00000000:00000000|title=|rect=0,0,204,194
+132866|pid=11232|vis=False|class=tooltips_class32|title=|rect=0,0,0,0
+132864|pid=11232|vis=False|class=Afx:01E90000:3:00010003:00000000:00000000|title=|rect=0,0,335,62
+132896|pid=11232|vis=False|class=tooltips_class32|title=|rect=0,0,0,0
+132894|pid=11232|vis=False|class=Afx:01E90000:3:00010003:00000000:00000000|title=|rect=0,0,336,62
+132602|pid=11232|vis=False|class=tooltips_class32|title=|rect=0,0,0,0
+132634|pid=11232|vis=False|class=tooltips_class32|title=|rect=0,0,0,0
+132636|pid=11232|vis=False|class=Afx:01E90000:23:00010003:00000000:00000000|title=|rect=0,0,0,0
+132682|pid=11232|vis=False|class=Afx:01E90000:23:00010003:00000000:00000000|title=|rect=0,0,326,300
+132686|pid=11232|vis=False|class=Afx:01E90000:23:00010003:00000000:00000000|title=|rect=0,0,325,365
+132688|pid=11232|vis=False|class=Afx:01E90000:23:00010003:00000000:00000000|title=鸟瞰图|rect=0,0,300,150
+132772|pid=11232|vis=False|class=Afx:01E90000:20b:00010003:00000000:00000000|title=|rect=0,0,326,300
+198598|pid=11232|vis=False|class=tooltips_class32|title=|rect=0,0,0,0
+132792|pid=11232|vis=False|class=Afx:01E90000:3:00010003:00000000:00000000|title=|rect=0,0,128,200
+197674|pid=11232|vis=False|class=tooltips_class32|title=|rect=0,0,0,0
+197676|pid=11232|vis=False|class=Afx:01E90000:3:00010003:00000000:00000000|title=|rect=0,0,204,194
+197670|pid=11232|vis=False|class=tooltips_class32|title=|rect=0,0,0,0
+197664|pid=11232|vis=False|class=Afx:01E90000:3:00010003:00000000:00000000|title=|rect=0,0,335,62
+197656|pid=11232|vis=False|class=tooltips_class32|title=|rect=0,0,0,0
+197654|pid=11232|vis=False|class=Afx:01E90000:3:00010003:00000000:00000000|title=|rect=0,0,336,62
+132206|pid=11232|vis=False|class=tooltips_class32|title=|rect=0,0,0,0
+328424|pid=11232|vis=False|class=tooltips_class32|title=|rect=0,0,0,0
+198270|pid=11232|vis=False|class=tooltips_class32|title=|rect=0,0,0,0
+394236|pid=11232|vis=False|class=#32770|title=极域课堂管理系统软件V6.0 2016 豪华版|rect=128,100,1152,660
+459612|pid=5636|vis=False|class=WorkerW|title=|rect=0,0,136,39
+526590|pid=7120|vis=False|class=WorkerW|title=|rect=0,0,136,39
+656176|pid=7120|vis=False|class=WorkerW|title=|rect=0,0,136,39
+525136|pid=7120|vis=False|class=WorkerW|title=|rect=0,0,136,39
+198888|pid=10200|vis=False|class=WorkerW|title=|rect=0,0,136,39
+133348|pid=10200|vis=True|class=Windows.UI.Core.CoreWindow|title=设置|rect=0,1,800,633
+198564|pid=11232|vis=False|class=tooltips_class32|title=|rect=0,0,0,0
+198528|pid=11232|vis=False|class=tooltips_class32|title=|rect=0,0,0,0
+132920|pid=11232|vis=False|class=ATL:006E8620|title=AudioMixerControl|rect=52,52,1012,601
+198454|pid=11232|vis=False|class=ATL:006E8620|title=AudioMixerControl|rect=26,26,986,575
+198470|pid=11232|vis=False|class=tooltips_class32|title=|rect=0,0,0,0
+198488|pid=11232|vis=False|class=tooltips_class32|title=|rect=0,0,0,0
+198340|pid=11232|vis=False|class=tooltips_class32|title=|rect=0,0,0,0
+197734|pid=11232|vis=False|class=ComboLBox|title=|rect=0,23,192,40
+196816|pid=10632|vis=False|class=COMTASKSWINDOWCLASS|title=Task Host Window|rect=0,0,136,39
+132146|pid=11232|vis=False|class=GDI+ Hook Window Class|title=GDI+ Window (TeacherMain.exe)|rect=0,0,1,1
+66448|pid=10412|vis=False|class=crashpad_SessionEndWatcher|title=|rect=0,0,136,39
+197422|pid=10032|vis=False|class=Static|title=CA4BDE8A-7139-44FE-96B2-9CF79E381B20|rect=0,0,0,0
+131874|pid=9732|vis=False|class=OleDdeWndClass|title=DDE Server Window|rect=0,0,0,0
+131562|pid=9732|vis=False|class=SkyDrive Class Name {090B42FF-7B26-4416-99B6-CB17896CF07C}-Personal|title=OneDrive|rect=0,0,136,39
+131554|pid=9732|vis=False|class=ATL:732B0898|title=|rect=52,52,1012,601
+131550|pid=9628|vis=False|class=ATL:00007FFE1326B000|title=|rect=0,0,0,0
+196742|pid=9628|vis=False|class=SecHealth Window Class|title=SecurityHealthSystray|rect=0,0,0,0
+66236|pid=5636|vis=True|class=ApplicationFrameWindow|title=|rect=0,0,1280,760
+328294|pid=5636|vis=False|class=BluetoothNotificationAreaIconWindowClass|title=BluetoothNotificationAreaIconWindowClass|rect=0,0,136,39
+197204|pid=5636|vis=False|class=WorkerW|title=|rect=0,0,136,39
+197074|pid=5636|vis=False|class=WorkerW|title=|rect=0,0,136,39
+196934|pid=5636|vis=False|class=OleDdeWndClass|title=DDE Server Window|rect=0,0,0,0
+66082|pid=8336|vis=True|class=Windows.UI.Core.CoreWindow|title=Microsoft Text Input Application|rect=0,0,1280,800
+131482|pid=7648|vis=False|class=WorkerW|title=|rect=0,0,136,39
+65970|pid=5636|vis=False|class=TabletModeCoverWindow|title=|rect=0,0,1280,760
+66010|pid=5636|vis=False|class=WorkerW|title=|rect=0,0,136,39
+66012|pid=5636|vis=False|class=WorkerW|title=|rect=0,0,136,39
+65972|pid=5636|vis=True|class=DummyDWMListenerWindow|title=|rect=0,0,0,0
+65964|pid=5636|vis=True|class=EdgeUiInputTopWndClass|title=|rect=15,0,1280,4
+65930|pid=5636|vis=True|class=DummyDWMListenerWindow|title=|rect=0,0,0,0
+65928|pid=5636|vis=True|class=DummyDWMListenerWindow|title=|rect=0,0,0,0
+65906|pid=5636|vis=False|class=WorkerW|title=|rect=0,0,136,39
+65898|pid=5636|vis=False|class=WorkerW|title=|rect=0,0,0,0
+65896|pid=5636|vis=False|class=WorkerW|title=|rect=0,0,136,39
+65866|pid=5636|vis=False|class=TabletPenServiceHelperClass|title=EXPLORER|rect=50,50,350,250
+131786|pid=1192|vis=True|class=Windows.UI.Core.CoreWindow|title=Office|rect=0,33,800,633
+66198|pid=7076|vis=True|class=ApplicationFrameWindow|title=Office|rect=40,32,856,673
+131148|pid=5636|vis=False|class=MS_WebcheckMonitor|title=MS_WebcheckMonitor|rect=182,182,1142,731
+65800|pid=5636|vis=False|class=WorkerW|title=|rect=0,0,136,39
+65798|pid=5636|vis=False|class=WorkerW|title=|rect=0,0,136,39
+65728|pid=4800|vis=False|class=PushNotificationsPowerManagement|title=Windows Push Notifications Platform|rect=0,0,0,0
+65712|pid=5636|vis=False|class=DDEMLEvent|title=|rect=0,0,0,0
+65708|pid=5636|vis=False|class=DDEMLMom|title=|rect=0,0,0,0
+131104|pid=5200|vis=False|class=COMTASKSWINDOWCLASS|title=Task Host Window|rect=0,0,136,39
+65672|pid=4640|vis=False|class=crashpad_SessionEndWatcher|title=|rect=0,0,136,39
+65656|pid=3852|vis=False|class=UURemoteClass_F85F8A7B-BAA2-4413-8F10-EF8CFE5A9135|title=HiddenWindow|rect=22,22,982,604
+65648|pid=3232|vis=False|class=crashpad_SessionEndWatcher|title=|rect=0,0,136,39
+65600|pid=1040|vis=False|class=Dwm|title=DWM Notification Window|rect=-32000,-32000,-31840,-31972
+131230|pid=8604|vis=False|class=CicLoaderWndClass|title=|rect=0,0,136,39
+133314|pid=10148|vis=True|class=Windows.UI.Core.CoreWindow|title=Microsoft Store|rect=0,33,800,633
+722972|pid=7076|vis=True|class=ApplicationFrameWindow|title=Microsoft Store|rect=80,64,896,705
+262552|pid=7076|vis=True|class=ApplicationFrameWindow|title=设置|rect=120,96,936,737
+395530|pid=10496|vis=True|class=SDL_app|title=AskLink|rect=-32000,-32000,-31840,-31972
+852810|pid=7076|vis=True|class=ApplicationFrameWindow|title=Cortana|rect=-32000,-32000,-31840,-31972
+65884|pid=5636|vis=True|class=Progman|title=Program Manager|rect=0,0,1280,800
+196652|pid=8628|vis=False|class=IME|title=Default IME|rect=0,0,0,0
+65662|pid=3852|vis=False|class=IME|title=Default IME|rect=0,0,0,0
+65982|pid=5636|vis=False|class=IME|title=Default IME|rect=0,0,0,0
+65880|pid=5636|vis=False|class=MSCTFIME UI|title=MSCTFIME UI|rect=0,0,0,0
+131306|pid=5636|vis=False|class=IME|title=Default IME|rect=0,0,0,0
+132510|pid=11232|vis=False|class=MSCTFIME UI|title=MSCTFIME UI|rect=0,0,0,0
+198306|pid=11232|vis=False|class=IME|title=Default IME|rect=0,0,0,0
+66124|pid=5636|vis=False|class=IME|title=Default IME|rect=0,0,0,0
+67854|pid=10496|vis=False|class=MSCTFIME UI|title=MSCTFIME UI|rect=0,0,0,0
+264428|pid=10496|vis=False|class=IME|title=Default IME|rect=0,0,0,0
+131872|pid=5636|vis=False|class=IME|title=Default IME|rect=0,0,0,0
+328652|pid=7656|vis=False|class=MSCTFIME UI|title=MSCTFIME UI|rect=0,0,0,0
+1704786|pid=7656|vis=False|class=IME|title=Default IME|rect=0,0,0,0
+788476|pid=8036|vis=False|class=IME|title=Default IME|rect=0,0,0,0
+2558198|pid=7036|vis=False|class=MSCTFIME UI|title=MSCTFIME UI|rect=0,0,0,0
+329722|pid=7036|vis=False|class=IME|title=Default IME|rect=0,0,0,0
+459422|pid=9320|vis=False|class=MSCTFIME UI|title=MSCTFIME UI|rect=0,0,0,0
+1049522|pid=9320|vis=False|class=IME|title=Default IME|rect=0,0,0,0
+133338|pid=5636|vis=False|class=MSCTFIME UI|title=MSCTFIME UI|rect=0,0,0,0
+65908|pid=5636|vis=False|class=IME|title=Default IME|rect=0,0,0,0
+459582|pid=7832|vis=False|class=IME|title=Default IME|rect=0,0,0,0
+525168|pid=3864|vis=False|class=IME|title=Default IME|rect=0,0,0,0
+459628|pid=9288|vis=False|class=IME|title=Default IME|rect=0,0,0,0
+262940|pid=2880|vis=False|class=IME|title=Default IME|rect=0,0,0,0
+197608|pid=8080|vis=False|class=IME|title=Default IME|rect=0,0,0,0
+197482|pid=8248|vis=False|class=IME|title=Default IME|rect=0,0,0,0
+720924|pid=7748|vis=False|class=IME|title=Default IME|rect=0,0,0,0
+1116360|pid=10032|vis=False|class=MSCTFIME UI|title=MSCTFIME UI|rect=0,0,0,0
+66446|pid=10032|vis=False|class=IME|title=Default IME|rect=0,0,0,0
+459636|pid=5636|vis=False|class=IME|title=Default IME|rect=0,0,0,0
+590618|pid=7120|vis=False|class=IME|title=Default IME|rect=0,0,0,0
+526548|pid=7120|vis=False|class=IME|title=Default IME|rect=0,0,0,0
+198882|pid=10200|vis=False|class=IME|title=Default IME|rect=0,0,0,0
+264422|pid=10200|vis=False|class=IME|title=Default IME|rect=0,0,0,0
+394224|pid=11232|vis=False|class=IME|title=Default IME|rect=0,0,0,0
+66450|pid=10412|vis=False|class=IME|title=Default IME|rect=0,0,0,0
+131584|pid=9732|vis=False|class=IME|title=Default IME|rect=0,0,0,0
+197078|pid=9628|vis=False|class=IME|title=Default IME|rect=0,0,0,0
+66238|pid=5636|vis=False|class=IME|title=Default IME|rect=0,0,0,0
+66152|pid=5636|vis=False|class=IME|title=Default IME|rect=0,0,0,0
+66110|pid=5636|vis=False|class=IME|title=Default IME|rect=0,0,0,0
+66084|pid=8336|vis=False|class=IME|title=Default IME|rect=0,0,0,0
+66072|pid=7648|vis=False|class=IME|title=Default IME|rect=0,0,0,0
+65876|pid=5636|vis=False|class=IME|title=Default IME|rect=0,0,0,0
+66252|pid=1192|vis=False|class=IME|title=Default IME|rect=0,0,0,0
+66200|pid=7076|vis=False|class=IME|title=Default IME|rect=0,0,0,0
+65802|pid=5636|vis=False|class=IME|title=Default IME|rect=0,0,0,0
+65730|pid=4800|vis=False|class=IME|title=Default IME|rect=0,0,0,0
+65676|pid=4640|vis=False|class=IME|title=Default IME|rect=0,0,0,0
+65658|pid=3852|vis=False|class=IME|title=Default IME|rect=0,0,0,0
+65650|pid=3232|vis=False|class=IME|title=Default IME|rect=0,0,0,0
+133316|pid=10148|vis=False|class=IME|title=Default IME|rect=0,0,0,0
+133378|pid=7076|vis=False|class=IME|title=Default IME|rect=0,0,0,0
+852506|pid=7076|vis=False|class=IME|title=Default IME|rect=0,0,0,0
+133070|pid=2500|vis=False|class=MSCTFIME UI|title=MSCTFIME UI|rect=0,0,0,0
+133082|pid=2500|vis=False|class=IME|title=Default IME|rect=0,0,0,0
+524966|pid=7076|vis=False|class=MSCTFIME UI|title=MSCTFIME UI|rect=0,0,0,0
+1573088|pid=7076|vis=False|class=IME|title=Default IME|rect=0,0,0,0
+65904|pid=5636|vis=False|class=MSCTFIME UI|title=MSCTFIME UI|rect=0,0,0,0
+65710|pid=5636|vis=False|class=IME|title=Default IME|rect=0,0,0,0
+--- uia windows: 1 ---
+WIN name='' class='Afx:00400000:b' rect=364,-62,517x110 offscreen=False
+  descendants=0
+probe end 2026-12-05T22:57:13.4172584+08:00

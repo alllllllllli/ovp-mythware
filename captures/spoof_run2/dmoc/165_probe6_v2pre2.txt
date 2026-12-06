@@ -1,0 +1,5 @@
+﻿T_NOW=2026-12-06T07:11:37.8407732+08:00
+all_windows=1
+W 1180092|pid=3340|vis=0|cls=ConsoleWindowClass|txt=管理员: c:\windows\system32\windowspowershell\v1.0\powershell.exe
+etl2_exists=True
+T_READY=2026-12-06T07:11:38.7369579+08:00

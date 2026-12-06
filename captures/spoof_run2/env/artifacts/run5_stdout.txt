@@ -1,0 +1,41 @@
+﻿[   0.02s] =========== RUN5: 2x2 MATRIX on port 4707 (allow rule x block rule) ===========
+[   1.82s] PRE profiles: Domain=True Private=True Public=True
+[   2.99s] PRE owner 4707: FREE
+[  11.28s] powershell block rules: 2
+[  11.28s] 
+[  11.29s] --- CELL 1: no allow rule, block rules ON, powershell rx ---
+[  12.52s]     rx[R5_c1_ps_plain] ps ready=True pid=11228 owner=4707:pid=11228 powershell
+[  17.74s]     sender: SENT-UNICAST-5-TO-4707
+[  19.54s]     RESULT[R5_c1] received=0
+[  19.54s] 
+[  19.55s] --- CELL 2: allow rule ADDED + block rules STILL ON, powershell rx ---
+[  23.36s]     allow rule created: True
+[  24.42s]     rx[R5_c2_ps_allow_blockOn] ps ready=True pid=16304 owner=4707:pid=16304 powershell
+[  29.34s]     sender: SENT-UNICAST-5-TO-4707
+[  31.38s]     RESULT[R5_c2] received=0
+[  31.38s] 
+[  31.39s] --- CELL 3: allow rule ADDED + block rules OFF, powershell rx ---
+[  40.34s]     block rules now: False,False
+[  41.26s]     rx[R5_c3_ps_allow_blockOff] ps ready=True pid=15472 owner=4707:pid=15472 powershell
+[  46.34s]     sender: SENT-UNICAST-5-TO-4707
+[  48.31s]     RESULT[R5_c3] received=5
+[  56.54s]     block rules restored: True,True
+[  56.54s] 
+[  56.54s] --- CELL 4: control, python rx (has its own allow rule, block rules ON) ---
+[  57.18s]     rx[R5_c4_py] py ready=True pid=15940 owner=4707:pid=15940 python
+[  62.38s]     sender: SENT-UNICAST-5-TO-4707
+[  64.29s]     RESULT[R5_c4] received=5
+[  64.30s] 
+[  64.30s] --- FINALLY ---
+[  75.90s] block rules Enabled: True,True (want all True)
+[  75.94s] profiles=Domain=True Private=True Public=True
+[  77.58s] leftover ENVPROBE rules=0 (want 0)
+[  77.79s] owner 4707: FREE
+[  77.79s] 
+[  77.80s] =========== SUMMARY ===========
+[  77.80s]   c1_ps_noRule_blockOn                 = 0
+[  77.81s]   c2_ps_allowRule_blockOn              = 0
+[  77.81s]   c3_ps_allowRule_blockOff             = 5
+[  77.81s]   c4_python_control                    = 5
+[  77.81s] total=77.8s
+COMPLETE

@@ -1,0 +1,10 @@
+
+<<EXCEPTION>>
+C:\Users\admin\AppData\Local\Temp\lab\src\discovery_spoof.ps1 : 使用“3”个参数调用“.ctor”时发生异常:“未能找到路径“C:\Windows\Temp\lab\out\
+mc.csv”的一部分。”
+所在位置 行:1 字符: 1
++ & 'C:\Users\admin\AppData\Local\Temp\lab\src\discovery_spoof.ps1' -No ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [discovery_spoof.ps1], MethodInvocationException
+    + FullyQualifiedErrorId : DirectoryNotFoundException,discovery_spoof.ps1
+ 

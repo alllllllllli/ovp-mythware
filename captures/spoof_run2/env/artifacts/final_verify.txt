@@ -1,0 +1,12 @@
+﻿=== FINAL VERIFY ===
+time=2026-12-06T07:25:17.3177985+08:00
+profiles: Domain=True Private=True Public=True
+ENVPROBE leftover rules = 0
+total rules = 654
+block rules total = 5
+  [True] dsh-mobile-iroh-host-win32-x64.exe proto=TCP prof=Public
+  [True] 123pan.exe proto=UDP prof=Public
+  [True] 123pan.exe proto=TCP prof=Public
+  [True] Windows PowerShell proto=UDP prof=Public
+  [True] Windows PowerShell proto=TCP prof=Public
+python allow rules:

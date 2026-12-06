@@ -1,0 +1,23 @@
+{
+    "host":  "DESKTOP-69B5N6N",
+    "user":  "DESKTOP-69B5N6N\\admin",
+    "script":  "C:\\Users\\admin\\AppData\\Local\\Temp\\lab\\src\\discovery_spoof.ps1",
+    "arguments":  "-NoListen -AlsoOonc -AdvertiseIp 192.168.100.165 -IntervalMs 150 -Seconds 70 -LogPath C:\\Windows\\Temp\\lab\\out\\mc3.csv",
+    "start":  "2026-12-06T05:41:02.3763979+08:00",
+    "end":  "2026-12-06T05:42:13.1879660+08:00",
+    "duration_ms":  70812,
+    "exit_code":  0,
+    "threw":  false,
+    "remote_pid":  6816,
+    "new_processes":  [
+                          "8500:conhost",
+                          "2408:powershell",
+                          "3816:powershell",
+                          "8232:sshd",
+                          "8960:sshd"
+                      ],
+    "files":  [
+                  "discovery_spoof.code (1 B)",
+                  "discovery_spoof.out (0 B)"
+              ]
+}

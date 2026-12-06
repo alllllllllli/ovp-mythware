@@ -1,0 +1,14 @@
+{
+    "host":  "DESKTOP-69B5N6N",
+    "ports":  "4705,5512,4809",
+    "seconds":  60,
+    "start":  "2026-12-06T06:25:00.2464663+08:00",
+    "stop":  "2026-12-06T06:26:01.0138778+08:00",
+    "duration_ms":  60767,
+    "etl_bytes":  64088,
+    "pcap_bytes":  265060,
+    "pcap_sha256":  "ec880c3cbbbfcfc67a61c916323e130d1180cffbdc6d33fd7002106c64c4d7f2",
+    "pcap_path":  "C:\\Users\\admin\\AppData\\Local\\Temp\\lab\\capture_20261206-062456.pcapng",
+    "preexisting_filters":  "数据包筛选器: 无",
+    "pktmon_version":  "10.0.19041.2193 (WinBuild.160101.0800)"
+}

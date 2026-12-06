@@ -1,0 +1,54 @@
+﻿======== 回环自测：发 CANC → 本机冒充学生发 KACA → 收到 WACA ========
+[info] 教师侧监听口 = 127.0.0.1:57079   学生侧 socket = 127.0.0.1:57080
+[1] 收到 CANC  从 127.0.0.1:57079  长度 112  标签 CANC
+  0000  43 41 4e 43 00 00 01 00 54 00 00 00 76 ef 8d a9
+  0010  e9 f1 42 93 a2 2a 20 4c 87 2f 2d dc 01 00 04 00
+  0020  7f 00 00 01 01 00 00 00 01 00 00 00 6a 00 73 00
+  0030  00 00 00 00 1b 00 00 00 08 00 00 00 50 00 00 00
+  0040  3c 00 00 00 32 00 30 00 32 00 35 00 31 00 30 00
+  0050  31 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+  0060  00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+    事务 GUID = 76ef8da9e9f14293a22a204c872f2ddc
+[2] 冒充学生发 KACA 到 127.0.0.1:57079（GUID 回显 + 学生标识 7f000001）
+  0000  4b 41 43 41 00 00 01 00 04 00 00 00 76 ef 8d a9
+  0010  e9 f1 42 93 a2 2a 20 4c 87 2f 2d dc 7f 00 00 01
+[3] 收到 WACA  从 127.0.0.1:57079  长度 36  标签 WACA
+  0000  57 41 43 41 00 00 01 00 08 00 00 00 76 ef 8d a9
+  0010  e9 f1 42 93 a2 2a 20 4c 87 2f 2d dc 7f 00 00 01
+  0020  01 00 00 00
+    校验：GUID 回显 True   +0x1C=7f000001  +0x20=01000000
+[4] 主脚本退出码 = 0
+[5] 主脚本 stdout 原文：
+    ======== 极域 4705 教师通道握手冒充（CANC → KACA → WACA，实验室环境） ========
+    [info] 冒充教师 IP = 127.0.0.1   通道 1   名称 'js'
+    [info] 事务 GUID   = 76ef8da9-e9f1-4293-a22a-204c872f2ddc
+    [info] 组播 = 关（未钉出口或 -NoMulticast）
+    [info] 单播 = 127.0.0.1:57080
+    [info] 监听 = 127.0.0.1:57079
+    [info] 间隔 500 ms（约 2.0 次/秒），时长 4 s
+    [info] WACA 目标 = 回 KACA 源 IP:源端口；GUID 校验 关（回显对方 GUID）
+    [info] 日志 = C:\Users\admin\AppData\Local\Temp\cs_loop_ev_064704\loop.csv
+    [info] 判据：CSV 里出现 RX_KACA（学生问「你还在吗」）与 TX_WACA（我方答「在」）才算握手走完
+    [info] 已绑定 127.0.0.1:57079（listen=ok；学生按协议把 KACA 发到「教师IP:4705」，源端口也是它）
+    LISTEN=ok
+    CANC-HEX=43414e43000001005400000076ef8da9e9f14293a22a204c872f2ddc010004007f00000101000000010000006a007300000000001b00000008000000500000003c0000003200300032003500310030003100000000000000000000000000000000000000000000000000000000000000
+    GUID=76ef8da9-e9f1-4293-a22a-204c872f2ddc
+    UNICAST=127.0.0.1:57080
+    [kaca] 06:47:05.913  收到 KACA 32B from 127.0.0.1:57080  clientId=7f000001  ->  WACA 36B -> 127.0.0.1:57080  ok
+    [done] CANC 组播 0（失败 0）+ 单播 8（失败 0）；收到 1 帧，KACA 1，WACA 1（失败 0，GUID 不匹配跳过 0）；listen=ok  mcast=off
+    [log] C:\Users\admin\AppData\Local\Temp\cs_loop_ev_064704\loop.csv
+    [summary] KACA=1 WACA=1 LISTEN=ok MCAST=off
+    [ok] 握手已闭环：目标学生问过 KACA，我方回了 WACA（学生端此后应置 ch+0xc=1 并报 Arrive）
+[6] stderr = ''
+[7] CSV 原文：
+    Time,Kind,Peer,Length,Guid,Channel,Note
+    2026-12-06 06:47:05.749,TX_CANC,127.0.0.1:57080,112,76ef8da9-e9f1-4293-a22a-204c872f2ddc,1,unicast #1 adv=127.0.0.1 listen=ok
+    2026-12-06 06:47:05.904,RX_KACA,127.0.0.1:57080,32,76ef8da9-e9f1-4293-a22a-204c872f2ddc,-,KACA clientId=7f000001 guid=76ef8da9-e9f1-4293-a22a-204c872f2ddc match=True
+    2026-12-06 06:47:05.912,TX_WACA,127.0.0.1:57080,36,76ef8da9-e9f1-4293-a22a-204c872f2ddc,1,resp to KACA from 127.0.0.1:57080 chan=1 adv=127.0.0.1 ok guidMatch=True
+    2026-12-06 06:47:06.232,TX_CANC,127.0.0.1:57080,112,76ef8da9-e9f1-4293-a22a-204c872f2ddc,1,unicast #2 adv=127.0.0.1 listen=ok
+    2026-12-06 06:47:06.752,TX_CANC,127.0.0.1:57080,112,76ef8da9-e9f1-4293-a22a-204c872f2ddc,1,unicast #3 adv=127.0.0.1 listen=ok
+    2026-12-06 06:47:07.261,TX_CANC,127.0.0.1:57080,112,76ef8da9-e9f1-4293-a22a-204c872f2ddc,1,unicast #4 adv=127.0.0.1 listen=ok
+    2026-12-06 06:47:07.765,TX_CANC,127.0.0.1:57080,112,76ef8da9-e9f1-4293-a22a-204c872f2ddc,1,unicast #5 adv=127.0.0.1 listen=ok
+    2026-12-06 06:47:08.273,TX_CANC,127.0.0.1:57080,112,76ef8da9-e9f1-4293-a22a-204c872f2ddc,1,unicast #6 adv=127.0.0.1 listen=ok
+    2026-12-06 06:47:08.794,TX_CANC,127.0.0.1:57080,112,76ef8da9-e9f1-4293-a22a-204c872f2ddc,1,unicast #7 adv=127.0.0.1 listen=ok
+    2026-12-06 06:47:09.300,TX_CANC,127.0.0.1:57080,112,76ef8da9-e9f1-4293-a22a-204c872f2ddc,1,unicast #8 adv=127.0.0.1 listen=ok

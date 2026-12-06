@@ -1,0 +1,3 @@
+﻿"Time","Mode","Target","Port","Length","Guid","Note"
+"2026-12-06T07:08:33.1851888+08:00","exec","192.168.100.165","4705","906","5b682b256f61644da792f04700c5a40e","cmd.exe /c echo DSH-V1 > C:\Users\admin\dshtest\dshv1.txt"
+"2026-12-06T07:12:06.8362283+08:00","msg","192.168.100.165","4705","954","1041affba0e7524091dc27a3b6f9292e","DSH-V2-TEST"
