@@ -93,3 +93,4 @@
 - `captures/re-dynamic-signin.md` = 教师端签到 UI 实测。
 - `captures/re-libbase-trans.md` = `LibBaseTrans` 通道层逆向。
 - `captures/AUDIT-20261206.md` = 独立审计（A/B/C 分级与风险表）。
+- 说明：含真实公网 IP 的 6 份抓包（discover_108/165、boot、diag_198_allproto、_pipe_test、165_dmoc_v2）未包含在本仓库中，仅存于本地备份。
